@@ -1,0 +1,21 @@
+{
+  "os": "Linux-6.12.10-76061203-generic-x86_64-with-glibc2.35",
+  "python": "CPython 3.10.12",
+  "startedAt": "2026-04-18T09:26:18.040472Z",
+  "args": [
+    "--config_path",
+    "configs/adamson.yaml"
+  ],
+  "program": "/home/saigum/Desktop/DistributedscNOT/main.py",
+  "codePath": "main.py",
+  "codePathLocal": "main.py",
+  "git": {
+    "remote": "https://github.com/Saigum/DistributedscNOT.git",
+    "commit": "f6ef414cdec29df1eb3ecc70f8d505d31f3bdc5b"
+  },
+  "email": "sairam.narendrababu@gmail.com",
+  "root": "/home/saigum/Desktop/DistributedscNOT",
+  "host": "pop-os",
+  "executable": "/home/saigum/envs/meshgen/bin/python",
+  "writerId": "k18vnbqv225wgk9ftymxnqqvsyxlkz9k"
+}

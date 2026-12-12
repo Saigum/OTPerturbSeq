@@ -1,0 +1,9 @@
+[
+  {
+    "dataset": "norman",
+    "variant": "baseline",
+    "gpu_id": "2",
+    "returncode": 1,
+    "last_log": "ValueError: use_ot_gene_pert_model=True currently supports only single-gene perturbations with this repository's evaluation code. Found multi-gene conditions such as: ['KLF1+MAP2K6', 'CEBPE+RUNX1T1', 'CBL+PTPN9', 'TGFBR2+ETS2', 'SGK1+TBX3']"
+  }
+]

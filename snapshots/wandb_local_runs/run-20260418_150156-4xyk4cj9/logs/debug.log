@@ -1,0 +1,23 @@
+2026-04-18 15:01:56,829 INFO    MainThread:78751 [wandb_setup.py:_flush():81] Current SDK version is 0.21.3
+2026-04-18 15:01:56,829 INFO    MainThread:78751 [wandb_setup.py:_flush():81] Configure stats pid to 78751
+2026-04-18 15:01:56,829 INFO    MainThread:78751 [wandb_setup.py:_flush():81] Loading settings from /home/saigum/.config/wandb/settings
+2026-04-18 15:01:56,829 INFO    MainThread:78751 [wandb_setup.py:_flush():81] Loading settings from /home/saigum/Desktop/DistributedscNOT/wandb/settings
+2026-04-18 15:01:56,829 INFO    MainThread:78751 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-04-18 15:01:56,829 INFO    MainThread:78751 [wandb_init.py:setup_run_log_directory():686] Logging user logs to /home/saigum/Desktop/DistributedscNOT/wandb/run-20260418_150156-4xyk4cj9/logs/debug.log
+2026-04-18 15:01:56,829 INFO    MainThread:78751 [wandb_init.py:setup_run_log_directory():687] Logging internal logs to /home/saigum/Desktop/DistributedscNOT/wandb/run-20260418_150156-4xyk4cj9/logs/debug-internal.log
+2026-04-18 15:01:56,829 INFO    MainThread:78751 [wandb_init.py:init():813] calling init triggers
+2026-04-18 15:01:56,829 INFO    MainThread:78751 [wandb_init.py:init():818] wandb.init called with sweep_config: {}
+config: {'seed': 0, 'model': {'hidden_dim': 256, 'nhead': 4, 'z_size': 4, 'use_latent': False, 'use_graph': False, 'use_sinkhorn': False, 'use_gears': False, 'use_gene_ontology': False, 'latent_dim': 50, 'pert_embeddings_file': '/home/saigum/Desktop/DistributedscNOT/hig2vec_human_1000dim.pth', 'freeze_pert_embeddings': True, 'use_cheaper_potential': False, 'conditional_potential': False, 'use_hypernetwork': False, 'use_pcnet': True}, 'data': {'h5ad_path': '/home/saigum/Desktop/DistributedscNOT/datasets/adamson.h5ad', 'grn_tsv_path': '/kaggle/input/adamsongrns/arbreto_networks/adamson_ctrl_network.tsv', 'splits': {'train': 0.8, 'val': 0.1, 'test': 0.2}, 'ae_weights_path': '/kaggle/input/adamsonautoencoderrepresentations/autoencoder.pt', 'go_root_path': 'godata/adamson'}, 'training': {'batch_size': 4, 'num_epochs': 20, 'num_steps': 50, 't_iter': 5, 'gamma': 0.1, 'lr_transport': 0.0001, 'lr_potential': 0.0001, 'lambda_directionality': 0.2, 'use_sinkhorn': False, 'use_pseudobulk_mse': True, 'use_sinkhorn_pseudobulk': False, 'weight_decay': 0.0, 'ablate_potential_network': False, 'contrastive_pretraining': False, 'enforce_cycle_consistency': False, 'warmup_epochs': 0, 'validation_steps': 50, 'test_steps': 0, 'run_test': True, 'use_aido_potential': False, 'output_dir': '/home/saigum/ot_runs/adamson_aido_potential_stable', 'foundation_emb_key': 'X_aido_cell', 'foundation_pretrain_epochs': 3, 'foundation_pretrain_batch_size': 256, 'foundation_pretrain_lr': 0.0005}, '_wandb': {}}
+2026-04-18 15:01:56,829 INFO    MainThread:78751 [wandb_init.py:init():854] starting backend
+2026-04-18 15:01:57,036 INFO    MainThread:78751 [wandb_init.py:init():857] sending inform_init request
+2026-04-18 15:01:57,038 INFO    MainThread:78751 [wandb_init.py:init():865] backend started and connected
+2026-04-18 15:01:57,040 INFO    MainThread:78751 [wandb_init.py:init():936] updated telemetry
+2026-04-18 15:01:57,045 INFO    MainThread:78751 [wandb_init.py:init():960] communicating run to backend with 90.0 second timeout
+2026-04-18 15:02:04,989 INFO    MainThread:78751 [wandb_init.py:init():1011] starting run threads in backend
+2026-04-18 15:02:05,185 INFO    MainThread:78751 [wandb_run.py:_console_start():2494] atexit reg
+2026-04-18 15:02:05,185 INFO    MainThread:78751 [wandb_run.py:_redirect():2342] redirect: wrap_raw
+2026-04-18 15:02:05,185 INFO    MainThread:78751 [wandb_run.py:_redirect():2411] Wrapping output streams.
+2026-04-18 15:02:05,185 INFO    MainThread:78751 [wandb_run.py:_redirect():2434] Redirects installed.
+2026-04-18 15:02:05,187 INFO    MainThread:78751 [wandb_init.py:init():1057] run started, returning control to user process
+2026-04-18 15:02:13,222 INFO    wandb-AsyncioManager-main:78751 [service_client.py:_forward_responses():84] Reached EOF.
+2026-04-18 15:02:13,222 INFO    wandb-AsyncioManager-main:78751 [mailbox.py:close():137] Closing mailbox, abandoning 1 handles.

@@ -1,0 +1,22 @@
+classification,path,description,metric_scope_notes
+direct_neural_ot_result,results/neural_ot_training_validation_history.csv,Foundation/transport/potential training and validation history from run.csv.,train/ and val/ source keys; no test series
+direct_neural_ot_result,snapshots/wandb_local_runs/,"Local W&B run configs, logs, summaries and records.",per-run metadata in experiment_index.csv
+direct_neural_ot_result,results/potential_ablation_metrics.csv,"Four source logger variants with test PCC, delta-PCC, W2 and validation W2.",test-labelled step 306; validation step 305; held-out status unresolved
+direct_neural_ot_result,results/legacy_pcc_log.csv,Original test PCC logger.,test-labelled snapshot; held-out unresolved
+direct_neural_ot_result,results/legacy_delta_pcc_log.csv,Original test delta-PCC logger.,test-labelled snapshot; held-out unresolved
+direct_neural_ot_result,results/legacy_test_wass2_log.csv,Original test W2 logger.,W2 remains distinct from EMD
+direct_neural_ot_result,results/legacy_potential_log.csv,Potential-run validation W2 history.,"validation, not test"
+project_ot_extension_result,results/fullset_ablation_summary.csv,Five OTGenePert objective variants.,test-labelled scores with distinct train/validation losses
+project_ot_extension_result,results/hvg_subset_ablation_summary.csv,HVG subset OTGenePert objective ablation.,source fields retained
+project_ot_extension_result,snapshots/potential_configs/,Non-retrieval potential/no-potential configs.,configuration provenance
+upstream_baseline_result,results/logs_otgenepert.csv,OTGenePert logger output.,upstream baseline
+upstream_baseline_result,results/OTGenePert_comparator_metrics.csv,OTGenePert model comparator metrics extracted from model comparison.,upstream baseline context
+upstream_baseline_result,snapshots/norman_multigene_otgenepert/,Norman OTGenePert runs and checkpoints in a seen-context experiment.,upstream baseline model
+upstream_baseline_result,snapshots/norman_baseline_single_gene/,Norman single-gene OTGenePert baseline.,upstream baseline model
+upstream_baseline_result,figures/pcnet_edge_benchmark/ot-gene-pert_results/,OTGenePert per-perturbation PCNet edge figures and comparison CSVs.,model provenance retained
+comparison_context,snapshots/otgenepert_vs_retrieval_v3/,"Five-dataset OTGenePert vs retrieval bundle, splits, metrics, configs, baseline weights, plots.",mixed comparison; intact archives may retain embedded retrieval checkpoints
+comparison_context,snapshots/retrieval_gears_otgenepert/,OTGenePert/retrieval/GEARS tables and plots.,mixed comparator context
+comparison_context,snapshots/txpert_retrieval_gears_otgenepert/,OTGenePert/retrieval/GEARS/TxPert results and plots.,mixed comparator context
+comparison_context,reports/reportvsot/,"Historical 94-log comparison report, tables, plots and inventory.",validation fallback and PCC² caveats; raw .out logs absent
+comparison_context,provenance/archive_member_inventory.csv,SHA-256 and in-archive destination for matched members from copied ZIPs.,indexed in intact archives
+historical_report,reports/legacy_report/,Historical thesis/report PDFs and supporting files.,archival claims

@@ -1,0 +1,34 @@
+{"cuda_visible_devices": "1", "dataset": "adamson", "device": "cuda", "event": "dataset_worker_started", "time": "2026-05-28T14:47:13+00:00"}
+{"dataset": "adamson", "event": "load_data_started", "time": "2026-05-28T14:47:13+00:00"}
+{"dataset": "adamson", "event": "load_data_finished", "time": "2026-05-28T14:49:38+00:00"}
+{"dataset": "adamson", "event": "split_started", "time": "2026-05-28T14:49:38+00:00"}
+{"dataset": "adamson", "event": "split_finished", "split_counts": {"test": 8, "train": 67, "val": 7}, "time": "2026-05-28T14:49:39+00:00"}
+{"dataset": "adamson", "event": "dataloader_started", "time": "2026-05-28T14:49:39+00:00"}
+{"dataset": "adamson", "event": "dataloader_finished", "time": "2026-05-28T14:49:39+00:00"}
+{"dataset": "adamson", "event": "model_initialize_started", "time": "2026-05-28T14:49:39+00:00"}
+{"dataset": "adamson", "event": "model_initialize_finished", "time": "2026-05-28T14:50:14+00:00"}
+{"dataset": "adamson", "epochs": 20, "event": "training_started", "time": "2026-05-28T14:50:14+00:00"}
+{"cuda_visible_devices": "1", "dataset": "adamson", "device": "cuda", "event": "dataset_worker_started", "time": "2026-05-28T18:03:35+00:00"}
+{"dataset": "adamson", "event": "load_data_started", "time": "2026-05-28T18:03:35+00:00"}
+{"dataset": "adamson", "event": "load_data_finished", "time": "2026-05-28T18:10:06+00:00"}
+{"dataset": "adamson", "event": "split_started", "time": "2026-05-28T18:10:06+00:00"}
+{"dataset": "adamson", "event": "split_finished", "split_counts": {"test": 8, "train": 67, "val": 7}, "time": "2026-05-28T18:10:06+00:00"}
+{"dataset": "adamson", "event": "dataloader_started", "time": "2026-05-28T18:10:06+00:00"}
+{"dataset": "adamson", "event": "dataloader_finished", "time": "2026-05-28T18:10:06+00:00"}
+{"dataset": "adamson", "event": "model_initialize_started", "time": "2026-05-28T18:10:06+00:00"}
+{"dataset": "adamson", "event": "model_initialize_finished", "time": "2026-05-28T18:10:29+00:00"}
+{"dataset": "adamson", "epochs": 20, "event": "training_started", "time": "2026-05-28T18:10:29+00:00"}
+{"cuda_visible_devices": "1", "dataset": "adamson", "device": "cuda", "event": "dataset_worker_started", "time": "2026-05-28T18:46:32+00:00"}
+{"dataset": "adamson", "event": "load_data_started", "time": "2026-05-28T18:46:32+00:00"}
+{"dataset": "adamson", "event": "load_data_finished", "time": "2026-05-28T18:51:05+00:00"}
+{"dataset": "adamson", "event": "split_started", "time": "2026-05-28T18:51:05+00:00"}
+{"dataset": "adamson", "event": "split_finished", "split_counts": {"test": 8, "train": 67, "val": 7}, "time": "2026-05-28T18:51:05+00:00"}
+{"dataset": "adamson", "event": "dataloader_started", "time": "2026-05-28T18:51:05+00:00"}
+{"dataset": "adamson", "event": "dataloader_finished", "time": "2026-05-28T18:51:05+00:00"}
+{"dataset": "adamson", "event": "model_initialize_started", "time": "2026-05-28T18:51:05+00:00"}
+{"dataset": "adamson", "event": "model_initialize_finished", "time": "2026-05-28T18:51:23+00:00"}
+{"dataset": "adamson", "epochs": 20, "event": "training_started", "time": "2026-05-28T18:51:23+00:00"}
+{"dataset": "adamson", "event": "training_finished", "time": "2026-05-28T21:35:58+00:00"}
+{"dataset": "adamson", "event": "evaluation_started", "time": "2026-05-28T21:35:58+00:00"}
+{"dataset": "adamson", "event": "evaluation_finished", "time": "2026-05-28T21:37:41+00:00"}
+{"dataset": "adamson", "elapsed_seconds": 10269.501, "event": "dataset_worker_finished", "summary_path": "benchmark_runs/single_gene/adamson/summary.json", "time": "2026-05-28T21:37:42+00:00"}

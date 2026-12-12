@@ -1,0 +1,24 @@
+/home2/rijulsaigal/torchenv/lib/python3.13/site-packages/numba/np/ufunc/parallel.py:373: NumbaWarning: The TBB threading layer requires TBB version 2021 update 6 or later i.e., TBB_INTERFACE_VERSION >= 12060. Found TBB_INTERFACE_VERSION = 12050. The TBB threading layer is disabled.
+  warnings.warn(problem)
+[2026-05-28T18:46:32+00:00] dataset_worker_started dataset=norman device=cuda cuda_visible_devices=0
+[2026-05-28T18:46:32+00:00] load_data_started dataset=norman
+Found local copy...
+Found local copy...
+Found local copy...
+These perturbations are not in the GO graph and their perturbation can thus not be predicted
+['RHOXF2BB+ctrl' 'LYL1+IER5L' 'ctrl+IER5L' 'KIAA1804+ctrl' 'IER5L+ctrl'
+ 'RHOXF2BB+ZBTB25' 'RHOXF2BB+SET']
+Local copy of pyg dataset is detected. Loading...
+Traceback (most recent call last):
+  File "/scratch/rijulsaigal/GEARS/scripts/run_single_gene_benchmarks.py", line 583, in <module>
+    main()
+    ~~~~^^
+  File "/scratch/rijulsaigal/GEARS/scripts/run_single_gene_benchmarks.py", line 564, in main
+    summary = run_dataset(args, args.worker_dataset, repo_root)
+  File "/scratch/rijulsaigal/GEARS/scripts/run_single_gene_benchmarks.py", line 205, in run_dataset
+    pert_data.load(data_name=dataset_name)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/rijulsaigal/GEARS/gears/pertdata.py", line 202, in load
+    self.dataset_processed = pickle.load(open(dataset_fname, "rb"))
+                             ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+EOFError: Ran out of input

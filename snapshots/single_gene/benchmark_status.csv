@@ -1,0 +1,4 @@
+dataset,status,gpu,pid,started_at,finished_at,elapsed_seconds,returncode,log_path
+norman,completed,0,2722331,2026-05-29T15:09:43+00:00,2026-05-29T18:11:43+00:00,10920.524,0,benchmark_runs/single_gene/logs/20260529_203943/norman.log
+replogle_k562_essential,failed,2,2722333,2026-05-29T15:09:43+00:00,2026-05-29T15:18:03+00:00,500.024,-9,benchmark_runs/single_gene/logs/20260529_203943/replogle_k562_essential.log
+replogle_rpe1_essential,failed,1,2722332,2026-05-29T15:09:43+00:00,2026-05-29T15:51:33+00:00,2510.366,-9,benchmark_runs/single_gene/logs/20260529_203943/replogle_rpe1_essential.log

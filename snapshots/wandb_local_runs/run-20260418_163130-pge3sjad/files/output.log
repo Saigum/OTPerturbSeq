@@ -1,0 +1,97 @@
+Device: cuda
+Original shape: (68603, 5060)
+Shape after filtering: (68599, 5060)
+USE_EMBEDDINGS = False
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 24043, Perturbed: 2278
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 24004, Perturbed: 450
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 23909, Perturbed: 423
+Downloading PCNet 2.2 from NDEx...
+PCNet: 7478 edges retained, 2717246 skipped (genes not in dataset), ~83 isolated (dataset genes absent from PCNet)
+---------------- Model Parameters ----------------
+Total Parameters: 674083
+gene_identity.weight: 135168
+layer_norm.weight: 528
+layer_norm.bias: 528
+expression_encoder.0.weight: 128
+expression_encoder.0.bias: 128
+expression_encoder.2.weight: 32768
+expression_encoder.2.bias: 256
+global_encoder.0.weight: 135168
+global_encoder.0.bias: 256
+global_encoder.2.weight: 52224
+global_encoder.2.bias: 204
+global_encoder.3.weight: 52224
+global_encoder.3.bias: 256
+attention_mixer.att: 256
+attention_mixer.bias: 256
+attention_mixer.lin_l.weight: 65536
+attention_mixer.lin_l.bias: 256
+attention_mixer.lin_r.weight: 65536
+attention_mixer.lin_r.bias: 256
+local_head.weight: 256
+local_head.bias: 1
+graph_head.weight: 256
+graph_head.bias: 1
+global_head.weight: 131072
+global_head.bias: 512
+decoder.0.weight: 36
+decoder.0.bias: 4
+decoder.2.weight: 12
+decoder.2.bias: 1
+--------------------------------------------------
+---------------- Model Parameters ----------------
+Total Parameters: 1679107
+gene_identity.weight: 131072
+layer_norm.weight: 512
+layer_norm.bias: 512
+expr_encoder.0.weight: 256
+expr_encoder.0.bias: 256
+expr_encoder.2.weight: 65536
+expr_encoder.2.bias: 256
+encoder.self_attn.in_proj_weight: 196608
+encoder.self_attn.in_proj_bias: 768
+encoder.self_attn.out_proj.weight: 65536
+encoder.self_attn.out_proj.bias: 256
+encoder.linear1.weight: 524288
+encoder.linear1.bias: 2048
+encoder.linear2.weight: 524288
+encoder.linear2.bias: 256
+encoder.norm1.weight: 256
+encoder.norm1.bias: 256
+encoder.norm2.weight: 256
+encoder.norm2.bias: 256
+decoder.0.bias: 128
+decoder.0.weight_orig: 32768
+decoder.2.bias: 1
+decoder.2.weight_orig: 128
+potential.bias: 1
+potential.weight_orig: 512
+global_potential.0.bias: 256
+global_potential.0.weight_orig: 131584
+global_potential.3.bias: 1
+global_potential.3.weight_orig: 256
+--------------------------------------------------
+Starting Training...
+Epoch 1:   0%|                                                                                                                                   | 0/50 [00:00<?, ?it/s]Traceback (most recent call last):
+  File "/home/saigum/Desktop/DistributedscNOT/main.py", line 1366, in <module>
+    main(
+  File "/home/saigum/Desktop/DistributedscNOT/main.py", line 925, in main
+    T_out_flat = T(XZ_flat, pertnums_expanded)
+  File "/home/saigum/envs/meshgen/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/saigum/envs/meshgen/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+TypeError: TransportMapPCNet.forward() takes 2 positional arguments but 3 were given
+Traceback (most recent call last):
+  File "/home/saigum/Desktop/DistributedscNOT/main.py", line 1366, in <module>
+    main(
+  File "/home/saigum/Desktop/DistributedscNOT/main.py", line 925, in main
+    T_out_flat = T(XZ_flat, pertnums_expanded)
+  File "/home/saigum/envs/meshgen/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/saigum/envs/meshgen/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+TypeError: TransportMapPCNet.forward() takes 2 positional arguments but 3 were given

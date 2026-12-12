@@ -1,0 +1,22 @@
+# Locally preserved dependencies and checkpoints; retain them on disk.
+inputs/
+*.pth
+*.pt
+*.ckpt
+# Runtime/build output
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+build/
+dist/
+outputs/
+.pytest_cache/
+
+# BEGIN large preserved assets
+/snapshots/archive/retrieval_vs_otgenepert.zip
+/inputs/gembeddings/hig2vec_human_200dim.pth
+/inputs/gembeddings/hig2vec_human_1000dim.pth
+/inputs/gembeddings/goa_human.gaf
+/inputs/datasets/adamson.h5ad
+# END large preserved assets

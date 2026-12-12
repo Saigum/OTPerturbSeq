@@ -1,0 +1,23 @@
+{
+  "h5ad_path": "preproc.h5",
+  "pcnet_cache_dir": "pcnet",
+  "target_col": "target_gene",
+  "non_targeting_label": "non-targeting",
+  "out_dir": "analysis_output/pcnet_diffusion_shock_cached_v2",
+  "case_insensitive_gene_matching": true,
+  "use_highest_degree_duplicate_symbol": true,
+  "remove_self_loops": true,
+  "force_symmetrize_graph": false,
+  "alpha": 0.85,
+  "tol": 1e-08,
+  "max_iter": 300,
+  "knockdown_strength": 0.8,
+  "drop_source_from_ranking": true,
+  "target_genes_to_run": null,
+  "n_targets_if_none": 10,
+  "top_k": 100,
+  "plot_top_n": 30,
+  "save_full_profile": true,
+  "save_adata_only_profile": true,
+  "save_plots": true
+}

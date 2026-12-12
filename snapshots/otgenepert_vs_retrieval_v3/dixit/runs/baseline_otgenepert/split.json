@@ -1,0 +1,30 @@
+{
+    "train_conds": [
+        "AURKA+ctrl",
+        "AURKC+ctrl",
+        "CENPE+ctrl",
+        "CIT+ctrl",
+        "CREB1+ctrl",
+        "E2F4+ctrl",
+        "ECT2+ctrl",
+        "EGR1+ctrl",
+        "ELF1+ctrl",
+        "ELK1+ctrl",
+        "IRF1+ctrl",
+        "TOR1AIP1+ctrl",
+        "YY1+ctrl",
+        "ctrl"
+    ],
+    "test_conds": [
+        "GABPA+ctrl",
+        "NR2C2+ctrl",
+        "OGG1+ctrl",
+        "RACGAP1+ctrl",
+        "ctrl"
+    ],
+    "val_conds": [
+        "AURKB+ctrl",
+        "CEP55+ctrl",
+        "ctrl"
+    ]
+}

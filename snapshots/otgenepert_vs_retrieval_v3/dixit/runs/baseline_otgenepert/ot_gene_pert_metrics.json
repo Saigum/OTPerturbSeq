@@ -1,0 +1,18 @@
+{
+  "test/mse": 0.0,
+  "test/de_mse": 0.0,
+  "test/avg_pvalue": NaN,
+  "test/pseudo_bulked_pcc": 0.0,
+  "test/pseudo_bulked_pcc_de": 0.0,
+  "test/pseudo_bulked_delta_pcc": 0.0,
+  "test/pseudo_bulked_delta_pcc_de": 0.0,
+  "test/signflip_percentage": 0.0,
+  "test/singflip_percentage_de": 0.0,
+  "test/wass2_dist": 0.0,
+  "test/emd_dist": 0.0,
+  "test/sinkhorn_dist": 0.0,
+  "test/sliced_wasserstein_dist": 0.0,
+  "test/mmd": 0.0,
+  "ot_gene_pert/train_loss_final": 49.09209500826322,
+  "ot_gene_pert/val_loss_final": 41.76675033569336
+}

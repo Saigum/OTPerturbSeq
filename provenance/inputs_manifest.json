@@ -1,0 +1,338 @@
+[
+  {
+    "source": "gembeddings/analysis.txt",
+    "destination": "inputs/gembeddings/analysis.txt",
+    "sha256": "6b90ce4a78d57b0cdc00457f061d24b78cdff3e9368d535668c2b0f670a726d2",
+    "size": 106719,
+    "classification": "upstream dependency",
+    "experiment": "OT input resources",
+    "reason": "Available dataset, pretrained embedding, graph annotation, or gene identifier mapping used by historical OT configurations; original origin/terms are not inferred."
+  },
+  {
+    "source": "gembeddings/hig2vec_human_200dim.pth",
+    "destination": "inputs/gembeddings/hig2vec_human_200dim.pth",
+    "sha256": "968b32faad6f7cc17d59243baa4e7be8b076558b72cddb73bd684ac0e22cbfde",
+    "size": 164720065,
+    "classification": "upstream dependency",
+    "experiment": "OT input resources",
+    "reason": "Available dataset, pretrained embedding, graph annotation, or gene identifier mapping used by historical OT configurations; original origin/terms are not inferred."
+  },
+  {
+    "source": "gembeddings/adamson_ensembl_to_id.csv",
+    "destination": "inputs/gembeddings/adamson_ensembl_to_id.csv",
+    "sha256": "2e39294950e96098b6c85416e689cf6bad853ecfb959c366d058b70e1e799cf1",
+    "size": 5600899,
+    "classification": "upstream dependency",
+    "experiment": "OT input resources",
+    "reason": "Available dataset, pretrained embedding, graph annotation, or gene identifier mapping used by historical OT configurations; original origin/terms are not inferred."
+  },
+  {
+    "source": "gembeddings/gembeddings.ipynb",
+    "destination": "inputs/gembeddings/gembeddings.ipynb",
+    "sha256": "e58aff87afd4dccc00815738777959247f5cff61bb0ed46297880bb20963ccc5",
+    "size": 7556,
+    "classification": "upstream dependency",
+    "experiment": "OT input resources",
+    "reason": "Available dataset, pretrained embedding, graph annotation, or gene identifier mapping used by historical OT configurations; original origin/terms are not inferred."
+  },
+  {
+    "source": "gembeddings/orig.gaf",
+    "destination": "inputs/gembeddings/orig.gaf",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0,
+    "classification": "upstream dependency",
+    "experiment": "OT input resources",
+    "reason": "Available dataset, pretrained embedding, graph annotation, or gene identifier mapping used by historical OT configurations; original origin/terms are not inferred."
+  },
+  {
+    "source": "gembeddings/vars.zip",
+    "destination": "inputs/gembeddings/vars.zip",
+    "sha256": "f3ef5fbf12d8d5162c77a92e54e30b67814c77a6f7511f9145d2332ceee33248",
+    "size": 895716,
+    "classification": "upstream dependency",
+    "experiment": "OT input resources",
+    "reason": "Available dataset, pretrained embedding, graph annotation, or gene identifier mapping used by historical OT configurations; original origin/terms are not inferred."
+  },
+  {
+    "source": "gembeddings/hig2vec_human_1000dim.pth",
+    "destination": "inputs/gembeddings/hig2vec_human_1000dim.pth",
+    "sha256": "5ef9add311a509e5302237ca17e0c74b46e00469d44616bd93730642b623d49e",
+    "size": 818774465,
+    "classification": "upstream dependency",
+    "experiment": "OT input resources",
+    "reason": "Available dataset, pretrained embedding, graph annotation, or gene identifier mapping used by historical OT configurations; original origin/terms are not inferred."
+  },
+  {
+    "source": "gembeddings/goa_human.gaf",
+    "destination": "inputs/gembeddings/goa_human.gaf",
+    "sha256": "7bc8808e6df51e0c64f66ac3f498a8835476e6259cdd7d5d539b3d67c3ee4cc6",
+    "size": 182004082,
+    "classification": "upstream dependency",
+    "experiment": "OT input resources",
+    "reason": "Available dataset, pretrained embedding, graph annotation, or gene identifier mapping used by historical OT configurations; original origin/terms are not inferred."
+  },
+  {
+    "source": "godata/AllPerturbationDatasetGeneOntologyGraphs.zip",
+    "destination": "inputs/godata/AllPerturbationDatasetGeneOntologyGraphs.zip",
+    "sha256": "82c416543cb1e8ff5ea1f89477e627e6db7605aa98c206e2163aa7974bbf12d7",
+    "size": 4842534,
+    "classification": "upstream dependency",
+    "experiment": "OT input resources",
+    "reason": "Available dataset, pretrained embedding, graph annotation, or gene identifier mapping used by historical OT configurations; original origin/terms are not inferred."
+  },
+  {
+    "source": "godata/dixit/dixit_dag.graphml",
+    "destination": "inputs/godata/dixit/dixit_dag.graphml",
+    "sha256": "bf955ac3582c4ad6dae0f8f0a20f882916eda9d1a7ee88a6d3c8444bf9d8df4a",
+    "size": 2429043,
+    "classification": "upstream dependency",
+    "experiment": "OT input resources",
+    "reason": "Available dataset, pretrained embedding, graph annotation, or gene identifier mapping used by historical OT configurations; original origin/terms are not inferred."
+  },
+  {
+    "source": "godata/dixit/dixit_go_data.csv",
+    "destination": "inputs/godata/dixit/dixit_go_data.csv",
+    "sha256": "04c602158f77265cc359d7ed9437d42f88bd4e171444fe428ffb0b1024c1d419",
+    "size": 2726010,
+    "classification": "upstream dependency",
+    "experiment": "OT input resources",
+    "reason": "Available dataset, pretrained embedding, graph annotation, or gene identifier mapping used by historical OT configurations; original origin/terms are not inferred."
+  },
+  {
+    "source": "godata/adamson/adamson_dag.graphml",
+    "destination": "inputs/godata/adamson/adamson_dag.graphml",
+    "sha256": "936b7fdbec1d4a82b3c79f575944d552a24a5b2c2dcb770cb12f16eaa5adeec9",
+    "size": 2403187,
+    "classification": "upstream dependency",
+    "experiment": "OT input resources",
+    "reason": "Available dataset, pretrained embedding, graph annotation, or gene identifier mapping used by historical OT configurations; original origin/terms are not inferred."
+  },
+  {
+    "source": "godata/adamson/adamson_go_data.csv",
+    "destination": "inputs/godata/adamson/adamson_go_data.csv",
+    "sha256": "04c602158f77265cc359d7ed9437d42f88bd4e171444fe428ffb0b1024c1d419",
+    "size": 2726010,
+    "classification": "upstream dependency",
+    "experiment": "OT input resources",
+    "reason": "Available dataset, pretrained embedding, graph annotation, or gene identifier mapping used by historical OT configurations; original origin/terms are not inferred."
+  },
+  {
+    "source": "godata/replogle_rpe1/replogle_rpe1_go_data.csv",
+    "destination": "inputs/godata/replogle_rpe1/replogle_rpe1_go_data.csv",
+    "sha256": "9aafb1ac7ec2f78bea122ce844abc8c099d5653e6a58e773f723c1a251c0a2a7",
+    "size": 3471181,
+    "classification": "upstream dependency",
+    "experiment": "OT input resources",
+    "reason": "Available dataset, pretrained embedding, graph annotation, or gene identifier mapping used by historical OT configurations; original origin/terms are not inferred."
+  },
+  {
+    "source": "godata/replogle_rpe1/replogle_rpe1_dag.graphml",
+    "destination": "inputs/godata/replogle_rpe1/replogle_rpe1_dag.graphml",
+    "sha256": "f8af7446ed3e7440a253f6215391062b8f739e4efeb12a909310bcfe7dddee9c",
+    "size": 2536396,
+    "classification": "upstream dependency",
+    "experiment": "OT input resources",
+    "reason": "Available dataset, pretrained embedding, graph annotation, or gene identifier mapping used by historical OT configurations; original origin/terms are not inferred."
+  },
+  {
+    "source": "godata/norman/norman_dag.graphml",
+    "destination": "inputs/godata/norman/norman_dag.graphml",
+    "sha256": "b8adc86dc2cc561562b0df2e4355e5f2020cc7ded285f28dcfc7001c7b999c85",
+    "size": 2263241,
+    "classification": "upstream dependency",
+    "experiment": "OT input resources",
+    "reason": "Available dataset, pretrained embedding, graph annotation, or gene identifier mapping used by historical OT configurations; original origin/terms are not inferred."
+  },
+  {
+    "source": "godata/norman/norman_go_data.csv",
+    "destination": "inputs/godata/norman/norman_go_data.csv",
+    "sha256": "40ce5611b6275a3efeea66e58fcbf71b0f2c945f87a3b6f7bc4a72a33452e439",
+    "size": 2269169,
+    "classification": "upstream dependency",
+    "experiment": "OT input resources",
+    "reason": "Available dataset, pretrained embedding, graph annotation, or gene identifier mapping used by historical OT configurations; original origin/terms are not inferred."
+  },
+  {
+    "source": "godata/replogle_k562/replogle_k562_go_data.csv",
+    "destination": "inputs/godata/replogle_k562/replogle_k562_go_data.csv",
+    "sha256": "e93f25ab6977a033a93877f0e71e4094fe0d050c6f379b6394129f9e37cb93dc",
+    "size": 3316320,
+    "classification": "upstream dependency",
+    "experiment": "OT input resources",
+    "reason": "Available dataset, pretrained embedding, graph annotation, or gene identifier mapping used by historical OT configurations; original origin/terms are not inferred."
+  },
+  {
+    "source": "godata/replogle_k562/replogle_k562_dag.graphml",
+    "destination": "inputs/godata/replogle_k562/replogle_k562_dag.graphml",
+    "sha256": "98f231c0261823d5a1587173e2b866dd19fee8666014dbe278d778665b978b13",
+    "size": 2437794,
+    "classification": "upstream dependency",
+    "experiment": "OT input resources",
+    "reason": "Available dataset, pretrained embedding, graph annotation, or gene identifier mapping used by historical OT configurations; original origin/terms are not inferred."
+  },
+  {
+    "source": "vars/replogle_k562_essential_var.csv",
+    "destination": "inputs/vars/replogle_k562_essential_var.csv",
+    "sha256": "b7586087611c3c58232f7b2473a8a95cd532c362088b6cbe24daa28f140a4441",
+    "size": 881771,
+    "classification": "upstream dependency",
+    "experiment": "OT input resources",
+    "reason": "Available dataset, pretrained embedding, graph annotation, or gene identifier mapping used by historical OT configurations; original origin/terms are not inferred."
+  },
+  {
+    "source": "vars/replogle_k562_essential_var_with_entrez.csv",
+    "destination": "inputs/vars/replogle_k562_essential_var_with_entrez.csv",
+    "sha256": "93ac1fa74a0f21354e487dc6b799cba11b89fed997e88d701307dcc17e50028a",
+    "size": 905151,
+    "classification": "upstream dependency",
+    "experiment": "OT input resources",
+    "reason": "Available dataset, pretrained embedding, graph annotation, or gene identifier mapping used by historical OT configurations; original origin/terms are not inferred."
+  },
+  {
+    "source": "vars/norman_var_with_entrez.csv",
+    "destination": "inputs/vars/norman_var_with_entrez.csv",
+    "sha256": "2f91b2185bb8a54f3c93b958bba954e51f799e458f7c425f1d3d459b6c092ee2",
+    "size": 192480,
+    "classification": "upstream dependency",
+    "experiment": "OT input resources",
+    "reason": "Available dataset, pretrained embedding, graph annotation, or gene identifier mapping used by historical OT configurations; original origin/terms are not inferred."
+  },
+  {
+    "source": "vars/replogle_rpe1_essential_var.csv",
+    "destination": "inputs/vars/replogle_rpe1_essential_var.csv",
+    "sha256": "8eedfbc6b18f1f4b6b6408e04e2291af8ec697fe42c4e5b252e2b4f67aad5772",
+    "size": 881030,
+    "classification": "upstream dependency",
+    "experiment": "OT input resources",
+    "reason": "Available dataset, pretrained embedding, graph annotation, or gene identifier mapping used by historical OT configurations; original origin/terms are not inferred."
+  },
+  {
+    "source": "vars/replogle_rpe1_essential_var_with_entrez.csv",
+    "destination": "inputs/vars/replogle_rpe1_essential_var_with_entrez.csv",
+    "sha256": "b8a4eff89622522adc0692e8973abc0bdf4979fc849d64ef255fcca758a6f8df",
+    "size": 903952,
+    "classification": "upstream dependency",
+    "experiment": "OT input resources",
+    "reason": "Available dataset, pretrained embedding, graph annotation, or gene identifier mapping used by historical OT configurations; original origin/terms are not inferred."
+  },
+  {
+    "source": "vars/adamson_var.csv",
+    "destination": "inputs/vars/adamson_var.csv",
+    "sha256": "9c93354b3a498009d6ea6b7dc70f9ff349b9e031a2a40d60ab8f1154b44c8106",
+    "size": 160002,
+    "classification": "upstream dependency",
+    "experiment": "OT input resources",
+    "reason": "Available dataset, pretrained embedding, graph annotation, or gene identifier mapping used by historical OT configurations; original origin/terms are not inferred."
+  },
+  {
+    "source": "vars/adamson_gene_names.csv",
+    "destination": "inputs/vars/adamson_gene_names.csv",
+    "sha256": "3cc30a2a25a514406cc5625c16b1f4a5d0328d890b391b4bca39f216cbfe3331",
+    "size": 39510,
+    "classification": "upstream dependency",
+    "experiment": "OT input resources",
+    "reason": "Available dataset, pretrained embedding, graph annotation, or gene identifier mapping used by historical OT configurations; original origin/terms are not inferred."
+  },
+  {
+    "source": "vars/dixit_var.csv",
+    "destination": "inputs/vars/dixit_var.csv",
+    "sha256": "eac255e0f2d03b088e262f47afe5beed7adb374a34ca920114593c734ed85f4c",
+    "size": 160657,
+    "classification": "upstream dependency",
+    "experiment": "OT input resources",
+    "reason": "Available dataset, pretrained embedding, graph annotation, or gene identifier mapping used by historical OT configurations; original origin/terms are not inferred."
+  },
+  {
+    "source": "vars/dixit_var_with_entrez.csv",
+    "destination": "inputs/vars/dixit_var_with_entrez.csv",
+    "sha256": "dbddd04dac64b9352591ceb85181c27e952611b87e6d68e1dab8ff3fd2dff9f9",
+    "size": 185846,
+    "classification": "upstream dependency",
+    "experiment": "OT input resources",
+    "reason": "Available dataset, pretrained embedding, graph annotation, or gene identifier mapping used by historical OT configurations; original origin/terms are not inferred."
+  },
+  {
+    "source": "vars/adamson_var_with_entrez.csv",
+    "destination": "inputs/vars/adamson_var_with_entrez.csv",
+    "sha256": "a7bf9864ce82d23de94fbff8a7f252c60e2be4089c4e1012db7fd7e497d29e69",
+    "size": 186965,
+    "classification": "upstream dependency",
+    "experiment": "OT input resources",
+    "reason": "Available dataset, pretrained embedding, graph annotation, or gene identifier mapping used by historical OT configurations; original origin/terms are not inferred."
+  },
+  {
+    "source": "vars/norman_var.csv",
+    "destination": "inputs/vars/norman_var.csv",
+    "sha256": "d3a99bb6bc2fdcdcbf349fd538b167e62cd7e276402099810e4c047c56d55c78",
+    "size": 166046,
+    "classification": "upstream dependency",
+    "experiment": "OT input resources",
+    "reason": "Available dataset, pretrained embedding, graph annotation, or gene identifier mapping used by historical OT configurations; original origin/terms are not inferred."
+  },
+  {
+    "source": "ensemblids/replogle_rpe1_essential_ensembl_ids.txt",
+    "destination": "inputs/ensemblids/replogle_rpe1_essential_ensembl_ids.txt",
+    "sha256": "00ed09e80e5c1c78e4a0325f8666e88d966e7196f92353f773c2a1a3735be4b8",
+    "size": 79999,
+    "classification": "upstream dependency",
+    "experiment": "OT input resources",
+    "reason": "Available dataset, pretrained embedding, graph annotation, or gene identifier mapping used by historical OT configurations; original origin/terms are not inferred."
+  },
+  {
+    "source": "ensemblids/adamson_ensembl_ids.txt",
+    "destination": "inputs/ensemblids/adamson_ensembl_ids.txt",
+    "sha256": "f2d092df902a7b3feb4e72c5837f8509a062a12e1f03872bc2fe0b2277fd3064",
+    "size": 80959,
+    "classification": "upstream dependency",
+    "experiment": "OT input resources",
+    "reason": "Available dataset, pretrained embedding, graph annotation, or gene identifier mapping used by historical OT configurations; original origin/terms are not inferred."
+  },
+  {
+    "source": "ensemblids/dixit_ensembl_ids.txt",
+    "destination": "inputs/ensemblids/dixit_ensembl_ids.txt",
+    "sha256": "c52f1bca1fea762fcca7a72b2f25f5a0ac79673141f7b6f133f347365f4c55f5",
+    "size": 84378,
+    "classification": "upstream dependency",
+    "experiment": "OT input resources",
+    "reason": "Available dataset, pretrained embedding, graph annotation, or gene identifier mapping used by historical OT configurations; original origin/terms are not inferred."
+  },
+  {
+    "source": "ensemblids/norman_ensembl_ids.txt",
+    "destination": "inputs/ensemblids/norman_ensembl_ids.txt",
+    "sha256": "c57a90ec31b769f13eb451a633aca823c8214187f624983e1e9501867dd0e327",
+    "size": 80719,
+    "classification": "upstream dependency",
+    "experiment": "OT input resources",
+    "reason": "Available dataset, pretrained embedding, graph annotation, or gene identifier mapping used by historical OT configurations; original origin/terms are not inferred."
+  },
+  {
+    "source": "ensemblids/replogle_k562_essential_ensembl_ids.txt",
+    "destination": "inputs/ensemblids/replogle_k562_essential_ensembl_ids.txt",
+    "sha256": "4fd4abb3cb94cb917d79f7a3798423f794dbce0827c4060a7a34602fcc8f8f62",
+    "size": 79999,
+    "classification": "upstream dependency",
+    "experiment": "OT input resources",
+    "reason": "Available dataset, pretrained embedding, graph annotation, or gene identifier mapping used by historical OT configurations; original origin/terms are not inferred."
+  },
+  {
+    "source": "datasets/adamson.h5ad",
+    "destination": "inputs/datasets/adamson.h5ad",
+    "sha256": "c8d3ba81308d7e71e7b6dedb01ece3f26f5785be13ac5528c530394d7caec42a",
+    "size": 624438144,
+    "classification": "upstream dependency",
+    "experiment": "OT input resources",
+    "reason": "Available dataset, pretrained embedding, graph annotation, or gene identifier mapping used by historical OT configurations; original origin/terms are not inferred."
+  },
+  {
+    "source": "PCNet2.2_graph.pkl",
+    "resolved_source": "/home/saigum/Downloads/PCNet2.2_graph.pkl",
+    "source_symlink": "/home/saigum/Downloads/PCNet2.2_graph.pkl",
+    "destination": "inputs/PCNet2.2_graph.pkl",
+    "sha256": "84c30606aac0910df709741fddc0859919749ffda2b74d76771faa60f3c190be",
+    "size": 50220023,
+    "mtime_ns": 1776021566722616906,
+    "classification": "upstream dependency",
+    "experiment": "PCNet transport extension",
+    "reason": "Available graph input; copied as independent regular file from the historical symlink target."
+  }
+]

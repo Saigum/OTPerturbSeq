@@ -1,0 +1,16 @@
+{
+  "files_examined": 48,
+  "broken_historical_files": [
+    {
+      "path": "snapshots/supplement/distributed_main.py",
+      "error": "invalid syntax (<unknown>, line 590)",
+      "supported": false
+    },
+    {
+      "path": "snapshots/supplement/tra.py",
+      "error": "invalid syntax (<unknown>, line 2)",
+      "supported": false
+    }
+  ],
+  "note": "Parsing only; runtime support is limited to the registered portable package. Historical files remain unmodified."
+}

@@ -1,0 +1,1334 @@
+{
+  "entries": [
+    {
+      "source_relative_path": "saigum@ada~/replogle_grouped_results/make_plots.py",
+      "destination": "snapshots/nfset_replogle_grouped_results/make_plots.py",
+      "sha256": "d496f48790337e5ce72a68766206fb7187c96036fb3444a7c22fa9e3f1b4f1dd",
+      "size": 7920,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "saigum@ada~/replogle_grouped_results/summary_metrics.json",
+      "destination": "snapshots/nfset_replogle_grouped_results/summary_metrics.json",
+      "sha256": "af2fce9ca6714dde1a670f9d6db17926f38513dd55f25f41a6cad5324019cb82",
+      "size": 46786,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "saigum@ada~/replogle_grouped_results/collection_failures.json",
+      "destination": "snapshots/otgenepert_vs_retrieval_v3/failures.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2,
+      "classification": "comparison_context",
+      "experiment_identity": "benchmark_runs/otgenepert_vs_retrieval_v3",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "saigum@ada~/replogle_grouped_results/txpert_metrics_merge_audit.json",
+      "destination": "snapshots/nfset_replogle_grouped_results/txpert_metrics_merge_audit.json",
+      "sha256": "6864c2bc426c29940d93a3f45ab3a09c6cd6688812cd7d34bad526ebb8a37d4d",
+      "size": 375,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "saigum@ada~/replogle_grouped_results/fold_metrics.json",
+      "destination": "snapshots/nfset_replogle_grouped_results/fold_metrics.json",
+      "sha256": "c2bc4bdea5cb5a56194642ab08bc0c814a98564511837ba15915c98595e65e0c",
+      "size": 166315,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "saigum@ada~/replogle_grouped_results/merge_txpert_metrics.py",
+      "destination": "snapshots/nfset_replogle_grouped_results/merge_txpert_metrics.py",
+      "sha256": "fa5ca5dfa0414dbb3d1959dcf9f53852a6e40471e5a88745c07a46e1756b233b",
+      "size": 4429,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "saigum@ada~/replogle_grouped_results/summary_metrics.csv",
+      "destination": "snapshots/nfset_replogle_grouped_results/summary_metrics.csv",
+      "sha256": "7ede787ba49b0bbc75e8c704dabed95db51e36002b1f4023c0c1ffec3427ded6",
+      "size": 20179,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "saigum@ada~/replogle_grouped_results/fold_metrics.csv",
+      "destination": "snapshots/nfset_replogle_grouped_results/fold_metrics.csv",
+      "sha256": "af5428da04d3621318496775fa317fa73828bac4d50115d104a76750448d752d",
+      "size": 67397,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "saigum@ada~/replogle_grouped_results/__pycache__/make_plots.cpython-310.pyc",
+      "destination": "snapshots/nfset_replogle_grouped_results/__pycache__/make_plots.cpython-310.pyc",
+      "sha256": "0630c62c4399bcccbb314ca4bd2bfdbfd8691dc3290de6bc2d77eb401af2d265",
+      "size": 9122,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "saigum@ada~/replogle_grouped_results/plots/replogle_rpe1_essential_metric_comparison.png",
+      "destination": "snapshots/nfset_replogle_grouped_results/plots/replogle_rpe1_essential_metric_comparison.png",
+      "sha256": "514ce1c132bd6772ded8d11f3fb619d580bd6566b45dffaf9cab4256c11ea93d",
+      "size": 302728,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "saigum@ada~/replogle_grouped_results/plots/model_rankings_across_datasets.pdf",
+      "destination": "snapshots/nfset_replogle_grouped_results/plots/model_rankings_across_datasets.pdf",
+      "sha256": "619aecee6f6caa0fd1460c3063d2375a74687854d5540577938c7b63594bca1e",
+      "size": 43471,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "saigum@ada~/replogle_grouped_results/plots/replogle_rpe1_essential_metric_comparison.pdf",
+      "destination": "snapshots/nfset_replogle_grouped_results/plots/replogle_rpe1_essential_metric_comparison.pdf",
+      "sha256": "50cf82e8042becac521e6bc99066d3761985ff33f817f97e2fab6ac5532ed76d",
+      "size": 42845,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "saigum@ada~/replogle_grouped_results/plots/replogle_k562_essential_metric_barplots.png",
+      "destination": "snapshots/nfset_replogle_grouped_results/plots/replogle_k562_essential_metric_barplots.png",
+      "sha256": "f599b8dc591f616c3962ca690d8cc532104835ca5bce670aad7797567b9fdea6",
+      "size": 424337,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "saigum@ada~/replogle_grouped_results/plots/replogle_k562_essential_metric_barplots.pdf",
+      "destination": "snapshots/nfset_replogle_grouped_results/plots/replogle_k562_essential_metric_barplots.pdf",
+      "sha256": "7cc701b1cc98f647a8307dc7d348c61ebf9404b71d6cb79d110cf5d3df0b8905",
+      "size": 42726,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "saigum@ada~/replogle_grouped_results/plots/model_rankings_across_datasets.png",
+      "destination": "snapshots/nfset_replogle_grouped_results/plots/model_rankings_across_datasets.png",
+      "sha256": "73582d7c543c167f550b4799e53cdad6568f61bbd4671ce30a487d483ea7f4c7",
+      "size": 354902,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "saigum@ada~/replogle_grouped_results/plots/replogle_k562_essential_metric_comparison.pdf",
+      "destination": "snapshots/nfset_replogle_grouped_results/plots/replogle_k562_essential_metric_comparison.pdf",
+      "sha256": "570aa2a509c6ff235aac907deaebb61ab46ffb6d8b074104c37e82b0f2e4ea80",
+      "size": 43892,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "saigum@ada~/replogle_grouped_results/plots/replogle_k562_essential_metric_comparison.png",
+      "destination": "snapshots/nfset_replogle_grouped_results/plots/replogle_k562_essential_metric_comparison.png",
+      "sha256": "93b10bd6211f215bd550bc17758b412fe9c8e2b28ee87504f974b24485cb7abb",
+      "size": 307258,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "collected_model_metrics_20260702/combined_comparison/summary_metrics.json",
+      "destination": "snapshots/retrieval_gears_otgenepert/summary_metrics.json",
+      "sha256": "d890514b92d93de0b7a2ff29ab61e69fb72d0e7a4e41e893f095371c035babdf",
+      "size": 14052,
+      "classification": "comparison_context",
+      "experiment_identity": "retrieval_gears_otgenepert",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "collected_model_metrics_20260702/combined_comparison/collection_failures.json",
+      "destination": "snapshots/retrieval_gears_otgenepert/collection_failures.json",
+      "sha256": "97ae1da961fc566832f922951401f91611d5c27f490883e4ca45437a34fd869e",
+      "size": 906,
+      "classification": "comparison_context",
+      "experiment_identity": "retrieval_gears_otgenepert",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "collected_model_metrics_20260702/combined_comparison/fold_metrics.json",
+      "destination": "snapshots/retrieval_gears_otgenepert/fold_metrics.json",
+      "sha256": "21edf719c522f4426db79d091cfaea2afc9901d587cc7f107ff2443438187450",
+      "size": 37877,
+      "classification": "comparison_context",
+      "experiment_identity": "retrieval_gears_otgenepert",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "collected_model_metrics_20260702/combined_comparison/summary_metrics.csv",
+      "destination": "snapshots/retrieval_gears_otgenepert/summary_metrics.csv",
+      "sha256": "0c2f58544a0f032f180a5d9b8f0d3ec306a03a2acc42618093113035fd348ce6",
+      "size": 5850,
+      "classification": "comparison_context",
+      "experiment_identity": "retrieval_gears_otgenepert",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "collected_model_metrics_20260702/combined_comparison/fold_metrics.csv",
+      "destination": "snapshots/retrieval_gears_otgenepert/fold_metrics.csv",
+      "sha256": "17cc67b9408474a16e58e25e720c4c0c54d63229426f7519a7165948d716c901",
+      "size": 17815,
+      "classification": "comparison_context",
+      "experiment_identity": "retrieval_gears_otgenepert",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "collected_model_metrics_20260702/combined_comparison/plots/adamson_baseline_vs_retrieval_vs_gears_fold_averaged.png",
+      "destination": "snapshots/retrieval_gears_otgenepert/plots/adamson_baseline_vs_retrieval_vs_gears_fold_averaged.png",
+      "sha256": "71d03ccdc920009c0461fd4004cc942f86db4888522cb9624356c13b655c2ec2",
+      "size": 143572,
+      "classification": "comparison_context",
+      "experiment_identity": "retrieval_gears_otgenepert",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "collected_model_metrics_20260702/combined_comparison/plots/dixit_baseline_vs_retrieval_vs_gears_fold_averaged.png",
+      "destination": "snapshots/retrieval_gears_otgenepert/plots/dixit_baseline_vs_retrieval_vs_gears_fold_averaged.png",
+      "sha256": "c1970d4a12b0b9b1d0712f758b77e3bffc03dba9f2a7df4aa767fdc69d4338b0",
+      "size": 130622,
+      "classification": "comparison_context",
+      "experiment_identity": "retrieval_gears_otgenepert",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "collected_model_metrics_20260702/combined_comparison/plots/norman_baseline_vs_retrieval_vs_gears_fold_averaged.png",
+      "destination": "snapshots/retrieval_gears_otgenepert/plots/norman_baseline_vs_retrieval_vs_gears_fold_averaged.png",
+      "sha256": "e884f456359f6bafb33f00a3ef08495c7ff49b1d6faa53d5ef2bb9afe3b3cf0c",
+      "size": 146582,
+      "classification": "comparison_context",
+      "experiment_identity": "retrieval_gears_otgenepert",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "thesis_proposal/00.LICENSE",
+      "destination": "snapshots/code/00.LICENSE",
+      "sha256": "8b1ba204bb69a0ade2bfcf65ef294a920f6bb361b317dba43c7ef29d96332b9b",
+      "size": 35148,
+      "classification": "project license",
+      "experiment_identity": "DistributedscNOT",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "code_manifest.json"
+    },
+    {
+      "source_relative_path": "src/neural_ode/datasets.py",
+      "destination": "snapshots/code/src/neural_ot/datasets.py",
+      "sha256": "8df1aa3edcd61777f5a81a2312e8df10a5a51ef4e0edb411c9b1c45368709af9",
+      "size": 34892,
+      "classification": "project implementation",
+      "experiment_identity": "neural_ot",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "code_manifest.json"
+    },
+    {
+      "source_relative_path": "src/neural_ode/neural_ode_main.py",
+      "destination": "snapshots/code/root/neural_ode_main.py",
+      "sha256": "a102e074e3046e60403ffcbb13941172e899b064cae85e5ef73da63777d0f4b6",
+      "size": 28900,
+      "classification": "mixed historical project implementation",
+      "experiment_identity": "mixed root experiments",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "code_manifest.json"
+    },
+    {
+      "source_relative_path": "src/neural_ode/neural_ode_models.py",
+      "destination": "snapshots/code/root/neural_ode_models.py",
+      "sha256": "f7762cc474b3245f56306a25f36cbb66408022c1d6fb301016183c891b597b1b",
+      "size": 6231,
+      "classification": "mixed historical project implementation",
+      "experiment_identity": "mixed root experiments",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "code_manifest.json"
+    },
+    {
+      "source_relative_path": "final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/make_plots.py",
+      "destination": "snapshots/nfset_replogle_grouped_results/make_plots.py",
+      "sha256": "d496f48790337e5ce72a68766206fb7187c96036fb3444a7c22fa9e3f1b4f1dd",
+      "size": 7920,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/summary_metrics.json",
+      "destination": "snapshots/nfset_replogle_grouped_results/summary_metrics.json",
+      "sha256": "af2fce9ca6714dde1a670f9d6db17926f38513dd55f25f41a6cad5324019cb82",
+      "size": 46786,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/collection_failures.json",
+      "destination": "snapshots/otgenepert_vs_retrieval_v3/failures.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2,
+      "classification": "comparison_context",
+      "experiment_identity": "benchmark_runs/otgenepert_vs_retrieval_v3",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/txpert_metrics_merge_audit.json",
+      "destination": "snapshots/nfset_replogle_grouped_results/txpert_metrics_merge_audit.json",
+      "sha256": "6864c2bc426c29940d93a3f45ab3a09c6cd6688812cd7d34bad526ebb8a37d4d",
+      "size": 375,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/fold_metrics.json",
+      "destination": "snapshots/nfset_replogle_grouped_results/fold_metrics.json",
+      "sha256": "c2bc4bdea5cb5a56194642ab08bc0c814a98564511837ba15915c98595e65e0c",
+      "size": 166315,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/merge_txpert_metrics.py",
+      "destination": "snapshots/nfset_replogle_grouped_results/merge_txpert_metrics.py",
+      "sha256": "fa5ca5dfa0414dbb3d1959dcf9f53852a6e40471e5a88745c07a46e1756b233b",
+      "size": 4429,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/summary_metrics.csv",
+      "destination": "snapshots/nfset_replogle_grouped_results/summary_metrics.csv",
+      "sha256": "7ede787ba49b0bbc75e8c704dabed95db51e36002b1f4023c0c1ffec3427ded6",
+      "size": 20179,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/fold_metrics.csv",
+      "destination": "snapshots/nfset_replogle_grouped_results/fold_metrics.csv",
+      "sha256": "af5428da04d3621318496775fa317fa73828bac4d50115d104a76750448d752d",
+      "size": 67397,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/__pycache__/make_plots.cpython-310.pyc",
+      "destination": "snapshots/nfset_replogle_grouped_results/__pycache__/make_plots.cpython-310.pyc",
+      "sha256": "0630c62c4399bcccbb314ca4bd2bfdbfd8691dc3290de6bc2d77eb401af2d265",
+      "size": 9122,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_rpe1_essential_metric_comparison.png",
+      "destination": "snapshots/nfset_replogle_grouped_results/plots/replogle_rpe1_essential_metric_comparison.png",
+      "sha256": "514ce1c132bd6772ded8d11f3fb619d580bd6566b45dffaf9cab4256c11ea93d",
+      "size": 302728,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/model_rankings_across_datasets.pdf",
+      "destination": "snapshots/nfset_replogle_grouped_results/plots/model_rankings_across_datasets.pdf",
+      "sha256": "619aecee6f6caa0fd1460c3063d2375a74687854d5540577938c7b63594bca1e",
+      "size": 43471,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_rpe1_essential_metric_comparison.pdf",
+      "destination": "snapshots/nfset_replogle_grouped_results/plots/replogle_rpe1_essential_metric_comparison.pdf",
+      "sha256": "50cf82e8042becac521e6bc99066d3761985ff33f817f97e2fab6ac5532ed76d",
+      "size": 42845,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_k562_essential_metric_barplots.png",
+      "destination": "snapshots/nfset_replogle_grouped_results/plots/replogle_k562_essential_metric_barplots.png",
+      "sha256": "f599b8dc591f616c3962ca690d8cc532104835ca5bce670aad7797567b9fdea6",
+      "size": 424337,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_k562_essential_metric_barplots.pdf",
+      "destination": "snapshots/nfset_replogle_grouped_results/plots/replogle_k562_essential_metric_barplots.pdf",
+      "sha256": "7cc701b1cc98f647a8307dc7d348c61ebf9404b71d6cb79d110cf5d3df0b8905",
+      "size": 42726,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/model_rankings_across_datasets.png",
+      "destination": "snapshots/nfset_replogle_grouped_results/plots/model_rankings_across_datasets.png",
+      "sha256": "73582d7c543c167f550b4799e53cdad6568f61bbd4671ce30a487d483ea7f4c7",
+      "size": 354902,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_k562_essential_metric_comparison.pdf",
+      "destination": "snapshots/nfset_replogle_grouped_results/plots/replogle_k562_essential_metric_comparison.pdf",
+      "sha256": "570aa2a509c6ff235aac907deaebb61ab46ffb6d8b074104c37e82b0f2e4ea80",
+      "size": 43892,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_k562_essential_metric_comparison.png",
+      "destination": "snapshots/nfset_replogle_grouped_results/plots/replogle_k562_essential_metric_comparison.png",
+      "sha256": "93b10bd6211f215bd550bc17758b412fe9c8e2b28ee87504f974b24485cb7abb",
+      "size": 307258,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "final_resultset/retrieval_family_results_three_datasets_with_txpert_and_metric_pretrain/collection_failures.json",
+      "destination": "snapshots/otgenepert_vs_retrieval_v3/failures.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2,
+      "classification": "comparison_context",
+      "experiment_identity": "benchmark_runs/otgenepert_vs_retrieval_v3",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "new_mercs/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/make_plots.py",
+      "destination": "snapshots/nfset_replogle_grouped_results/make_plots.py",
+      "sha256": "d496f48790337e5ce72a68766206fb7187c96036fb3444a7c22fa9e3f1b4f1dd",
+      "size": 7920,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "new_mercs/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/summary_metrics.json",
+      "destination": "snapshots/nfset_replogle_grouped_results/summary_metrics.json",
+      "sha256": "af2fce9ca6714dde1a670f9d6db17926f38513dd55f25f41a6cad5324019cb82",
+      "size": 46786,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "new_mercs/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/collection_failures.json",
+      "destination": "snapshots/otgenepert_vs_retrieval_v3/failures.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2,
+      "classification": "comparison_context",
+      "experiment_identity": "benchmark_runs/otgenepert_vs_retrieval_v3",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "new_mercs/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/txpert_metrics_merge_audit.json",
+      "destination": "snapshots/nfset_replogle_grouped_results/txpert_metrics_merge_audit.json",
+      "sha256": "6864c2bc426c29940d93a3f45ab3a09c6cd6688812cd7d34bad526ebb8a37d4d",
+      "size": 375,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "new_mercs/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/fold_metrics.json",
+      "destination": "snapshots/nfset_replogle_grouped_results/fold_metrics.json",
+      "sha256": "c2bc4bdea5cb5a56194642ab08bc0c814a98564511837ba15915c98595e65e0c",
+      "size": 166315,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "new_mercs/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/merge_txpert_metrics.py",
+      "destination": "snapshots/nfset_replogle_grouped_results/merge_txpert_metrics.py",
+      "sha256": "fa5ca5dfa0414dbb3d1959dcf9f53852a6e40471e5a88745c07a46e1756b233b",
+      "size": 4429,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "new_mercs/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/summary_metrics.csv",
+      "destination": "snapshots/nfset_replogle_grouped_results/summary_metrics.csv",
+      "sha256": "7ede787ba49b0bbc75e8c704dabed95db51e36002b1f4023c0c1ffec3427ded6",
+      "size": 20179,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "new_mercs/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/fold_metrics.csv",
+      "destination": "snapshots/nfset_replogle_grouped_results/fold_metrics.csv",
+      "sha256": "af5428da04d3621318496775fa317fa73828bac4d50115d104a76750448d752d",
+      "size": 67397,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "new_mercs/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/__pycache__/make_plots.cpython-310.pyc",
+      "destination": "snapshots/nfset_replogle_grouped_results/__pycache__/make_plots.cpython-310.pyc",
+      "sha256": "0630c62c4399bcccbb314ca4bd2bfdbfd8691dc3290de6bc2d77eb401af2d265",
+      "size": 9122,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "new_mercs/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_rpe1_essential_metric_comparison.png",
+      "destination": "snapshots/nfset_replogle_grouped_results/plots/replogle_rpe1_essential_metric_comparison.png",
+      "sha256": "514ce1c132bd6772ded8d11f3fb619d580bd6566b45dffaf9cab4256c11ea93d",
+      "size": 302728,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "new_mercs/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/model_rankings_across_datasets.pdf",
+      "destination": "snapshots/nfset_replogle_grouped_results/plots/model_rankings_across_datasets.pdf",
+      "sha256": "619aecee6f6caa0fd1460c3063d2375a74687854d5540577938c7b63594bca1e",
+      "size": 43471,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "new_mercs/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_rpe1_essential_metric_comparison.pdf",
+      "destination": "snapshots/nfset_replogle_grouped_results/plots/replogle_rpe1_essential_metric_comparison.pdf",
+      "sha256": "50cf82e8042becac521e6bc99066d3761985ff33f817f97e2fab6ac5532ed76d",
+      "size": 42845,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "new_mercs/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_k562_essential_metric_barplots.png",
+      "destination": "snapshots/nfset_replogle_grouped_results/plots/replogle_k562_essential_metric_barplots.png",
+      "sha256": "f599b8dc591f616c3962ca690d8cc532104835ca5bce670aad7797567b9fdea6",
+      "size": 424337,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "new_mercs/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_k562_essential_metric_barplots.pdf",
+      "destination": "snapshots/nfset_replogle_grouped_results/plots/replogle_k562_essential_metric_barplots.pdf",
+      "sha256": "7cc701b1cc98f647a8307dc7d348c61ebf9404b71d6cb79d110cf5d3df0b8905",
+      "size": 42726,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "new_mercs/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/model_rankings_across_datasets.png",
+      "destination": "snapshots/nfset_replogle_grouped_results/plots/model_rankings_across_datasets.png",
+      "sha256": "73582d7c543c167f550b4799e53cdad6568f61bbd4671ce30a487d483ea7f4c7",
+      "size": 354902,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "new_mercs/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_k562_essential_metric_comparison.pdf",
+      "destination": "snapshots/nfset_replogle_grouped_results/plots/replogle_k562_essential_metric_comparison.pdf",
+      "sha256": "570aa2a509c6ff235aac907deaebb61ab46ffb6d8b074104c37e82b0f2e4ea80",
+      "size": 43892,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "new_mercs/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_k562_essential_metric_comparison.png",
+      "destination": "snapshots/nfset_replogle_grouped_results/plots/replogle_k562_essential_metric_comparison.png",
+      "sha256": "93b10bd6211f215bd550bc17758b412fe9c8e2b28ee87504f974b24485cb7abb",
+      "size": 307258,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "new_mercs/final_resultset/retrieval_family_results_three_datasets_with_txpert_and_metric_pretrain/collection_failures.json",
+      "destination": "snapshots/otgenepert_vs_retrieval_v3/failures.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2,
+      "classification": "comparison_context",
+      "experiment_identity": "benchmark_runs/otgenepert_vs_retrieval_v3",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "norman_multigene_retrieval_seen_context/runs/norman/retrieval_only_metric_pretrain_finetune/zero_seen/condition_predictions_index.json",
+      "destination": "snapshots/norman_multigene_otgenepert/runs/zero_seen/condition_predictions_index.json",
+      "sha256": "06d2c1c50e9041cd68b56284de6b1a47be7d74bdc1f3bd8e480cf8efb31e03a0",
+      "size": 1485,
+      "classification": "upstream_baseline_result",
+      "experiment_identity": "norman_multigene_retrieval_seen_context/runs/norman/otgenepert",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "norman_multigene_retrieval_seen_context/runs/norman/retrieval_only_metric_pretrain_finetune/two_seen/condition_predictions_index.json",
+      "destination": "snapshots/norman_multigene_otgenepert/runs/two_seen/condition_predictions_index.json",
+      "sha256": "1614a695dcbdf91f9f2a9837aec10960edb654c4d1fbf80566c582e74a49cfdd",
+      "size": 694,
+      "classification": "upstream_baseline_result",
+      "experiment_identity": "norman_multigene_retrieval_seen_context/runs/norman/otgenepert",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "norman_multigene_retrieval_seen_context/runs/norman/retrieval_only_metric_pretrain_finetune/one_seen/condition_predictions_index.json",
+      "destination": "snapshots/norman_multigene_otgenepert/runs/one_seen/condition_predictions_index.json",
+      "sha256": "f4652cfc1bf80264e0ae048e79048772f735572ab1153987d6c95b24ce31f336",
+      "size": 1128,
+      "classification": "upstream_baseline_result",
+      "experiment_identity": "norman_multigene_retrieval_seen_context/runs/norman/otgenepert",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "norman_multigene_retrieval_seen_context/runs/norman/retrieval_composed_delta/zero_seen/condition_predictions_index.json",
+      "destination": "snapshots/norman_multigene_otgenepert/runs/zero_seen/condition_predictions_index.json",
+      "sha256": "06d2c1c50e9041cd68b56284de6b1a47be7d74bdc1f3bd8e480cf8efb31e03a0",
+      "size": 1485,
+      "classification": "upstream_baseline_result",
+      "experiment_identity": "norman_multigene_retrieval_seen_context/runs/norman/otgenepert",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "norman_multigene_retrieval_seen_context/runs/norman/retrieval_composed_delta/two_seen/condition_predictions_index.json",
+      "destination": "snapshots/norman_multigene_otgenepert/runs/two_seen/condition_predictions_index.json",
+      "sha256": "1614a695dcbdf91f9f2a9837aec10960edb654c4d1fbf80566c582e74a49cfdd",
+      "size": 694,
+      "classification": "upstream_baseline_result",
+      "experiment_identity": "norman_multigene_retrieval_seen_context/runs/norman/otgenepert",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "norman_multigene_retrieval_seen_context/runs/norman/retrieval_composed_delta/one_seen/condition_predictions_index.json",
+      "destination": "snapshots/norman_multigene_otgenepert/runs/one_seen/condition_predictions_index.json",
+      "sha256": "f4652cfc1bf80264e0ae048e79048772f735572ab1153987d6c95b24ce31f336",
+      "size": 1128,
+      "classification": "upstream_baseline_result",
+      "experiment_identity": "norman_multigene_retrieval_seen_context/runs/norman/otgenepert",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "norman_multigene_retrieval_seen_context/reports/collection_failures.json",
+      "destination": "snapshots/otgenepert_vs_retrieval_v3/failures.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2,
+      "classification": "comparison_context",
+      "experiment_identity": "benchmark_runs/otgenepert_vs_retrieval_v3",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "scratch/saigum/DistributedscNOT/retrieval_gears_otgenepert/replogle_grouped_results/collection_failures.json",
+      "destination": "snapshots/otgenepert_vs_retrieval_v3/failures.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2,
+      "classification": "comparison_context",
+      "experiment_identity": "benchmark_runs/otgenepert_vs_retrieval_v3",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "scratch/saigum/DistributedscNOT/retrieval_gears_otgenepert/replogle_grouped_results/__pycache__/make_plots.cpython-310.pyc",
+      "destination": "snapshots/nfset_replogle_grouped_results/__pycache__/make_plots.cpython-310.pyc",
+      "sha256": "0630c62c4399bcccbb314ca4bd2bfdbfd8691dc3290de6bc2d77eb401af2d265",
+      "size": 9122,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "scratch/saigum/DistributedscNOT/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_rpe1_essential_metric_comparison.png",
+      "destination": "snapshots/nfset_replogle_grouped_results/plots/replogle_rpe1_essential_metric_comparison.png",
+      "sha256": "514ce1c132bd6772ded8d11f3fb619d580bd6566b45dffaf9cab4256c11ea93d",
+      "size": 302728,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "scratch/saigum/DistributedscNOT/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_k562_essential_metric_barplots.png",
+      "destination": "snapshots/nfset_replogle_grouped_results/plots/replogle_k562_essential_metric_barplots.png",
+      "sha256": "f599b8dc591f616c3962ca690d8cc532104835ca5bce670aad7797567b9fdea6",
+      "size": 424337,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "scratch/saigum/DistributedscNOT/retrieval_gears_otgenepert/replogle_grouped_results/plots/model_rankings_across_datasets.png",
+      "destination": "snapshots/nfset_replogle_grouped_results/plots/model_rankings_across_datasets.png",
+      "sha256": "73582d7c543c167f550b4799e53cdad6568f61bbd4671ce30a487d483ea7f4c7",
+      "size": 354902,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "scratch/saigum/DistributedscNOT/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_k562_essential_metric_comparison.png",
+      "destination": "snapshots/nfset_replogle_grouped_results/plots/replogle_k562_essential_metric_comparison.png",
+      "sha256": "93b10bd6211f215bd550bc17758b412fe9c8e2b28ee87504f974b24485cb7abb",
+      "size": 307258,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "retrieval_family_results_three_datasets_with_txpert/collection_failures.json",
+      "destination": "snapshots/otgenepert_vs_retrieval_v3/failures.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2,
+      "classification": "comparison_context",
+      "experiment_identity": "benchmark_runs/otgenepert_vs_retrieval_v3",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "all_available_retrieval_model_results_20260720/duplicate_rows_skipped.json",
+      "destination": "snapshots/otgenepert_vs_retrieval_v3/failures.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2,
+      "classification": "comparison_context",
+      "experiment_identity": "benchmark_runs/otgenepert_vs_retrieval_v3",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "retrieval_family_results_three_datasets/collection_failures.json",
+      "destination": "snapshots/otgenepert_vs_retrieval_v3/failures.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2,
+      "classification": "comparison_context",
+      "experiment_identity": "benchmark_runs/otgenepert_vs_retrieval_v3",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "new_retrieval_results/collection_failures.json",
+      "destination": "snapshots/otgenepert_vs_retrieval_v3/failures.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2,
+      "classification": "comparison_context",
+      "experiment_identity": "benchmark_runs/otgenepert_vs_retrieval_v3",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "nfset/final_resultset/retrieval_family_results_three_datasets_with_txpert_and_metric_pretrain/collection_failures.json",
+      "destination": "snapshots/otgenepert_vs_retrieval_v3/failures.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2,
+      "classification": "comparison_context",
+      "experiment_identity": "benchmark_runs/otgenepert_vs_retrieval_v3",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "replogle_k562_essential/baseline/fold_0/ot_gene_pert_metrics.json",
+      "destination": "snapshots/archive/ot_gene_pert_metrics_jsons.zip!/replogle_k562_essential/baseline/fold_0/ot_gene_pert_metrics.json",
+      "sha256": "5e2a18c20f3bfa748842b1b9c8a125578d00bf0807369ea07d0b85963e741951",
+      "size": 751,
+      "classification": "comparison_context",
+      "experiment_identity": "archive member in ot_gene_pert_metrics_jsons.zip",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "benchmark_runs/otgenepert_vs_retrieval_adamson_only/adamson/runs/retrieval_prior/ot_gene_pert_model.pth",
+      "destination": "snapshots/archive/adamson_benchmark_vs_retrieval.zip!/benchmark_runs/otgenepert_vs_retrieval_adamson_only/adamson/runs/retrieval_prior/ot_gene_pert_model.pth",
+      "sha256": "27de034b74764473b6b4fd61080adc171f03f771ba73df7aa7846f944ffcd818",
+      "size": 52065816,
+      "classification": "comparison_context",
+      "experiment_identity": "archive member in adamson_benchmark_vs_retrieval.zip",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "benchmark_runs/fivefold_reruns/adamson_norman_dixit_rerun_20260630/reports/plots/dixit_baseline_vs_retrieval_fold_averaged.png",
+      "destination": "snapshots/collected_otgenepert_retrieval_reports/plots/dixit_baseline_vs_retrieval_fold_averaged.png",
+      "sha256": "1c47137ee394075556a92fb0c5b8d881af28ffe323a0caba3e3c0eb91b53bc8c",
+      "size": 117998,
+      "classification": "comparison_context",
+      "experiment_identity": "collected_model_metrics_20260702/otgenepert_retrieval_reports",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "benchmark_runs/fivefold_reruns/adamson_norman_dixit_rerun_20260630/reports/plots/norman_baseline_vs_retrieval_fold_averaged.png",
+      "destination": "snapshots/collected_otgenepert_retrieval_reports/plots/norman_baseline_vs_retrieval_fold_averaged.png",
+      "sha256": "62857ed9c86b56cfe20516c566f2a45404c346507a93c1e0cd83afaae60d474d",
+      "size": 126185,
+      "classification": "comparison_context",
+      "experiment_identity": "collected_model_metrics_20260702/otgenepert_retrieval_reports",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "benchmark_runs/fivefold_reruns/adamson_norman_dixit_rerun_20260630/reports/plots/adamson_baseline_vs_retrieval_fold_averaged.png",
+      "destination": "snapshots/collected_otgenepert_retrieval_reports/plots/adamson_baseline_vs_retrieval_fold_averaged.png",
+      "sha256": "66beba29750f5eca3c8699a7837472533b077221b9e7ac1663ceb54a5dadd0f9",
+      "size": 124591,
+      "classification": "comparison_context",
+      "experiment_identity": "collected_model_metrics_20260702/otgenepert_retrieval_reports",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "benchmark_runs/norman_multigene_retrieval_seen_context/generated_configs/norman/otgenepert/zero_seen.yaml",
+      "destination": "snapshots/norman_multigene_otgenepert/configs/zero_seen.yaml",
+      "sha256": "e9a3a4239f75b104b8b4a7bb4b42b8510a6bc1a5899009e69c9d18dd2bdba911",
+      "size": 2097,
+      "classification": "project_ot_extension_result",
+      "experiment_identity": "norman_multigene_retrieval_seen_context/generated_configs/norman/otgenepert",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "benchmark_runs/norman_multigene_retrieval_seen_context/generated_configs/norman/otgenepert/one_seen.yaml",
+      "destination": "snapshots/norman_multigene_otgenepert/configs/one_seen.yaml",
+      "sha256": "f588547d6daf702f6af6e46a3ec2787a64196679a7e7f8688095465eb81334d5",
+      "size": 2094,
+      "classification": "project_ot_extension_result",
+      "experiment_identity": "norman_multigene_retrieval_seen_context/generated_configs/norman/otgenepert",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "benchmark_runs/norman_multigene_retrieval_seen_context/generated_configs/norman/otgenepert/two_seen.yaml",
+      "destination": "snapshots/norman_multigene_otgenepert/configs/two_seen.yaml",
+      "sha256": "e3bdfc1eda0dae6ce50e6bbe8ceac74587a3dc7c470f3b27ba0fbcc36348d103",
+      "size": 2094,
+      "classification": "project_ot_extension_result",
+      "experiment_identity": "norman_multigene_retrieval_seen_context/generated_configs/norman/otgenepert",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "benchmark_runs/otgenepert_vs_retrieval_dixit_norman_4gpu/dixit/runs/retrieval_prior/ot_gene_pert_model.pth",
+      "destination": "snapshots/archive/dixit_norman_benchmark_vs_retrieval.zip!/benchmark_runs/otgenepert_vs_retrieval_dixit_norman_4gpu/dixit/runs/retrieval_prior/ot_gene_pert_model.pth",
+      "sha256": "695c02c7ff686ab339b5fdd40e6e953a9dc23501dd5abf75e2edc9f305bdfa7a",
+      "size": 51631320,
+      "classification": "comparison_context",
+      "experiment_identity": "archive member in dixit_norman_benchmark_vs_retrieval.zip",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "benchmark_runs/otgenepert_vs_retrieval_dixit_norman_4gpu/norman/runs/retrieval_prior/ot_gene_pert_model.pth",
+      "destination": "snapshots/archive/dixit_norman_benchmark_vs_retrieval.zip!/benchmark_runs/otgenepert_vs_retrieval_dixit_norman_4gpu/norman/runs/retrieval_prior/ot_gene_pert_model.pth",
+      "sha256": "35409cf2fc06446c7f8d0c544b03f3f462cf1e7b7ec89802aab4664d2f2a886b",
+      "size": 47268440,
+      "classification": "comparison_context",
+      "experiment_identity": "archive member in dixit_norman_benchmark_vs_retrieval.zip",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "benchmark_runs/benchmark_runs/single_gene/dixit/per_pert_deeper_metrics.csv",
+      "destination": "snapshots/single_gene/dixit/per_pert_deeper_metrics.csv",
+      "sha256": "c15b03f91ab8a3cd2f276b62c2d6a41490b1d5b65d5d7a3921a7f223b4caa120",
+      "size": 24,
+      "classification": "comparison_context",
+      "experiment_identity": "benchmark_runs/single_gene",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "benchmark_runs/benchmark_runs/single_gene/dixit/per_pert_metrics.csv",
+      "destination": "snapshots/single_gene/dixit/per_pert_metrics.csv",
+      "sha256": "bebda90f72bf764bd0846c5d885738c22b36f82836bf82148d91e794ec24eae0",
+      "size": 97,
+      "classification": "comparison_context",
+      "experiment_identity": "benchmark_runs/single_gene",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "benchmark_runs/benchmark_runs/single_gene/dixit/split_genes.json",
+      "destination": "snapshots/single_gene/dixit/split_genes.json",
+      "sha256": "90126469b7ddcee445f513b1785f216a55199b3aec5aa76565aab476fbce64a6",
+      "size": 278,
+      "classification": "comparison_context",
+      "experiment_identity": "benchmark_runs/single_gene",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "benchmark_runs/benchmark_runs/single_gene/dixit/per_pert_non_dropout_metrics.csv",
+      "destination": "snapshots/single_gene/dixit/per_pert_deeper_metrics.csv",
+      "sha256": "c15b03f91ab8a3cd2f276b62c2d6a41490b1d5b65d5d7a3921a7f223b4caa120",
+      "size": 24,
+      "classification": "comparison_context",
+      "experiment_identity": "benchmark_runs/single_gene",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "benchmark_runs/benchmark_runs/single_gene/dixit/model/model.pt",
+      "destination": "snapshots/single_gene/dixit/model/model.pt",
+      "sha256": "ea8a45deb8cdc287bdaefa5cdf98035280521f3e00395aea1eebe6653516cc3f",
+      "size": 9217907,
+      "classification": "comparison_context",
+      "experiment_identity": "benchmark_runs/single_gene",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "benchmark_runs/benchmark_runs/single_gene/adamson/split_genes.json",
+      "destination": "snapshots/single_gene/adamson/split_genes.json",
+      "sha256": "cad449d73b32ace9e79ed1026ba4b8a59458b3ae6b607a3d70024aed35a079e7",
+      "size": 1119,
+      "classification": "comparison_context",
+      "experiment_identity": "benchmark_runs/single_gene",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "benchmark_runs/benchmark_runs/single_gene/norman/split_genes.json",
+      "destination": "snapshots/single_gene/norman/split_genes.json",
+      "sha256": "971694220a3c88cbd7f41495a04a34a2ef3e1395b356a5eb11d7a04033d221e6",
+      "size": 1390,
+      "classification": "comparison_context",
+      "experiment_identity": "benchmark_runs/single_gene",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "benchmark_runs/otgenepert_vs_retrieval_v3/dixit/runs/retrieval_prior/ot_gene_pert_model.pth",
+      "destination": "snapshots/archive/retrieval_vs_otgenepert.zip!/benchmark_runs/otgenepert_vs_retrieval_v3/dixit/runs/retrieval_prior/ot_gene_pert_model.pth",
+      "sha256": "244473b32f696dfadd3f8cadd9935f735af2aab03d075fef139b3f88df87acbc",
+      "size": 24367064,
+      "classification": "comparison_context",
+      "experiment_identity": "archive member in retrieval_vs_otgenepert.zip",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "benchmark_runs/otgenepert_vs_retrieval_v3/adamson/runs/retrieval_prior/ot_gene_pert_model.pth",
+      "destination": "snapshots/archive/retrieval_vs_otgenepert.zip!/benchmark_runs/otgenepert_vs_retrieval_v3/adamson/runs/retrieval_prior/ot_gene_pert_model.pth",
+      "sha256": "0cbbf808e1cfc52a2d163b03464119242d27bfad1f09000150f140e650efbac5",
+      "size": 52065816,
+      "classification": "comparison_context",
+      "experiment_identity": "archive member in retrieval_vs_otgenepert.zip",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "benchmark_runs/otgenepert_vs_retrieval_v3/replogle_rpe1_essential/runs/retrieval_prior/ot_gene_pert_model.pth",
+      "destination": "snapshots/archive/retrieval_vs_otgenepert.zip!/benchmark_runs/otgenepert_vs_retrieval_v3/replogle_rpe1_essential/runs/retrieval_prior/ot_gene_pert_model.pth",
+      "sha256": "7ccda5ee442484971b9b44071a7593ecaa0168783a9020e1517899c3427e0042",
+      "size": 24367064,
+      "classification": "comparison_context",
+      "experiment_identity": "archive member in retrieval_vs_otgenepert.zip",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "benchmark_runs/otgenepert_vs_retrieval_v3/replogle_k562_essential/runs/retrieval_prior/ot_gene_pert_model.pth",
+      "destination": "snapshots/archive/retrieval_vs_otgenepert.zip!/benchmark_runs/otgenepert_vs_retrieval_v3/replogle_k562_essential/runs/retrieval_prior/ot_gene_pert_model.pth",
+      "sha256": "f9fe446811625f08da82d7f56e7f0e84c079e0a36b06c529e7bc5f441cb6d4a0",
+      "size": 24367064,
+      "classification": "comparison_context",
+      "experiment_identity": "archive member in retrieval_vs_otgenepert.zip",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "benchmark_runs/otgenepert_vs_retrieval_v3/norman/runs/retrieval_prior/ot_gene_pert_model.pth",
+      "destination": "snapshots/archive/retrieval_vs_otgenepert.zip!/benchmark_runs/otgenepert_vs_retrieval_v3/norman/runs/retrieval_prior/ot_gene_pert_model.pth",
+      "sha256": "9e1817297426321b7f1ff00cb444a6c9010bc6361fdcd5c8020191c8e91807eb",
+      "size": 24367064,
+      "classification": "comparison_context",
+      "experiment_identity": "archive member in retrieval_vs_otgenepert.zip",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "testing_playground/ensembl_id_datasets_version.py",
+      "destination": "snapshots/supplement/ensembl_id_datasets_version.py",
+      "sha256": "303eb382ccee2b833e2d08d37887311088913a3b6e1e9dffd74675b32f0cd0d7",
+      "size": 14711,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "supplement_manifest.json"
+    },
+    {
+      "source_relative_path": "godfinal/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/make_plots.py",
+      "destination": "snapshots/nfset_replogle_grouped_results/make_plots.py",
+      "sha256": "d496f48790337e5ce72a68766206fb7187c96036fb3444a7c22fa9e3f1b4f1dd",
+      "size": 7920,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "godfinal/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/summary_metrics.json",
+      "destination": "snapshots/nfset_replogle_grouped_results/summary_metrics.json",
+      "sha256": "af2fce9ca6714dde1a670f9d6db17926f38513dd55f25f41a6cad5324019cb82",
+      "size": 46786,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "godfinal/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/collection_failures.json",
+      "destination": "snapshots/otgenepert_vs_retrieval_v3/failures.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2,
+      "classification": "comparison_context",
+      "experiment_identity": "benchmark_runs/otgenepert_vs_retrieval_v3",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "godfinal/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/txpert_metrics_merge_audit.json",
+      "destination": "snapshots/nfset_replogle_grouped_results/txpert_metrics_merge_audit.json",
+      "sha256": "6864c2bc426c29940d93a3f45ab3a09c6cd6688812cd7d34bad526ebb8a37d4d",
+      "size": 375,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "godfinal/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/fold_metrics.json",
+      "destination": "snapshots/nfset_replogle_grouped_results/fold_metrics.json",
+      "sha256": "c2bc4bdea5cb5a56194642ab08bc0c814a98564511837ba15915c98595e65e0c",
+      "size": 166315,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "godfinal/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/merge_txpert_metrics.py",
+      "destination": "snapshots/nfset_replogle_grouped_results/merge_txpert_metrics.py",
+      "sha256": "fa5ca5dfa0414dbb3d1959dcf9f53852a6e40471e5a88745c07a46e1756b233b",
+      "size": 4429,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "godfinal/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/summary_metrics.csv",
+      "destination": "snapshots/nfset_replogle_grouped_results/summary_metrics.csv",
+      "sha256": "7ede787ba49b0bbc75e8c704dabed95db51e36002b1f4023c0c1ffec3427ded6",
+      "size": 20179,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "godfinal/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/fold_metrics.csv",
+      "destination": "snapshots/nfset_replogle_grouped_results/fold_metrics.csv",
+      "sha256": "af5428da04d3621318496775fa317fa73828bac4d50115d104a76750448d752d",
+      "size": 67397,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "godfinal/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/__pycache__/make_plots.cpython-310.pyc",
+      "destination": "snapshots/nfset_replogle_grouped_results/__pycache__/make_plots.cpython-310.pyc",
+      "sha256": "0630c62c4399bcccbb314ca4bd2bfdbfd8691dc3290de6bc2d77eb401af2d265",
+      "size": 9122,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "godfinal/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_rpe1_essential_metric_comparison.png",
+      "destination": "snapshots/nfset_replogle_grouped_results/plots/replogle_rpe1_essential_metric_comparison.png",
+      "sha256": "514ce1c132bd6772ded8d11f3fb619d580bd6566b45dffaf9cab4256c11ea93d",
+      "size": 302728,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "godfinal/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/model_rankings_across_datasets.pdf",
+      "destination": "snapshots/nfset_replogle_grouped_results/plots/model_rankings_across_datasets.pdf",
+      "sha256": "619aecee6f6caa0fd1460c3063d2375a74687854d5540577938c7b63594bca1e",
+      "size": 43471,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "godfinal/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_rpe1_essential_metric_comparison.pdf",
+      "destination": "snapshots/nfset_replogle_grouped_results/plots/replogle_rpe1_essential_metric_comparison.pdf",
+      "sha256": "50cf82e8042becac521e6bc99066d3761985ff33f817f97e2fab6ac5532ed76d",
+      "size": 42845,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "godfinal/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_k562_essential_metric_barplots.png",
+      "destination": "snapshots/nfset_replogle_grouped_results/plots/replogle_k562_essential_metric_barplots.png",
+      "sha256": "f599b8dc591f616c3962ca690d8cc532104835ca5bce670aad7797567b9fdea6",
+      "size": 424337,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "godfinal/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_k562_essential_metric_barplots.pdf",
+      "destination": "snapshots/nfset_replogle_grouped_results/plots/replogle_k562_essential_metric_barplots.pdf",
+      "sha256": "7cc701b1cc98f647a8307dc7d348c61ebf9404b71d6cb79d110cf5d3df0b8905",
+      "size": 42726,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "godfinal/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/model_rankings_across_datasets.png",
+      "destination": "snapshots/nfset_replogle_grouped_results/plots/model_rankings_across_datasets.png",
+      "sha256": "73582d7c543c167f550b4799e53cdad6568f61bbd4671ce30a487d483ea7f4c7",
+      "size": 354902,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "godfinal/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_k562_essential_metric_comparison.pdf",
+      "destination": "snapshots/nfset_replogle_grouped_results/plots/replogle_k562_essential_metric_comparison.pdf",
+      "sha256": "570aa2a509c6ff235aac907deaebb61ab46ffb6d8b074104c37e82b0f2e4ea80",
+      "size": 43892,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "godfinal/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_k562_essential_metric_comparison.png",
+      "destination": "snapshots/nfset_replogle_grouped_results/plots/replogle_k562_essential_metric_comparison.png",
+      "sha256": "93b10bd6211f215bd550bc17758b412fe9c8e2b28ee87504f974b24485cb7abb",
+      "size": 307258,
+      "classification": "comparison_context",
+      "experiment_identity": "nfset/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "godfinal/final_resultset/retrieval_family_results_three_datasets_with_txpert_and_metric_pretrain/collection_failures.json",
+      "destination": "snapshots/otgenepert_vs_retrieval_v3/failures.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2,
+      "classification": "comparison_context",
+      "experiment_identity": "benchmark_runs/otgenepert_vs_retrieval_v3",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "godfinal/ablation_study/code/original_source_bundle/tar_code/repo_deps/datasets.py",
+      "destination": "snapshots/code/src/neural_ot/datasets.py",
+      "sha256": "8df1aa3edcd61777f5a81a2312e8df10a5a51ef4e0edb411c9b1c45368709af9",
+      "size": 34892,
+      "classification": "project implementation",
+      "experiment_identity": "neural_ot",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "code_manifest.json"
+    },
+    {
+      "source_relative_path": "godfinal/ablation_study/code/original_source_bundle/tar_code/repo_deps/utils.py",
+      "destination": "snapshots/code/root/utils.py",
+      "sha256": "9016f655ce7a2a7dd2a4d3c7024f16f7c028c9f4b9cc7d85e6768c3785e6257b",
+      "size": 40917,
+      "classification": "mixed historical project implementation",
+      "experiment_identity": "mixed root experiments",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "code_manifest.json"
+    },
+    {
+      "source_relative_path": "godfinal/ablation_study/code/original_source_bundle/tar_code/repo_deps/ot-gene-pert/model.py",
+      "destination": "snapshots/upstream/ot-gene-pert/model.py",
+      "sha256": "81adf559aa0264d041d6981d6203a19849a684ea696d36a4d10070cbffd13f2e",
+      "size": 3095,
+      "classification": "upstream dependency",
+      "experiment_identity": "OT-Gene-Pert",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "code_manifest.json"
+    },
+    {
+      "source_relative_path": "godfinal/ablation_study/code/original_source_bundle/tar_code/repo_deps/ot-gene-pert/utils.py",
+      "destination": "snapshots/upstream/ot-gene-pert/utils.py",
+      "sha256": "206804c31a9712f1c3db7a47938d3971e7f6f489d05001b1df9e340d9e7e35aa",
+      "size": 1802,
+      "classification": "upstream dependency",
+      "experiment_identity": "OT-Gene-Pert",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "code_manifest.json"
+    },
+    {
+      "source_relative_path": "godfinal/ablation_study/code/original_source_bundle/tar_code/repo_deps/ot-gene-pert/main.py",
+      "destination": "snapshots/upstream/ot-gene-pert/main.py",
+      "sha256": "b18de06cdc832cc49187a88790c1095b3e23592683ef19d5f27258a57f6c9cc5",
+      "size": 12668,
+      "classification": "upstream dependency",
+      "experiment_identity": "OT-Gene-Pert",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "code_manifest.json"
+    },
+    {
+      "source_relative_path": "godfinal/ablation_study/code/original_source_bundle/tar_code/repo_deps/ot-gene-pert/train.py",
+      "destination": "snapshots/upstream/ot-gene-pert/train.py",
+      "sha256": "4a8e74b25b43560ce7f0e9927763082f95fbd02061f691728ca294f9c12b03b1",
+      "size": 8751,
+      "classification": "upstream dependency",
+      "experiment_identity": "OT-Gene-Pert",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "code_manifest.json"
+    },
+    {
+      "source_relative_path": "retrieval_family_results_three_datasets_with_txpert_and_ablations/collection_failures.json",
+      "destination": "snapshots/otgenepert_vs_retrieval_v3/failures.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2,
+      "classification": "comparison_context",
+      "experiment_identity": "benchmark_runs/otgenepert_vs_retrieval_v3",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "reports/collection_failures.json",
+      "destination": "snapshots/otgenepert_vs_retrieval_v3/failures.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2,
+      "classification": "comparison_context",
+      "experiment_identity": "benchmark_runs/otgenepert_vs_retrieval_v3",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    },
+    {
+      "source_relative_path": "retrieval_family_results_three_datasets_with_txpert_and_metric_pretrain/collection_failures.json",
+      "destination": "snapshots/otgenepert_vs_retrieval_v3/failures.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size": 2,
+      "classification": "comparison_context",
+      "experiment_identity": "benchmark_runs/otgenepert_vs_retrieval_v3",
+      "reason": "Byte-identical source mirror of an independently stored selected artifact; no additional copy needed.",
+      "identical_to_manifest": "results_manifest.json"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "dataset": "dixit",
+    "variant": "baseline",
+    "gpu_id": "0",
+    "split_json_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_dixit_norman_4gpu/dixit/split.json",
+    "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_dixit_norman_4gpu/dixit/generated_configs/dixit_baseline.yaml",
+    "log_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_dixit_norman_4gpu/dixit/logs/baseline.log",
+    "output_dir": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_dixit_norman_4gpu/dixit/runs/baseline_otgenepert"
+  },
+  {
+    "dataset": "dixit",
+    "variant": "retrieval",
+    "gpu_id": "1",
+    "split_json_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_dixit_norman_4gpu/dixit/split.json",
+    "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_dixit_norman_4gpu/dixit/generated_configs/dixit_retrieval.yaml",
+    "log_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_dixit_norman_4gpu/dixit/logs/retrieval.log",
+    "output_dir": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_dixit_norman_4gpu/dixit/runs/retrieval_prior"
+  },
+  {
+    "dataset": "norman",
+    "variant": "baseline",
+    "gpu_id": "2",
+    "split_json_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_dixit_norman_4gpu/norman/split.json",
+    "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_dixit_norman_4gpu/norman/generated_configs/norman_baseline.yaml",
+    "log_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_dixit_norman_4gpu/norman/logs/baseline.log",
+    "output_dir": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_dixit_norman_4gpu/norman/runs/baseline_otgenepert"
+  },
+  {
+    "dataset": "norman",
+    "variant": "retrieval",
+    "gpu_id": "3",
+    "split_json_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_dixit_norman_4gpu/norman/split.json",
+    "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_dixit_norman_4gpu/norman/generated_configs/norman_retrieval.yaml",
+    "log_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_dixit_norman_4gpu/norman/logs/retrieval.log",
+    "output_dir": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_dixit_norman_4gpu/norman/runs/retrieval_prior"
+  }
+]

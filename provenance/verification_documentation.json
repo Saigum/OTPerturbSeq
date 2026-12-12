@@ -1,0 +1,29 @@
+{
+  "table_numeric_cells_verified": 16,
+  "baseline_PCC_verified": 0.9789839088916779,
+  "relative_links_checked": 53,
+  "historical_source_values": {
+    "Pseudo_Bulk_MSE_Potential_2": {
+      "test/pseudo_bulked_pcc": "0.9781694412231445",
+      "test/pseudo_bulked_delta_pcc": "0.6954695201582379",
+      "test/wass2_distance": "24.585057872347164"
+    },
+    "Pseudobulk_MSE_potential": {
+      "test/pseudo_bulked_pcc": "0.9796683192253113",
+      "test/pseudo_bulked_delta_pcc": "0.6672388464212418",
+      "test/wass2_distance": "24.617959741861043"
+    },
+    "PseudoBulkMSEPotential": {
+      "test/pseudo_bulked_pcc": "0.36425986886024475",
+      "test/pseudo_bulked_delta_pcc": "0.02517054120407385",
+      "test/wass2_distance": "44.149767502808515"
+    },
+    "PseudoBulkMSENoPotential": {
+      "test/pseudo_bulked_pcc": "0.9833020567893982",
+      "test/pseudo_bulked_delta_pcc": "0.6900086683385512",
+      "test/wass2_distance": "23.78051834455984"
+    }
+  },
+  "errors": [],
+  "passed": true
+}

@@ -1,0 +1,1453 @@
+{
+  "entries": [
+    {
+      "source_relative_path": "benchmark_metrics_comparison.ipynb",
+      "destination": "snapshots/supplement/benchmark_metrics_comparison.ipynb",
+      "sha256": "81c14a3d99f3beb9c81e14635ec9172d5bb62a295344264053882c2d60dcbe86",
+      "size": 1265038,
+      "classification": "historical mixed experiment context",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "bucketed_moe_model.py",
+      "destination": "snapshots/supplement/bucketed_moe_model.py",
+      "sha256": "c7a083fa9ce8144e84a774696f8b5078c5fe49b286c1404ba55985981eed9ed2",
+      "size": 9786,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "compare.py",
+      "destination": "snapshots/supplement/compare.py",
+      "sha256": "f894f4334b7e6c97a0db889305bcd2e78be2d6d8f2bfd106cb2afc4228f4dd54",
+      "size": 62751,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "config.yaml",
+      "destination": "snapshots/supplement/config.yaml",
+      "sha256": "9691dfd208cc55642bcd3238e03b92ddf7f81f9f0b954240772bf55de018e186",
+      "size": 760,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/adamson.yaml",
+      "destination": "snapshots/supplement/configs/adamson.yaml",
+      "sha256": "46f927ed0ae515e684c5fd17bad0715d784c6ebb353eacc59592a183a4571d6c",
+      "size": 1676,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/adamson_distribution_metrics_smoke.yaml",
+      "destination": "snapshots/supplement/configs/adamson_distribution_metrics_smoke.yaml",
+      "sha256": "0d4ad4ad37eb663d2e869df5dbc863ccde3eda86087f78c16e51ec9d920fa789",
+      "size": 1102,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/adamson_encoder_decoder_latent.yaml",
+      "destination": "snapshots/supplement/configs/adamson_encoder_decoder_latent.yaml",
+      "sha256": "211ea05ca930bfa9282fe71244049e5254b270a5bc2141f5936d49875f09f1f6",
+      "size": 1079,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/adamson_neural_ode_smoke.yaml",
+      "destination": "snapshots/supplement/configs/adamson_neural_ode_smoke.yaml",
+      "sha256": "bee03e03e535e2b5e875ac36285b1d2f76d7e8b86a1651d6130a0443069cc22f",
+      "size": 808,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/adamson_w2_focus_a.yaml",
+      "destination": "snapshots/supplement/configs/adamson_w2_focus_a.yaml",
+      "sha256": "57743ccaa999d47e649eaf69e84693bf94c8a8b3889870705c319aa9db62f6f6",
+      "size": 1191,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/adamson_w2_focus_b.yaml",
+      "destination": "snapshots/supplement/configs/adamson_w2_focus_b.yaml",
+      "sha256": "aa0e958ddf89729be58f198dc1a11abbdba8a2aebb8b518db084bed4b9aa7b1b",
+      "size": 1200,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/adamson_w2_focus_bs6_a.yaml",
+      "destination": "snapshots/supplement/configs/adamson_w2_focus_bs6_a.yaml",
+      "sha256": "1032d704fabe1d76ac8d7398debdf41a21305b5cbd711396d5d7ee93d254f07a",
+      "size": 1223,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/adamson_w2_focus_bs6_b.yaml",
+      "destination": "snapshots/supplement/configs/adamson_w2_focus_bs6_b.yaml",
+      "sha256": "3430a0782e35ba87a03f06c9d388956a9035d43631ddb16d71b66a6fda7f58a7",
+      "size": 1214,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/adamson_w2_focus_bs6_stable.yaml",
+      "destination": "snapshots/supplement/configs/adamson_w2_focus_bs6_stable.yaml",
+      "sha256": "730b3d51e614c5d661dd2c3c21d4c0a45689e6ce56fee06a1a673013645c17f6",
+      "size": 1229,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/adamson_w2_gp_bs6.yaml",
+      "destination": "snapshots/supplement/configs/adamson_w2_gp_bs6.yaml",
+      "sha256": "1a45624cfa109ac83ec25a9b15b637d76145e2e8d9fcdef696a36a18116bad11",
+      "size": 1215,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/adamson_w2_gp_fast.yaml",
+      "destination": "snapshots/supplement/configs/adamson_w2_gp_fast.yaml",
+      "sha256": "42fb8cc627c96eb336c14cb808aaafb8ce9554b41a054223f43e31b0a92fc6ec",
+      "size": 1214,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/adamson_w2_gp_focus.yaml",
+      "destination": "snapshots/supplement/configs/adamson_w2_gp_focus.yaml",
+      "sha256": "f610b69fafb228395e44ce2ba3586dc61fb41f189460978864cfe2200afa4f73",
+      "size": 1199,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/adamson_w2_smoke.yaml",
+      "destination": "snapshots/supplement/configs/adamson_w2_smoke.yaml",
+      "sha256": "3f15d2da243187413784cae0b54854cb1ce21ddaab2738685783c354e53fa482",
+      "size": 1120,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/contrastive_pretraining.yaml",
+      "destination": "snapshots/supplement/configs/contrastive_pretraining.yaml",
+      "sha256": "3faf35348fdee4099faee7d18231c27f524dce9955f172f18e96c6b8542242dc",
+      "size": 1519,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/Adamson_OTGenePert.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/Adamson_OTGenePert.yaml",
+      "sha256": "d84d3e60c3896a373845dc6dfd82b3acd0cb4b434a6e08b3963c769b6724452a",
+      "size": 1865,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/Adamson_OTGenePert_NoDE.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/Adamson_OTGenePert_NoDE.yaml",
+      "sha256": "f6a91f090341998d8fda46f378380a15831fe53fdeb22312f9ebec57a50a3aab",
+      "size": 1875,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/Adamson_OTGenePert_NoMean.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/Adamson_OTGenePert_NoMean.yaml",
+      "sha256": "b1b54030eb0f937c7a515b0013fa8e2d75da67f11310d8dd760de094f2a2f4bf",
+      "size": 1879,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/Adamson_OTGenePert_NoRecon.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/Adamson_OTGenePert_NoRecon.yaml",
+      "sha256": "3ec04ec709739b5aa7048945683eab7b5f7167e076f0c701610c1b54ece45f4e",
+      "size": 1880,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/Adamson_OTGenePert_NoSinkhorn.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/Adamson_OTGenePert_NoSinkhorn.yaml",
+      "sha256": "a070a8fc1bfc9a31b58aca8b7ce3191f5ba2fe6a54c080078baa0f158dcfda9d",
+      "size": 1888,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/adamson.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/adamson.yaml",
+      "sha256": "46f927ed0ae515e684c5fd17bad0715d784c6ebb353eacc59592a183a4571d6c",
+      "size": 1676,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/adamson_distribution_metrics_smoke.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/adamson_distribution_metrics_smoke.yaml",
+      "sha256": "0d4ad4ad37eb663d2e869df5dbc863ccde3eda86087f78c16e51ec9d920fa789",
+      "size": 1102,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/adamson_encoder_decoder_latent.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/adamson_encoder_decoder_latent.yaml",
+      "sha256": "211ea05ca930bfa9282fe71244049e5254b270a5bc2141f5936d49875f09f1f6",
+      "size": 1079,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/adamson_neural_ode_smoke.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/adamson_neural_ode_smoke.yaml",
+      "sha256": "bee03e03e535e2b5e875ac36285b1d2f76d7e8b86a1651d6130a0443069cc22f",
+      "size": 808,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/adamson_w2_focus_a.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/adamson_w2_focus_a.yaml",
+      "sha256": "57743ccaa999d47e649eaf69e84693bf94c8a8b3889870705c319aa9db62f6f6",
+      "size": 1191,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/adamson_w2_focus_b.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/adamson_w2_focus_b.yaml",
+      "sha256": "aa0e958ddf89729be58f198dc1a11abbdba8a2aebb8b518db084bed4b9aa7b1b",
+      "size": 1200,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/adamson_w2_focus_bs6_a.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/adamson_w2_focus_bs6_a.yaml",
+      "sha256": "1032d704fabe1d76ac8d7398debdf41a21305b5cbd711396d5d7ee93d254f07a",
+      "size": 1223,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/adamson_w2_focus_bs6_b.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/adamson_w2_focus_bs6_b.yaml",
+      "sha256": "3430a0782e35ba87a03f06c9d388956a9035d43631ddb16d71b66a6fda7f58a7",
+      "size": 1214,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/adamson_w2_focus_bs6_stable.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/adamson_w2_focus_bs6_stable.yaml",
+      "sha256": "730b3d51e614c5d661dd2c3c21d4c0a45689e6ce56fee06a1a673013645c17f6",
+      "size": 1229,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/adamson_w2_gp_bs6.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/adamson_w2_gp_bs6.yaml",
+      "sha256": "1a45624cfa109ac83ec25a9b15b637d76145e2e8d9fcdef696a36a18116bad11",
+      "size": 1215,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/adamson_w2_gp_fast.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/adamson_w2_gp_fast.yaml",
+      "sha256": "42fb8cc627c96eb336c14cb808aaafb8ce9554b41a054223f43e31b0a92fc6ec",
+      "size": 1214,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/adamson_w2_gp_focus.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/adamson_w2_gp_focus.yaml",
+      "sha256": "f610b69fafb228395e44ce2ba3586dc61fb41f189460978864cfe2200afa4f73",
+      "size": 1199,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/adamson_w2_smoke.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/adamson_w2_smoke.yaml",
+      "sha256": "3f15d2da243187413784cae0b54854cb1ce21ddaab2738685783c354e53fa482",
+      "size": 1120,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/full_set/Adamson_OTGenePert.yaml",
+      "sha256": "fdc8d9397e5e56499776723d5b7a45a7856f0b23496caaff1ef94e392f52e3d8",
+      "size": 1866,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_FlexMetric.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/full_set/Adamson_OTGenePert_FlexMetric.yaml",
+      "sha256": "93a4e231755d6f44ca514b3c739f7edfc0e463f7aafb7114447edcd1cd635f4c",
+      "size": 2176,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_FlexMetricMultiSource.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/full_set/Adamson_OTGenePert_FlexMetricMultiSource.yaml",
+      "sha256": "55ce6d169983910cfeb9b74991a53d3f776b69cf20f27642a2e8a7aaf6ec468f",
+      "size": 2518,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_FullMetricStrong.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/full_set/Adamson_OTGenePert_FullMetricStrong.yaml",
+      "sha256": "f622a5ab7474108ae01ea8ffc3d129ac3a6ac6b2a61cd660b363d225fa2346b1",
+      "size": 2189,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_MetricResidualMultiSource.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/full_set/Adamson_OTGenePert_MetricResidualMultiSource.yaml",
+      "sha256": "7c24aa4286a2b08a100ad2a0a645c68b5871805c82821f601120f05f18c4dcf3",
+      "size": 2705,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_MultiSourceLoRA.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/full_set/Adamson_OTGenePert_MultiSourceLoRA.yaml",
+      "sha256": "6f74f92448cbd023cee6039ac327382e896750fa42d0684a3bd83f9677a3fefb",
+      "size": 2687,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_NoDE.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/full_set/Adamson_OTGenePert_NoDE.yaml",
+      "sha256": "5f5d114d8b79edcbb2a3c5bf88a7d793d1c634a3705f177ec81c76fea7f8266f",
+      "size": 1876,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_NoMean.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/full_set/Adamson_OTGenePert_NoMean.yaml",
+      "sha256": "e17d150a6770b3a4666969ca23a2801cf406cbf61ba2d23acaafd7c715d0ad37",
+      "size": 1880,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_NoRecon.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/full_set/Adamson_OTGenePert_NoRecon.yaml",
+      "sha256": "27b2e6c0d1d8d0c57e145f7f5327669434b5e98089233969d89af61219dfc348",
+      "size": 1881,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_NoSinkhorn.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/full_set/Adamson_OTGenePert_NoSinkhorn.yaml",
+      "sha256": "9990239017169af5e91d138f34e53c9613c62db6a21a85b61a0540b00dbec163",
+      "size": 1889,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_SourceAttentionHyperLoRA.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/full_set/Adamson_OTGenePert_SourceAttentionHyperLoRA.yaml",
+      "sha256": "5d3262b87c4d2617268a34647978db711e06a1e99a4fbdf46c20849d23dd5721",
+      "size": 2693,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_SourceAttentionHyperLoRA_NoPCNet.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/full_set/Adamson_OTGenePert_SourceAttentionHyperLoRA_NoPCNet.yaml",
+      "sha256": "c0dedb0219e5336939e85a78f80db968a1e8e546985051f66f0ac58e3e51a105",
+      "size": 2549,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_SourceAttentionHyperLoRA_Strong.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/full_set/Adamson_OTGenePert_SourceAttentionHyperLoRA_Strong.yaml",
+      "sha256": "4b592332e726af4c798ce073235ddbcbb56881594006080e1984573040cde03e",
+      "size": 2708,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_SourcewiseLowRankResidual.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/full_set/Adamson_OTGenePert_SourcewiseLowRankResidual.yaml",
+      "sha256": "5c6ce0a0ea1622ddba6a218e24373c40e11a2dc2ac576c23bd51b1065a91ad7b",
+      "size": 2554,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_SourcewiseLowRankResidual_Strong.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/full_set/Adamson_OTGenePert_SourcewiseLowRankResidual_Strong.yaml",
+      "sha256": "32f3514bd265083ee4fc74106eb69359dc4c83742069bf599bb185b5d5a4d55d",
+      "size": 2567,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/full_set/adamson.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/full_set/adamson.yaml",
+      "sha256": "2f9e6559f30a63c3be3ca30a9480524d7fe44744efab126242a645cfc45d85c5",
+      "size": 1677,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/full_set/adamson_distribution_metrics_smoke.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/full_set/adamson_distribution_metrics_smoke.yaml",
+      "sha256": "0d4ad4ad37eb663d2e869df5dbc863ccde3eda86087f78c16e51ec9d920fa789",
+      "size": 1102,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/full_set/adamson_encoder_decoder_latent.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/full_set/adamson_encoder_decoder_latent.yaml",
+      "sha256": "211ea05ca930bfa9282fe71244049e5254b270a5bc2141f5936d49875f09f1f6",
+      "size": 1079,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/full_set/adamson_neural_ode_smoke.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/full_set/adamson_neural_ode_smoke.yaml",
+      "sha256": "bee03e03e535e2b5e875ac36285b1d2f76d7e8b86a1651d6130a0443069cc22f",
+      "size": 808,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/full_set/adamson_w2_focus_a.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/full_set/adamson_w2_focus_a.yaml",
+      "sha256": "57743ccaa999d47e649eaf69e84693bf94c8a8b3889870705c319aa9db62f6f6",
+      "size": 1191,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/full_set/adamson_w2_focus_b.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/full_set/adamson_w2_focus_b.yaml",
+      "sha256": "aa0e958ddf89729be58f198dc1a11abbdba8a2aebb8b518db084bed4b9aa7b1b",
+      "size": 1200,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/full_set/adamson_w2_focus_bs6_a.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/full_set/adamson_w2_focus_bs6_a.yaml",
+      "sha256": "1032d704fabe1d76ac8d7398debdf41a21305b5cbd711396d5d7ee93d254f07a",
+      "size": 1223,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/full_set/adamson_w2_focus_bs6_b.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/full_set/adamson_w2_focus_bs6_b.yaml",
+      "sha256": "3430a0782e35ba87a03f06c9d388956a9035d43631ddb16d71b66a6fda7f58a7",
+      "size": 1214,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/full_set/adamson_w2_focus_bs6_stable.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/full_set/adamson_w2_focus_bs6_stable.yaml",
+      "sha256": "730b3d51e614c5d661dd2c3c21d4c0a45689e6ce56fee06a1a673013645c17f6",
+      "size": 1229,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/full_set/adamson_w2_gp_bs6.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/full_set/adamson_w2_gp_bs6.yaml",
+      "sha256": "1a45624cfa109ac83ec25a9b15b637d76145e2e8d9fcdef696a36a18116bad11",
+      "size": 1215,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/full_set/adamson_w2_gp_fast.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/full_set/adamson_w2_gp_fast.yaml",
+      "sha256": "42fb8cc627c96eb336c14cb808aaafb8ce9554b41a054223f43e31b0a92fc6ec",
+      "size": 1214,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/full_set/adamson_w2_gp_focus.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/full_set/adamson_w2_gp_focus.yaml",
+      "sha256": "f610b69fafb228395e44ce2ba3586dc61fb41f189460978864cfe2200afa4f73",
+      "size": 1199,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/full_set/adamson_w2_smoke.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/full_set/adamson_w2_smoke.yaml",
+      "sha256": "3f15d2da243187413784cae0b54854cb1ce21ddaab2738685783c354e53fa482",
+      "size": 1120,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/hvg_subset/Adamson_OTGenePert.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/hvg_subset/Adamson_OTGenePert.yaml",
+      "sha256": "d84d3e60c3896a373845dc6dfd82b3acd0cb4b434a6e08b3963c769b6724452a",
+      "size": 1865,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/hvg_subset/Adamson_OTGenePert_FlexMetric.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/hvg_subset/Adamson_OTGenePert_FlexMetric.yaml",
+      "sha256": "3a7f25e2025393345edf05f37d9768b4fbc0e54c0fe598f0098d226d803fe6ba",
+      "size": 2167,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/hvg_subset/Adamson_OTGenePert_FlexMetricMultiSource.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/hvg_subset/Adamson_OTGenePert_FlexMetricMultiSource.yaml",
+      "sha256": "7b299ffb89bbb36eaf3e3614bb1289fcc71da1294f2680d9568ba702509bd0c3",
+      "size": 2509,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/hvg_subset/Adamson_OTGenePert_MultiSourceLoRA.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/hvg_subset/Adamson_OTGenePert_MultiSourceLoRA.yaml",
+      "sha256": "e45a4912ce870cb2408575e0677aefc010a0997a1da2de25e830586c1b904f39",
+      "size": 2678,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/hvg_subset/Adamson_OTGenePert_NoDE.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/hvg_subset/Adamson_OTGenePert_NoDE.yaml",
+      "sha256": "f6a91f090341998d8fda46f378380a15831fe53fdeb22312f9ebec57a50a3aab",
+      "size": 1875,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/hvg_subset/Adamson_OTGenePert_NoMean.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/hvg_subset/Adamson_OTGenePert_NoMean.yaml",
+      "sha256": "b1b54030eb0f937c7a515b0013fa8e2d75da67f11310d8dd760de094f2a2f4bf",
+      "size": 1879,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/hvg_subset/Adamson_OTGenePert_NoRecon.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/hvg_subset/Adamson_OTGenePert_NoRecon.yaml",
+      "sha256": "3ec04ec709739b5aa7048945683eab7b5f7167e076f0c701610c1b54ece45f4e",
+      "size": 1880,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/hvg_subset/Adamson_OTGenePert_NoSinkhorn.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/hvg_subset/Adamson_OTGenePert_NoSinkhorn.yaml",
+      "sha256": "a070a8fc1bfc9a31b58aca8b7ce3191f5ba2fe6a54c080078baa0f158dcfda9d",
+      "size": 1888,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/hvg_subset/adamson.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/hvg_subset/adamson.yaml",
+      "sha256": "46f927ed0ae515e684c5fd17bad0715d784c6ebb353eacc59592a183a4571d6c",
+      "size": 1676,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/hvg_subset/adamson_distribution_metrics_smoke.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/hvg_subset/adamson_distribution_metrics_smoke.yaml",
+      "sha256": "1e55e630e206ae38312b98ba9b32c269fdc38bc3ecd4664044c0b07363059b43",
+      "size": 1101,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/hvg_subset/adamson_encoder_decoder_latent.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/hvg_subset/adamson_encoder_decoder_latent.yaml",
+      "sha256": "0519fd8b78a851d0959eed18e86f65c0db420b481d9daa9591f35b9a87a2815d",
+      "size": 1078,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/hvg_subset/adamson_neural_ode_smoke.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/hvg_subset/adamson_neural_ode_smoke.yaml",
+      "sha256": "97d7e9e230905c3b782af513406426ee816d122ba5fccb8e26853b28ef92ec8d",
+      "size": 807,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/hvg_subset/adamson_w2_focus_a.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/hvg_subset/adamson_w2_focus_a.yaml",
+      "sha256": "57743ccaa999d47e649eaf69e84693bf94c8a8b3889870705c319aa9db62f6f6",
+      "size": 1191,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/hvg_subset/adamson_w2_focus_b.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/hvg_subset/adamson_w2_focus_b.yaml",
+      "sha256": "aa0e958ddf89729be58f198dc1a11abbdba8a2aebb8b518db084bed4b9aa7b1b",
+      "size": 1200,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/hvg_subset/adamson_w2_focus_bs6_a.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/hvg_subset/adamson_w2_focus_bs6_a.yaml",
+      "sha256": "1032d704fabe1d76ac8d7398debdf41a21305b5cbd711396d5d7ee93d254f07a",
+      "size": 1223,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/hvg_subset/adamson_w2_focus_bs6_b.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/hvg_subset/adamson_w2_focus_bs6_b.yaml",
+      "sha256": "3430a0782e35ba87a03f06c9d388956a9035d43631ddb16d71b66a6fda7f58a7",
+      "size": 1214,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/hvg_subset/adamson_w2_focus_bs6_stable.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/hvg_subset/adamson_w2_focus_bs6_stable.yaml",
+      "sha256": "730b3d51e614c5d661dd2c3c21d4c0a45689e6ce56fee06a1a673013645c17f6",
+      "size": 1229,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/hvg_subset/adamson_w2_gp_bs6.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/hvg_subset/adamson_w2_gp_bs6.yaml",
+      "sha256": "1a45624cfa109ac83ec25a9b15b637d76145e2e8d9fcdef696a36a18116bad11",
+      "size": 1215,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/hvg_subset/adamson_w2_gp_fast.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/hvg_subset/adamson_w2_gp_fast.yaml",
+      "sha256": "42fb8cc627c96eb336c14cb808aaafb8ce9554b41a054223f43e31b0a92fc6ec",
+      "size": 1214,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/hvg_subset/adamson_w2_gp_focus.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/hvg_subset/adamson_w2_gp_focus.yaml",
+      "sha256": "f610b69fafb228395e44ce2ba3586dc61fb41f189460978864cfe2200afa4f73",
+      "size": 1199,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/adamson/hvg_subset/adamson_w2_smoke.yaml",
+      "destination": "snapshots/supplement/configs/datasets/adamson/hvg_subset/adamson_w2_smoke.yaml",
+      "sha256": "3f15d2da243187413784cae0b54854cb1ce21ddaab2738685783c354e53fa482",
+      "size": 1120,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/dixit/Dixit_OTGenePert.yaml",
+      "destination": "snapshots/supplement/configs/datasets/dixit/Dixit_OTGenePert.yaml",
+      "sha256": "361db721c99d3b0875423520ac1e884a30d4e022278c7d8287ecd7dcd33f281a",
+      "size": 1854,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/dixit/dixit.yaml",
+      "destination": "snapshots/supplement/configs/datasets/dixit/dixit.yaml",
+      "sha256": "c38dd1b4b8b5e955b42518d444b4808f68d4839651ee5f5a7a1c00cfa8a3d75a",
+      "size": 1419,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/dixit/dixit_latent_neural_ode.yaml",
+      "destination": "snapshots/supplement/configs/datasets/dixit/dixit_latent_neural_ode.yaml",
+      "sha256": "f36db8dd04d3be562f7a65c47b3b1e9dd83c35dc5176a23184e019331f8022f8",
+      "size": 813,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/dixit/dixit_neural_ode.yaml",
+      "destination": "snapshots/supplement/configs/datasets/dixit/dixit_neural_ode.yaml",
+      "sha256": "fbe6d851a8022d717fbf326bd54435a9268118cc4a3f756d976fdc0e3bb99ccd",
+      "size": 684,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/dixit/full_set/Dixit_OTGenePert.yaml",
+      "destination": "snapshots/supplement/configs/datasets/dixit/full_set/Dixit_OTGenePert.yaml",
+      "sha256": "35787d907ab9bf909f3a1dba17f375cee3d8f1556015392da901050ed0dd1a2e",
+      "size": 1855,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/dixit/full_set/dixit.yaml",
+      "destination": "snapshots/supplement/configs/datasets/dixit/full_set/dixit.yaml",
+      "sha256": "5a111636b22f525546b62b990dde37d1a31e27261ac3dff99909c2a8ee5b44d4",
+      "size": 1420,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/dixit/full_set/dixit_latent_neural_ode.yaml",
+      "destination": "snapshots/supplement/configs/datasets/dixit/full_set/dixit_latent_neural_ode.yaml",
+      "sha256": "f36db8dd04d3be562f7a65c47b3b1e9dd83c35dc5176a23184e019331f8022f8",
+      "size": 813,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/dixit/full_set/dixit_neural_ode.yaml",
+      "destination": "snapshots/supplement/configs/datasets/dixit/full_set/dixit_neural_ode.yaml",
+      "sha256": "fbe6d851a8022d717fbf326bd54435a9268118cc4a3f756d976fdc0e3bb99ccd",
+      "size": 684,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/dixit/hvg_subset/Dixit_OTGenePert.yaml",
+      "destination": "snapshots/supplement/configs/datasets/dixit/hvg_subset/Dixit_OTGenePert.yaml",
+      "sha256": "361db721c99d3b0875423520ac1e884a30d4e022278c7d8287ecd7dcd33f281a",
+      "size": 1854,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/dixit/hvg_subset/dixit.yaml",
+      "destination": "snapshots/supplement/configs/datasets/dixit/hvg_subset/dixit.yaml",
+      "sha256": "c38dd1b4b8b5e955b42518d444b4808f68d4839651ee5f5a7a1c00cfa8a3d75a",
+      "size": 1419,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/dixit/hvg_subset/dixit_latent_neural_ode.yaml",
+      "destination": "snapshots/supplement/configs/datasets/dixit/hvg_subset/dixit_latent_neural_ode.yaml",
+      "sha256": "22480ce659049f1a2516f5df6a7c59d6ef28f720e9befa3bf59a1c2364da82da",
+      "size": 812,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/dixit/hvg_subset/dixit_neural_ode.yaml",
+      "destination": "snapshots/supplement/configs/datasets/dixit/hvg_subset/dixit_neural_ode.yaml",
+      "sha256": "a043f7bb06056d90f29bf75dd78421c8475e84c5203186c9386bf51e5a39356b",
+      "size": 683,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/norman/Norman_OTGenePert.yaml",
+      "destination": "snapshots/supplement/configs/datasets/norman/Norman_OTGenePert.yaml",
+      "sha256": "9dc7ab0c50bcdb2d8a28a4aed64c50d85348d005556181885a84923b9d67ad33",
+      "size": 1860,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/norman/full_set/Norman_OTGenePert.yaml",
+      "destination": "snapshots/supplement/configs/datasets/norman/full_set/Norman_OTGenePert.yaml",
+      "sha256": "587b43128812874eb295ad692cecfcc7e9ff81a6eb4af3775e238c3a564b007e",
+      "size": 1861,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/norman/full_set/norman.yaml",
+      "destination": "snapshots/supplement/configs/datasets/norman/full_set/norman.yaml",
+      "sha256": "f9c137ec7e69373f42d3c5d3b55e33b5ef457067572bc263f022f328c29dcf96",
+      "size": 1424,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/norman/full_set/norman_probe.yaml",
+      "destination": "snapshots/supplement/configs/datasets/norman/full_set/norman_probe.yaml",
+      "sha256": "01fce9831036fae627d250cc30c751e2a5da87b6f85f5750b8590b220e73e45a",
+      "size": 1439,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/norman/hvg_subset/norman.yaml",
+      "destination": "snapshots/supplement/configs/datasets/norman/hvg_subset/norman.yaml",
+      "sha256": "4755a9f656a52caf4a64d9505c65f6d496c10edba631856453e95798eb8b189d",
+      "size": 1423,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/norman/hvg_subset/norman_probe.yaml",
+      "destination": "snapshots/supplement/configs/datasets/norman/hvg_subset/norman_probe.yaml",
+      "sha256": "4b264642c1eb2038e2b8ab8fa939e609fd79df0e409741c78b8a958746c9cba3",
+      "size": 1438,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/norman/norman.yaml",
+      "destination": "snapshots/supplement/configs/datasets/norman/norman.yaml",
+      "sha256": "4755a9f656a52caf4a64d9505c65f6d496c10edba631856453e95798eb8b189d",
+      "size": 1423,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/norman/norman_probe.yaml",
+      "destination": "snapshots/supplement/configs/datasets/norman/norman_probe.yaml",
+      "sha256": "4b264642c1eb2038e2b8ab8fa939e609fd79df0e409741c78b8a958746c9cba3",
+      "size": 1438,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/replogle_k562_essential/Replogle_K562_Essential_OTGenePert.yaml",
+      "destination": "snapshots/supplement/configs/datasets/replogle_k562_essential/Replogle_K562_Essential_OTGenePert.yaml",
+      "sha256": "30c4565aac32db982fa5deacbdc23facf258750539ca20b8e861a08d242211ba",
+      "size": 1950,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/replogle_k562_essential/full_set/Replogle_K562_Essential_OTGenePert.yaml",
+      "destination": "snapshots/supplement/configs/datasets/replogle_k562_essential/full_set/Replogle_K562_Essential_OTGenePert.yaml",
+      "sha256": "a877918e6cf86e88290d4b5246f01e1600346ba617c8131e87cb80ed804db38a",
+      "size": 1951,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/replogle_k562_essential/full_set/replogle_k562_essential.yaml",
+      "destination": "snapshots/supplement/configs/datasets/replogle_k562_essential/full_set/replogle_k562_essential.yaml",
+      "sha256": "f7ee661c2d928efa9e531665ee380a340d27dbbd981be98f4c50553364750397",
+      "size": 1482,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/replogle_k562_essential/hvg_subset/Replogle_K562_Essential_OTGenePert.yaml",
+      "destination": "snapshots/supplement/configs/datasets/replogle_k562_essential/hvg_subset/Replogle_K562_Essential_OTGenePert.yaml",
+      "sha256": "30c4565aac32db982fa5deacbdc23facf258750539ca20b8e861a08d242211ba",
+      "size": 1950,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/replogle_k562_essential/hvg_subset/replogle_k562_essential.yaml",
+      "destination": "snapshots/supplement/configs/datasets/replogle_k562_essential/hvg_subset/replogle_k562_essential.yaml",
+      "sha256": "7365d24eb9e933dbe3981581d2fd6060d045272014a2e7441ce78edaa130d2d8",
+      "size": 1481,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/replogle_k562_essential/replogle_k562_essential.yaml",
+      "destination": "snapshots/supplement/configs/datasets/replogle_k562_essential/replogle_k562_essential.yaml",
+      "sha256": "7365d24eb9e933dbe3981581d2fd6060d045272014a2e7441ce78edaa130d2d8",
+      "size": 1481,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/replogle_rpe1_essential/Replogle_RPE1_Essential_OTGenePert.yaml",
+      "destination": "snapshots/supplement/configs/datasets/replogle_rpe1_essential/Replogle_RPE1_Essential_OTGenePert.yaml",
+      "sha256": "70845aa432d88d54da0be3c415d7f2c4462297515bf229e93a4e56969f06f4fb",
+      "size": 1950,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/replogle_rpe1_essential/full_set/Replogle_RPE1_Essential_OTGenePert.yaml",
+      "destination": "snapshots/supplement/configs/datasets/replogle_rpe1_essential/full_set/Replogle_RPE1_Essential_OTGenePert.yaml",
+      "sha256": "bb8ea38d6fb81a3290a891c12ac93f3f32fbdc94cb760e54cf205aa80456510a",
+      "size": 1951,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/replogle_rpe1_essential/full_set/replogle_rpe1_essential.yaml",
+      "destination": "snapshots/supplement/configs/datasets/replogle_rpe1_essential/full_set/replogle_rpe1_essential.yaml",
+      "sha256": "8f6d1850456f36d21944eb695362f7b841aa3ded427673b8860c6913832f559f",
+      "size": 1482,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/replogle_rpe1_essential/hvg_subset/Replogle_RPE1_Essential_OTGenePert.yaml",
+      "destination": "snapshots/supplement/configs/datasets/replogle_rpe1_essential/hvg_subset/Replogle_RPE1_Essential_OTGenePert.yaml",
+      "sha256": "70845aa432d88d54da0be3c415d7f2c4462297515bf229e93a4e56969f06f4fb",
+      "size": 1950,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/replogle_rpe1_essential/hvg_subset/replogle_rpe1_essential.yaml",
+      "destination": "snapshots/supplement/configs/datasets/replogle_rpe1_essential/hvg_subset/replogle_rpe1_essential.yaml",
+      "sha256": "6a8cee97569e0533dfe585a3e93629b06fd44ce10df1aa12fc0c6a3d4321eeb0",
+      "size": 1481,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/datasets/replogle_rpe1_essential/replogle_rpe1_essential.yaml",
+      "destination": "snapshots/supplement/configs/datasets/replogle_rpe1_essential/replogle_rpe1_essential.yaml",
+      "sha256": "6a8cee97569e0533dfe585a3e93629b06fd44ce10df1aa12fc0c6a3d4321eeb0",
+      "size": 1481,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/dixit.yaml",
+      "destination": "snapshots/supplement/configs/dixit.yaml",
+      "sha256": "c38dd1b4b8b5e955b42518d444b4808f68d4839651ee5f5a7a1c00cfa8a3d75a",
+      "size": 1419,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/dixit_latent_neural_ode.yaml",
+      "destination": "snapshots/supplement/configs/dixit_latent_neural_ode.yaml",
+      "sha256": "f36db8dd04d3be562f7a65c47b3b1e9dd83c35dc5176a23184e019331f8022f8",
+      "size": 813,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/dixit_neural_ode.yaml",
+      "destination": "snapshots/supplement/configs/dixit_neural_ode.yaml",
+      "sha256": "fbe6d851a8022d717fbf326bd54435a9268118cc4a3f756d976fdc0e3bb99ccd",
+      "size": 684,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/genept_embeddings.yaml",
+      "destination": "snapshots/supplement/configs/genept_embeddings.yaml",
+      "sha256": "3537bc70729fb09922ef08eb1e7b7e563ee5d678c61f577e2cc49f674db45eba",
+      "size": 1568,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/go_config.yaml",
+      "destination": "snapshots/supplement/configs/go_config.yaml",
+      "sha256": "2e7849da444c2842740d153510786a3f41a4f376553bda5d0c205e25a5d46e77",
+      "size": 775,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/go_graph_config.yaml",
+      "destination": "snapshots/supplement/configs/go_graph_config.yaml",
+      "sha256": "ead41056869795ce5024ec08314f2005075d134cc7e6c01b88d724a690472d98",
+      "size": 1145,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/hig2vec_embeddings.yaml",
+      "destination": "snapshots/supplement/configs/hig2vec_embeddings.yaml",
+      "sha256": "fe77fb3b7f1dc8227f52aebcd4752a441797b611c25f0a1edd28f2e328669d9e",
+      "size": 1603,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/methods/config.yaml",
+      "destination": "snapshots/supplement/configs/methods/config.yaml",
+      "sha256": "9406a6c822dac7f51f36a502450094c2711b9db20c7aebf96528a9d028e13586",
+      "size": 901,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/methods/contrastive_pretraining.yaml",
+      "destination": "snapshots/supplement/configs/methods/contrastive_pretraining.yaml",
+      "sha256": "3faf35348fdee4099faee7d18231c27f524dce9955f172f18e96c6b8542242dc",
+      "size": 1519,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/methods/genept_embeddings.yaml",
+      "destination": "snapshots/supplement/configs/methods/genept_embeddings.yaml",
+      "sha256": "3537bc70729fb09922ef08eb1e7b7e563ee5d678c61f577e2cc49f674db45eba",
+      "size": 1568,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/methods/go_config.yaml",
+      "destination": "snapshots/supplement/configs/methods/go_config.yaml",
+      "sha256": "2e7849da444c2842740d153510786a3f41a4f376553bda5d0c205e25a5d46e77",
+      "size": 775,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/methods/go_graph_config.yaml",
+      "destination": "snapshots/supplement/configs/methods/go_graph_config.yaml",
+      "sha256": "ead41056869795ce5024ec08314f2005075d134cc7e6c01b88d724a690472d98",
+      "size": 1145,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/methods/hig2vec_embeddings.yaml",
+      "destination": "snapshots/supplement/configs/methods/hig2vec_embeddings.yaml",
+      "sha256": "fe77fb3b7f1dc8227f52aebcd4752a441797b611c25f0a1edd28f2e328669d9e",
+      "size": 1603,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/methods/pseudobulk_mse_ablation.yaml",
+      "destination": "snapshots/supplement/configs/methods/pseudobulk_mse_ablation.yaml",
+      "sha256": "94523aa88fd52d825c195f486f40eaba27d48dc360fd0790407c267a7533439b",
+      "size": 1601,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/norman.yaml",
+      "destination": "snapshots/supplement/configs/norman.yaml",
+      "sha256": "4755a9f656a52caf4a64d9505c65f6d496c10edba631856453e95798eb8b189d",
+      "size": 1423,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/pseudobulk_mse_ablation.yaml",
+      "destination": "snapshots/supplement/configs/pseudobulk_mse_ablation.yaml",
+      "sha256": "94523aa88fd52d825c195f486f40eaba27d48dc360fd0790407c267a7533439b",
+      "size": 1601,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/replogle_k562_essential.yaml",
+      "destination": "snapshots/supplement/configs/replogle_k562_essential.yaml",
+      "sha256": "7365d24eb9e933dbe3981581d2fd6060d045272014a2e7441ce78edaa130d2d8",
+      "size": 1481,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "configs/replogle_rpe1_essential.yaml",
+      "destination": "snapshots/supplement/configs/replogle_rpe1_essential.yaml",
+      "sha256": "6a8cee97569e0533dfe585a3e93629b06fd44ce10df1aa12fc0c6a3d4321eeb0",
+      "size": 1481,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "distributed_main.py",
+      "destination": "snapshots/supplement/distributed_main.py",
+      "sha256": "2e10714fecd5e661ca8d58b578284331a018d67d5c01b0c69b6c44f371972278",
+      "size": 65047,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "ensembl_id_datasets_version.py",
+      "destination": "snapshots/supplement/ensembl_id_datasets_version.py",
+      "sha256": "303eb382ccee2b833e2d08d37887311088913a3b6e1e9dffd74675b32f0cd0d7",
+      "size": 14711,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "mixture_of_experts/ot-gene-pert-run.ipynb",
+      "destination": "snapshots/supplement/mixture_of_experts/ot-gene-pert-run.ipynb",
+      "sha256": "6411a51a7674be5b8b81db0aa72d88f65f7c36ae177cab84084209f6275f8e8b",
+      "size": 149183,
+      "classification": "historical mixed experiment context",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "optuna_main.py",
+      "destination": "snapshots/supplement/optuna_main.py",
+      "sha256": "21272075019b330880138e56883d784b5d06b98ff482beab39630320bd965cf4",
+      "size": 16941,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "ot-gene-pert-run.ipynb",
+      "destination": "snapshots/supplement/ot-gene-pert-run.ipynb",
+      "sha256": "6411a51a7674be5b8b81db0aa72d88f65f7c36ae177cab84084209f6275f8e8b",
+      "size": 149183,
+      "classification": "historical mixed experiment context",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "pcnet_flexible_model.py",
+      "destination": "snapshots/supplement/pcnet_flexible_model.py",
+      "sha256": "4b2cd1a8ef842241c4c2dfa79b013f06e66597b70550919346c2cdc179edcbc0",
+      "size": 9086,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "pert_experiments.py",
+      "destination": "snapshots/supplement/pert_experiments.py",
+      "sha256": "0183936e5248c6674235264fd657f482b12920b1f20fe9906f91345adc422135",
+      "size": 25247,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "run_exporter.ipynb",
+      "destination": "snapshots/supplement/run_exporter.ipynb",
+      "sha256": "4dab5189ad011c16ed3a20b68bb85c2f87c79236bdd62a1a6d680639fde9c165",
+      "size": 10191,
+      "classification": "historical mixed experiment context",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "tra.py",
+      "destination": "snapshots/supplement/tra.py",
+      "sha256": "146e3410bd63b765c38305f64ed8e517f1745e5c9da016c9b17bd6cf4c33fa9a",
+      "size": 48921,
+      "classification": "project implementation",
+      "experiment_identity": "historical OT code/configuration/notebook lineage",
+      "reason": "Preserve additional OT configuration variants, launcher/training lineage or OT comparison notebook; archival only, not a registered supported command."
+    },
+    {
+      "source_relative_path": "multigeneknockout/run_otgenepert_multigene.py",
+      "destination": "snapshots/supplement/multigeneknockout/run_otgenepert_multigene.py",
+      "sha256": "2be2fa4ecd8e7f3605937fb2d36f45be05c5bb3580c7d5ac0cf918f8fa6336e1",
+      "size": 11947,
+      "classification": "historical mixed experiment context",
+      "experiment_identity": "OTGenePert benchmark/objective or multigene extension",
+      "reason": "Additional non-retrieval OT benchmark launcher/configuration or historical adapter closure. Snapshot only; retrieval branches are not supported commands."
+    },
+    {
+      "source_relative_path": "multigeneknockout/data.py",
+      "destination": "snapshots/supplement/multigeneknockout/data.py",
+      "sha256": "b8b4949e293a4a9ee731c23395fcee7ceb68a91e308ec9c721a9c66db04e74bb",
+      "size": 10395,
+      "classification": "historical mixed experiment context",
+      "experiment_identity": "OTGenePert benchmark/objective or multigene extension",
+      "reason": "Additional non-retrieval OT benchmark launcher/configuration or historical adapter closure. Snapshot only; retrieval branches are not supported commands."
+    },
+    {
+      "source_relative_path": "multigeneknockout/training.py",
+      "destination": "snapshots/supplement/multigeneknockout/training.py",
+      "sha256": "218b7ae34dbbb4df7d98900f56ff5300ddb0b6d6362df43d0d8f4f74140abafe",
+      "size": 6317,
+      "classification": "historical mixed experiment context",
+      "experiment_identity": "OTGenePert benchmark/objective or multigene extension",
+      "reason": "Additional non-retrieval OT benchmark launcher/configuration or historical adapter closure. Snapshot only; retrieval branches are not supported commands."
+    },
+    {
+      "source_relative_path": "multigeneknockout/perturbations.py",
+      "destination": "snapshots/supplement/multigeneknockout/perturbations.py",
+      "sha256": "e6a8b9b0d0b18e74289941850192c11254255c0653d45f89d34f63febcad1c75",
+      "size": 2823,
+      "classification": "historical mixed experiment context",
+      "experiment_identity": "OTGenePert benchmark/objective or multigene extension",
+      "reason": "Additional non-retrieval OT benchmark launcher/configuration or historical adapter closure. Snapshot only; retrieval branches are not supported commands."
+    },
+    {
+      "source_relative_path": "multigeneknockout/__init__.py",
+      "destination": "snapshots/supplement/multigeneknockout/__init__.py",
+      "sha256": "43b01bf791ec929693fc76bb8a2d31ed65fdf9957e6ec7f7774f58c7d1d57b5b",
+      "size": 1779,
+      "classification": "historical mixed experiment context",
+      "experiment_identity": "OTGenePert benchmark/objective or multigene extension",
+      "reason": "Additional non-retrieval OT benchmark launcher/configuration or historical adapter closure. Snapshot only; retrieval branches are not supported commands."
+    },
+    {
+      "source_relative_path": "benchmark_runs/otgenepert_benchmark_common.py",
+      "destination": "snapshots/supplement/benchmark_runs/otgenepert_benchmark_common.py",
+      "sha256": "2e4ce9a01233c91e6b04a778859ca07ea94b2b46d061962348f15d7559e19199",
+      "size": 5296,
+      "classification": "historical mixed experiment context",
+      "experiment_identity": "OTGenePert benchmark/objective or multigene extension",
+      "reason": "Additional non-retrieval OT benchmark launcher/configuration or historical adapter closure. Snapshot only; retrieval branches are not supported commands."
+    },
+    {
+      "source_relative_path": "benchmark_runs/generate_otgenepert_benchmark_splits.py",
+      "destination": "snapshots/supplement/benchmark_runs/generate_otgenepert_benchmark_splits.py",
+      "sha256": "3bb4ea4b7c16a017020d9e5d013e3f79d8ea770734b55422802df6a05c6d4d3b",
+      "size": 4264,
+      "classification": "historical mixed experiment context",
+      "experiment_identity": "OTGenePert benchmark/objective or multigene extension",
+      "reason": "Additional non-retrieval OT benchmark launcher/configuration or historical adapter closure. Snapshot only; retrieval branches are not supported commands."
+    },
+    {
+      "source_relative_path": "benchmark_runs/schedule_otgenepert_benchmark_tasks.py",
+      "destination": "snapshots/supplement/benchmark_runs/schedule_otgenepert_benchmark_tasks.py",
+      "sha256": "e3a8497320762a1383b2d1596a34b6a5ef537f882ba94af3e4791fed2bacae63",
+      "size": 8491,
+      "classification": "historical mixed experiment context",
+      "experiment_identity": "OTGenePert benchmark/objective or multigene extension",
+      "reason": "Additional non-retrieval OT benchmark launcher/configuration or historical adapter closure. Snapshot only; retrieval branches are not supported commands."
+    },
+    {
+      "source_relative_path": "benchmark_runs/run_ot_gene_pert_objective_ablations.py",
+      "destination": "snapshots/supplement/benchmark_runs/run_ot_gene_pert_objective_ablations.py",
+      "sha256": "2447a9848194c946146d505d4aea644fde0aeb7730e92fe3470dcdcd3130d778",
+      "size": 5901,
+      "classification": "historical mixed experiment context",
+      "experiment_identity": "OTGenePert benchmark/objective or multigene extension",
+      "reason": "Additional non-retrieval OT benchmark launcher/configuration or historical adapter closure. Snapshot only; retrieval branches are not supported commands."
+    },
+    {
+      "source_relative_path": "benchmark_runs/collect_otgenepert_benchmark_metrics.py",
+      "destination": "snapshots/supplement/benchmark_runs/collect_otgenepert_benchmark_metrics.py",
+      "sha256": "7837d5c6a5b82a1b871c202a99254199bc2ee6ff6d20b47f14979f8e8856b2ac",
+      "size": 4699,
+      "classification": "historical mixed experiment context",
+      "experiment_identity": "OTGenePert benchmark/objective or multigene extension",
+      "reason": "Additional non-retrieval OT benchmark launcher/configuration or historical adapter closure. Snapshot only; retrieval branches are not supported commands."
+    },
+    {
+      "source_relative_path": "beat_model_sandbox/ot-gene-pert-run.py",
+      "destination": "snapshots/supplement/beat_model_sandbox/ot-gene-pert-run.py",
+      "sha256": "ef433abc94107d504dd3b04b923480bafe61816c13e63986f015d8ba89bc296b",
+      "size": 99385,
+      "classification": "historical mixed experiment context",
+      "experiment_identity": "OTGenePert benchmark/objective or multigene extension",
+      "reason": "Additional non-retrieval OT benchmark launcher/configuration or historical adapter closure. Snapshot only; retrieval branches are not supported commands."
+    },
+    {
+      "source_relative_path": "beat_model_sandbox/.ipynb_checkpoints/ot-gene-pert-run-checkpoint.py",
+      "destination": "snapshots/supplement/beat_model_sandbox/.ipynb_checkpoints/ot-gene-pert-run-checkpoint.py",
+      "sha256": "ef433abc94107d504dd3b04b923480bafe61816c13e63986f015d8ba89bc296b",
+      "size": 99385,
+      "classification": "historical mixed experiment context",
+      "experiment_identity": "OTGenePert benchmark/objective or multigene extension",
+      "reason": "Additional non-retrieval OT benchmark launcher/configuration or historical adapter closure. Snapshot only; retrieval branches are not supported commands."
+    },
+    {
+      "source_relative_path": "benchmark_runs/Adamson_OTGenePert_ablations/generated_configs/ot_gene_pert_adamson_no_de.yaml",
+      "destination": "snapshots/supplement/benchmark_runs/Adamson_OTGenePert_ablations/generated_configs/ot_gene_pert_adamson_no_de.yaml",
+      "sha256": "939295454ed26559a8b866f0a98b771f4020c6fde565fc2b0250322609478cd4",
+      "size": 1995,
+      "classification": "historical mixed experiment context",
+      "experiment_identity": "OTGenePert benchmark/objective or multigene extension",
+      "reason": "Additional non-retrieval OT benchmark launcher/configuration or historical adapter closure. Snapshot only; retrieval branches are not supported commands."
+    },
+    {
+      "source_relative_path": "benchmark_runs/Adamson_OTGenePert_ablations/generated_configs/ot_gene_pert_adamson_no_aux.yaml",
+      "destination": "snapshots/supplement/benchmark_runs/Adamson_OTGenePert_ablations/generated_configs/ot_gene_pert_adamson_no_aux.yaml",
+      "sha256": "ed924439bee6e24d59e84db696e2d850c0ba6f8b440e8ba98b551b8d0537888f",
+      "size": 1996,
+      "classification": "historical mixed experiment context",
+      "experiment_identity": "OTGenePert benchmark/objective or multigene extension",
+      "reason": "Additional non-retrieval OT benchmark launcher/configuration or historical adapter closure. Snapshot only; retrieval branches are not supported commands."
+    },
+    {
+      "source_relative_path": "benchmark_runs/Adamson_OTGenePert_ablations/generated_configs/ot_gene_pert_adamson_full.yaml",
+      "destination": "snapshots/supplement/benchmark_runs/Adamson_OTGenePert_ablations/generated_configs/ot_gene_pert_adamson_full.yaml",
+      "sha256": "fe8cc4950186968da4eb070a976f98d029980fd497a413fd7fd763ae8091d686",
+      "size": 1993,
+      "classification": "historical mixed experiment context",
+      "experiment_identity": "OTGenePert benchmark/objective or multigene extension",
+      "reason": "Additional non-retrieval OT benchmark launcher/configuration or historical adapter closure. Snapshot only; retrieval branches are not supported commands."
+    },
+    {
+      "source_relative_path": "benchmark_runs/Adamson_OTGenePert_ablations/generated_configs/ot_gene_pert_adamson_no_recon.yaml",
+      "destination": "snapshots/supplement/benchmark_runs/Adamson_OTGenePert_ablations/generated_configs/ot_gene_pert_adamson_no_recon.yaml",
+      "sha256": "622d9f4e707d4d8ea844810ae4165b85d77affba47b30979f256cb26b05ad424",
+      "size": 2000,
+      "classification": "historical mixed experiment context",
+      "experiment_identity": "OTGenePert benchmark/objective or multigene extension",
+      "reason": "Additional non-retrieval OT benchmark launcher/configuration or historical adapter closure. Snapshot only; retrieval branches are not supported commands."
+    },
+    {
+      "source_relative_path": "benchmark_runs/Adamson_OTGenePert_ablations/generated_configs/ot_gene_pert_adamson_no_mean.yaml",
+      "destination": "snapshots/supplement/benchmark_runs/Adamson_OTGenePert_ablations/generated_configs/ot_gene_pert_adamson_no_mean.yaml",
+      "sha256": "934b83c53e4950c04057bc88c5e963950923e0b1fe4c01d07fd6a168a8646f79",
+      "size": 1999,
+      "classification": "historical mixed experiment context",
+      "experiment_identity": "OTGenePert benchmark/objective or multigene extension",
+      "reason": "Additional non-retrieval OT benchmark launcher/configuration or historical adapter closure. Snapshot only; retrieval branches are not supported commands."
+    }
+  ]
+}

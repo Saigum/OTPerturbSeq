@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "otperturbseq"
+version = "0.1.0"
+description = "Portable interface and source archive for neural OT perturbation models"
+requires-python = ">=3.10"
+dependencies = ["PyYAML>=6", "torch>=2.1", "numpy>=1.24", "anndata>=0.10", "geomloss>=0.2"]
+
+[project.scripts]
+otperturbseq = "otperturbseq.train:main"
+otperturbseq-evaluate = "otperturbseq.evaluate:main"
+
+[tool.setuptools]
+package-dir = {"" = "runnable"}
+
+[tool.setuptools.packages.find]
+where = ["runnable"]
+
+[tool.setuptools.package-data]
+otperturbseq = ["configs/*.yaml"]

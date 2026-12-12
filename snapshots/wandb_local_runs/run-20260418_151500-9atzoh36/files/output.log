@@ -1,0 +1,131 @@
+Device: cuda
+Original shape: (68603, 5060)
+Shape after filtering: (68599, 5060)
+USE_EMBEDDINGS = False
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 24207, Perturbed: 31499
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 24087, Perturbed: 8856
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 23992, Perturbed: 3831
+---------------- Model Parameters ----------------
+Total Parameters: 9667271
+expr_encoder: 1315584
+perturbation_embeddings: 5060000
+gene_identity.weight: 1315584
+layer_norm.weight: 5139
+layer_norm.bias: 5139
+perturbation_transform.in_proj_weight: 196608
+perturbation_transform.in_proj_bias: 768
+perturbation_transform.out_proj.weight: 65536
+perturbation_transform.out_proj.bias: 256
+encoder.self_attn.in_proj_weight: 196608
+encoder.self_attn.in_proj_bias: 768
+encoder.self_attn.out_proj.weight: 65536
+encoder.self_attn.out_proj.bias: 256
+encoder.linear1.weight: 524288
+encoder.linear1.bias: 2048
+encoder.linear2.weight: 524288
+encoder.linear2.bias: 256
+encoder.norm1.weight: 256
+encoder.norm1.bias: 256
+encoder.norm2.weight: 256
+encoder.norm2.bias: 256
+decoder.0.weight: 387072
+decoder.0.bias: 256
+decoder.2.weight: 256
+decoder.2.bias: 1
+--------------------------------------------------
+---------------- Model Parameters ----------------
+Total Parameters: 2857039
+gene_identity.weight: 1295360
+layer_norm.weight: 5060
+layer_norm.bias: 5060
+expr_encoder.0.weight: 256
+expr_encoder.0.bias: 256
+expr_encoder.2.weight: 65536
+expr_encoder.2.bias: 256
+encoder.self_attn.in_proj_weight: 196608
+encoder.self_attn.in_proj_bias: 768
+encoder.self_attn.out_proj.weight: 65536
+encoder.self_attn.out_proj.bias: 256
+encoder.linear1.weight: 524288
+encoder.linear1.bias: 2048
+encoder.linear2.weight: 524288
+encoder.linear2.bias: 256
+encoder.norm1.weight: 256
+encoder.norm1.bias: 256
+encoder.norm2.weight: 256
+encoder.norm2.bias: 256
+decoder.0.bias: 128
+decoder.0.weight_orig: 32768
+decoder.2.bias: 1
+decoder.2.weight_orig: 128
+potential.bias: 1
+potential.weight_orig: 5060
+global_potential.0.bias: 256
+global_potential.0.weight_orig: 131584
+global_potential.3.bias: 1
+global_potential.3.weight_orig: 256
+--------------------------------------------------
+Starting Training...
+Epoch 1:   0%|                                                                                                                                   | 0/50 [00:00<?, ?it/s]Traceback (most recent call last):
+  File "/home/saigum/Desktop/DistributedscNOT/main.py", line 1361, in <module>
+    config = FullConfig(**config_dict)
+  File "/home/saigum/Desktop/DistributedscNOT/main.py", line 948, in main
+    else:
+  File "/home/saigum/envs/meshgen/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/saigum/envs/meshgen/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/saigum/Desktop/DistributedscNOT/models.py", line 201, in forward
+    encoded,_ = self.encoder(x) # (B, G, H)
+  File "/home/saigum/envs/meshgen/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/saigum/envs/meshgen/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/saigum/Desktop/DistributedscNOT/models.py", line 107, in forward
+    attn_mixed,attn_weights = self._sa_block(x, src_mask, src_key_padding_mask, is_causal=is_causal)
+  File "/home/saigum/Desktop/DistributedscNOT/models.py", line 124, in _sa_block
+    x,attn_weights = self.self_attn(
+  File "/home/saigum/envs/meshgen/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/saigum/envs/meshgen/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/saigum/envs/meshgen/lib/python3.10/site-packages/torch/nn/modules/activation.py", line 1373, in forward
+    attn_output, attn_output_weights = F.multi_head_attention_forward(
+  File "/home/saigum/envs/meshgen/lib/python3.10/site-packages/torch/nn/functional.py", line 6230, in multi_head_attention_forward
+    q, k, v = _in_projection_packed(query, key, value, in_proj_weight, in_proj_bias)
+  File "/home/saigum/envs/meshgen/lib/python3.10/site-packages/torch/nn/functional.py", line 5621, in _in_projection_packed
+    .contiguous()
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 238.00 MiB. GPU 0 has a total capacity of 3.68 GiB of which 224.44 MiB is free. Including non-PyTorch memory, this process has 3.46 GiB memory in use. Of the allocated memory 3.30 GiB is allocated by PyTorch, and 71.74 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+Traceback (most recent call last):
+  File "/home/saigum/Desktop/DistributedscNOT/main.py", line 1361, in <module>
+    config = FullConfig(**config_dict)
+  File "/home/saigum/Desktop/DistributedscNOT/main.py", line 948, in main
+    else:
+  File "/home/saigum/envs/meshgen/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/saigum/envs/meshgen/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/saigum/Desktop/DistributedscNOT/models.py", line 201, in forward
+    encoded,_ = self.encoder(x) # (B, G, H)
+  File "/home/saigum/envs/meshgen/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/saigum/envs/meshgen/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/saigum/Desktop/DistributedscNOT/models.py", line 107, in forward
+    attn_mixed,attn_weights = self._sa_block(x, src_mask, src_key_padding_mask, is_causal=is_causal)
+  File "/home/saigum/Desktop/DistributedscNOT/models.py", line 124, in _sa_block
+    x,attn_weights = self.self_attn(
+  File "/home/saigum/envs/meshgen/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/saigum/envs/meshgen/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/saigum/envs/meshgen/lib/python3.10/site-packages/torch/nn/modules/activation.py", line 1373, in forward
+    attn_output, attn_output_weights = F.multi_head_attention_forward(
+  File "/home/saigum/envs/meshgen/lib/python3.10/site-packages/torch/nn/functional.py", line 6230, in multi_head_attention_forward
+    q, k, v = _in_projection_packed(query, key, value, in_proj_weight, in_proj_bias)
+  File "/home/saigum/envs/meshgen/lib/python3.10/site-packages/torch/nn/functional.py", line 5621, in _in_projection_packed
+    .contiguous()
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 238.00 MiB. GPU 0 has a total capacity of 3.68 GiB of which 224.44 MiB is free. Including non-PyTorch memory, this process has 3.46 GiB memory in use. Of the allocated memory 3.30 GiB is allocated by PyTorch, and 71.74 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

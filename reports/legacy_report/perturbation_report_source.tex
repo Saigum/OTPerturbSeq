@@ -1,0 +1,240 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{mathptmx}
+\usepackage{setspace}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage[colorlinks=true, linkcolor=blue, urlcolor=blue, citecolor=blue]{hyperref}
+
+\onehalfspacing
+
+\title{\textbf{Single-Cell Perturbation Prediction via Neural Optimal Transport}}
+\author{}
+\date{}
+
+\begin{document}
+
+\maketitle
+\vspace{-1.4cm}
+
+\section{Introduction}
+Predicting how a population of single cells responds to a previously unseen genetic perturbation is fundamentally a distribution-level problem. In perturb-seq data, control and perturbed populations are observed as separate collections of cells rather than as paired trajectories, so the task is not simply to regress one cell state onto another. In this project, I explored neural optimal transport (OT) as a way to learn a population-to-population map from control cells to perturbed cells while preserving access to biologically interpretable structure. The central motivation was to retain an explicit transport objective and a learned scalar potential, rather than committing to a fixed parametric output distribution.
+
+The report focuses on three research goals that guided the experiments. First, the model should produce strong population-level predictions on standard perturbation benchmarks. Second, the learned transport and potential functions should support interpretation of cell-state movement under perturbation. Third, the architecture should expose gene-level structure, either through attention over genes or through perturbation-conditioned representations, so that the model is not only accurate in pseudo-bulk summaries but also informative about which genes drive the predicted shift.
+
+\section{Related Works}
+Existing methods for single-cell perturbation prediction can be grouped into four broad families.
+
+Foundation-model approaches first pretrain on very large single-cell corpora and then adapt the resulting embeddings to downstream perturbation tasks. Representative examples include Geneformer, scGPT, and scFoundation \cite{theodoris2023geneformer,cui2024scgpt,hao2024scfoundation}. These models are attractive because they transfer large-scale single-cell structure, but in perturbation settings they often require a second adaptation stage and may lose direct gene-to-gene interpretability when operating mainly through cell embeddings. This concern is especially relevant when the goal is not only prediction but also mechanistic interpretation.
+
+Network-based perturbation models incorporate prior biological structure such as gene-regulatory or gene-similarity graphs. GEARS and AttentionPert are representative examples \cite{roohani2024gears,bai2024attentionpert}. These approaches often achieve strong predictive performance, especially for combinatorial or out-of-distribution perturbations, because the graph biases the model toward biologically plausible interactions. The trade-off is that performance and coverage depend on the quality of the prior graph, and scalability can become difficult when the network is incomplete or when the perturbation space becomes very large.
+
+Latent-arithmetic approaches use a compressed latent space in which perturbation effects are modeled as vector shifts. This line includes scGen, trVAE, scVIDR, and scPRAM \cite{lotfollahi2019scgen,lotfollahi2020trvae,kana2023scvidr,jiang2024scpram}. These methods rely on the hypothesis that transcriptional responses are easier to model on a lower-dimensional manifold than in the original gene space. In practice this is a strong and useful inductive bias, but it can make it harder to preserve direct interpretability of the transport process in expression space.
+
+Optimal-transport methods instead treat perturbation prediction as distribution matching over unpaired samples. CellOT is the closest conceptual reference point for this project, as it learns neural OT maps between untreated and treated populations \cite{bunne2023cellot}. More broadly, OT has become a useful framework for single-cell and spatial omics because it formalizes movement between heterogeneous populations without requiring one-to-one supervision \cite{bunne2024otprimer}. My work builds on this perspective, but emphasizes perturbation-conditioned transport maps, stability of the learned potential network, and evaluation on standard perturb-seq benchmarks.
+
+\section{Methodology and Experimental Setup}
+\subsection*{Datasets}
+The experiments were organized around standard perturbation datasets used in the literature. Adamson et al.\ provides a single-gene perturbation benchmark in K562 cells and is useful for controlled comparisons against prior OT-based work \cite{adamson2016perturbseq}. Norman et al.\ is the key benchmark for combinatorial prediction, containing double-gene perturbations and therefore testing whether a model can generalize beyond simple additive effects \cite{norman2019genetic}. Replogle et al.\ provides a much larger CRISPRi setting in both K562 and RPE1 cells, making it useful for testing scale, stability, and transfer of the transport objective \cite{replogle2022genomescale}. The broader perturbation ecosystem and evaluation context also align with recent benchmarking efforts such as scPerturb \cite{peidli2024scperturb}.
+
+\subsection*{Transport formulation}
+The core modeling choice was to view prediction as learning a conditional map from control cells to perturbed cells. A transport network receives a control expression profile together with perturbation information and outputs a predicted perturbed profile. During training, the objective does not assume paired cells; instead it matches the predicted and observed perturbed distributions. This is the main reason OT is a natural fit for the problem.
+
+Several transport-map variants were explored. The base family uses gene-wise encodings combined with attention across genes so that the model can represent interactions among expression features rather than treating each gene independently. A second family injects explicit perturbation embeddings into the transport map, allowing the predicted shift to depend on the identity of the perturbed gene rather than only on the control state. Additional variants explored structured inductive biases through gene ontology information, hypernetwork-style conditioning, and graph-based message passing.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.78\textwidth]{hig2vec.png}
+\caption{Transport architecture with explicit perturbation embeddings. Expression features, gene identity embeddings, and a perturbation-specific embedding are combined before the transformer encoder. This diagram captures the main conditioning idea behind the strongest perturbation-embedding variants explored in the project.}
+\label{fig:hig2vec_arch}
+\end{figure}
+
+\subsection*{Potential network and conditioning}
+The second half of the dual OT setup is the learned scalar potential. This network scores expression profiles and provides the critic-like signal needed to shape the transport map. A major theme in the experiments was that the design of this potential network strongly affected both performance and optimization stability.
+
+The most successful change was the conditional potential network. Instead of scoring only a raw expression profile, this version conditions the potential on perturbation-specific information. Conceptually, this lets the model ask whether a cell looks plausible for a particular perturbation, not only whether it looks plausible in the aggregate. This conditioning substantially improved stability relative to the earlier unconditioned potential setup and became the most reliable variant across experiments.
+
+I also explored a foundation-model-based potential that uses pretrained cell embeddings derived from AIDO.Cell. The motivation was that a pretrained cell representation might provide a smoother global view of cell state than raw expression alone. In practice this variant improved some shift-sensitive metrics, especially delta correlation, but it was markedly less stable and prone to gradient explosion. This made it less attractive as a default critic despite some promising behavior.
+
+\subsection*{Evaluation metrics}
+Evaluation was performed with metrics that capture different aspects of perturbation prediction. Pseudo-bulk Pearson correlation coefficient (PCC) measures how well the predicted average expression profile matches the true perturbed profile. Delta PCC is stricter: it evaluates correlation of the predicted perturbation effect relative to the control baseline, which emphasizes whether the model captured the direction of change rather than only the absolute expression profile. Pseudo-bulk mean squared error (MSE) and differential-expression-focused MSE quantify absolute profile errors. Sign-flip percentage checks whether predicted expression changes move in the wrong direction relative to the ground truth. Finally, Wasserstein-2 distance measures how close the predicted and observed cell distributions are as distributions, rather than only after aggregation.
+
+This metric suite was important because different model families optimized different aspects of the task. Some variants gave extremely strong pseudo-bulk agreement while others better preserved perturbation directionality or distributional overlap.
+
+\section{Models Evaluated and Experimental Variants}
+The experiments evolved through a sequence of increasingly structured OT models.
+
+The initial transport models used attention over gene-wise tokens and a perturbation embedding to generate predicted expression under a target intervention. This design was chosen to keep the map expressive enough to model coordinated transcriptional changes while still exposing interpretable attention structure over genes. A gene ontology variant was also considered to align transport with functional similarity between genes, motivated by the idea that genes sharing ontology terms should be easier to relate through attention.
+
+The main experimental variants were:
+\begin{itemize}
+    \item \textbf{Conditional Potential Network.} This was the most successful overall variant. Conditioning the potential on perturbation-specific information improved optimization stability, strengthened pseudo-bulk accuracy, and removed much of the instability observed in earlier potential formulations.
+    \item \textbf{AIDO-based Potential Network.} This variant replaced a purely expression-based critic with one that used a pretrained single-cell foundation representation. It improved delta-sensitive metrics, suggesting that foundation embeddings captured useful information about relative state transitions, but the training process was substantially less stable.
+    \item \textbf{Hig2Vec-style perturbation embedding variant.} A variant using external perturbation embeddings achieved the strongest pseudo-bulk correlation in the experiments, reaching a reported PCC of 0.9921 in testing. This suggests that high-quality perturbation representations can materially improve transport conditioning.
+    \item \textbf{FiLM and other structured conditioning variants.} These were explored as ongoing attempts to modulate the potential or transport dynamics more explicitly with perturbation context. At the time reflected by the slides, these were more exploratory than definitive.
+\end{itemize}
+
+In parallel, I experimented with Sinkhorn-style losses inside the transport objective, multi-GPU training for the larger Replogle runs, and broader generalization tests across multiple perturbation datasets. Together these experiments were less about producing a single final architecture and more about isolating which modeling decisions consistently improved the OT framework.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.78\textwidth]{OTPert.png}
+\caption{A more structured OT transport variant that combines expression encoding, perturbation-aware embedding generation, and graph-constrained message passing. This reflects the broader design direction of incorporating prior interaction structure into the transport map rather than relying on a purely dense predictor.}
+\label{fig:otpert_arch}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.72\textwidth]{AttnPert.png}
+\caption{Attention-based perturbation-conditioning diagram. The figure highlights the use of a perturbation transform to derive a perturbation-specific embedding that is then combined with gene-wise expression features before decoding.}
+\label{fig:attnpert_arch}
+\end{figure}
+
+\section{Results and Discussion}
+\subsection*{Main empirical pattern}
+The strongest recurring pattern in the results is that the neural OT framework excelled on absolute pseudo-bulk agreement, especially when paired with the conditional potential network. Across the summary comparisons reported in the slides, the model consistently outperformed the OT-Gene-Pert baseline on pseudo-bulk PCC.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.92\textwidth]{PCCBetter.png}
+\caption{Pseudo-bulk PCC comparison across datasets. The neural OT models outperform the OT-Gene-Pert baseline on Adamson, Norman, and K562 in the slide summary used for this report.}
+\label{fig:pcc_better}
+\end{figure}
+
+The Adamson same-split comparison against GEARS also favored the neural OT model, with the slides reporting 0.9810 PCC for NeuralOT versus 0.96 for GEARS. Taken together, these results indicate that the approach is especially strong at recovering the aggregate perturbed expression signature.
+
+\subsection*{Conditional potential versus AIDO potential}
+The conditional potential network was the most convincing methodological improvement. It improved both stability and final predictive quality, and in the slides it is explicitly identified as the variant that fixed the gradient-explosion behavior seen with the foundation-model-based potential. This is an important result because it suggests that critic design, not just transport-map design, is central to successful neural OT training in this domain.
+
+The AIDO-based potential was nevertheless informative. Its relative strength on delta PCC indicates that pretrained cell-state embeddings can help the model recover the direction of perturbational movement, even when they do not optimize the absolute predicted profile as well as the conditional potential. In other words, the foundation representation appeared useful for modeling ``how the cell moves'' but less reliable for stable end-to-end OT training.
+
+\subsection*{Pseudo-bulk versus distributional metrics}
+The results also show a meaningful tension between metrics. The OT models gave the best PCC values, but the baseline remained competitive or better on some Wasserstein-2 and delta-PCC comparisons in parts of the Norman and K562 evaluations. This suggests that the models developed here were particularly strong at reconstructing global expression signatures, whereas exact distributional matching remained more variable.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{DeltaPCC.png}
+\caption{Comparison of Wasserstein-2 distance and Delta PCC across datasets. The figure illustrates the main trade-off in the experiments: stronger absolute PCC for the neural OT models, but weaker distributional overlap or shift-correlation on some datasets relative to the OT-Gene-Pert baseline.}
+\label{fig:delta_pcc_w2}
+\end{figure}
+
+That trade-off is scientifically reasonable. Optimizing for pseudo-bulk correlation rewards recovery of the dominant transcriptional program of a perturbation. Optimizing for Wasserstein distance places stronger pressure on the full geometry of the predicted cell distribution, including rare states and local coverage. The fact that these objectives do not always move together helps explain why different variants appeared favorable under different metrics.
+
+\subsection*{Interpretation of the best variant}
+The Hig2Vec-style perturbation-embedding variant achieved the best single reported pseudo-bulk result, with a testing PCC of 0.9921. This supports a simple interpretation: the transport map benefits substantially when perturbation identity is represented in a structured embedding space rather than only as a raw label. Combined with the strong performance of the conditional potential network, the results suggest that conditioning is the key principle across the project. Conditioning the transport map helps tell the model where to move, and conditioning the potential helps tell the critic what a valid target state should look like for a given perturbation.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{VariantMetrics.png}
+\caption{Comparison of variant-level behavior during testing and validation. The pseudo-bulk MSE-based variants achieve very similar test PCC, while the no-potential variant attains the lowest validation Wasserstein-2 distance in this particular comparison. This reinforces that critic design changes the optimization target balance rather than uniformly improving every metric.}
+\label{fig:variant_metrics}
+\end{figure}
+
+\section{Conclusion}
+This project shows that neural optimal transport is a promising framework for single-cell perturbation prediction when it is paired with a stable, perturbation-aware potential network. The most important empirical finding is not simply that the model achieved high PCC, but that critic conditioning materially improved both optimization and accuracy. The best-performing variants were those that treated perturbation identity as part of the transport problem rather than as an afterthought.
+
+At the same time, the experiments highlight unresolved trade-offs. Variants that improved pseudo-bulk agreement did not always give the best Wasserstein or delta-based metrics, and foundation-model critics introduced useful state information at the cost of unstable optimization. The next logical direction is therefore to combine the stability of the conditional potential network with stronger distribution-level regularization so that the model can preserve its excellent pseudo-bulk performance while narrowing the remaining gap on full distribution matching.
+
+\section{Future Directions}
+One promising next step is to use the induced subgraph of PCNet 2.0 defined by the genes that are actually present in the expression assay as an explicit structural prior during learning. Rather than treating the measured genes only as a flat feature vector, the model could use this restricted interaction graph to bias transport, potential estimation, or perturbation conditioning toward biologically plausible local neighborhoods. This may be especially useful for propagating perturbation effects through known functional interactions, improving generalization to unseen interventions, and reducing the tendency of the model to fit high-quality pseudo-bulk summaries without fully respecting the underlying structure of the perturbed cell distribution.
+
+\begin{thebibliography}{99}
+
+\bibitem{theodoris2023geneformer}
+Theodoris, C. V., Xiao, L., Chopra, A. et al.
+\newblock Transfer learning enables predictions in network biology.
+\newblock \emph{Nature}, 618:616--624, 2023.
+\newblock doi: \href{https://doi.org/10.1038/s41586-023-06139-9}{10.1038/s41586-023-06139-9}.
+
+\bibitem{cui2024scgpt}
+Cui, H., Wang, C., Maan, H. et al.
+\newblock scGPT: toward building a foundation model for single-cell multi-omics using generative AI.
+\newblock \emph{Nature Methods}, 21:1470--1480, 2024.
+\newblock doi: \href{https://doi.org/10.1038/s41592-024-02201-0}{10.1038/s41592-024-02201-0}.
+
+\bibitem{hao2024scfoundation}
+Hao, M., Gong, J., Zeng, X. et al.
+\newblock Large-scale foundation model on single-cell transcriptomics.
+\newblock \emph{Nature Methods}, 21:1481--1491, 2024.
+\newblock doi: \href{https://doi.org/10.1038/s41592-024-02305-7}{10.1038/s41592-024-02305-7}.
+
+\bibitem{roohani2024gears}
+Roohani, Y., Huang, K. and Leskovec, J.
+\newblock Predicting transcriptional outcomes of novel multigene perturbations with GEARS.
+\newblock \emph{Nature Biotechnology}, 42:927--935, 2024.
+\newblock doi: \href{https://doi.org/10.1038/s41587-023-01905-6}{10.1038/s41587-023-01905-6}.
+
+\bibitem{bai2024attentionpert}
+Bai, D., Ellington, C. N., Mo, S., Song, L. and Xing, E. P.
+\newblock AttentionPert: accurately modeling multiplexed genetic perturbations with multi-scale effects.
+\newblock \emph{Bioinformatics}, 40(Supplement\_1):i453--i461, 2024.
+\newblock doi: \href{https://doi.org/10.1093/bioinformatics/btae244}{10.1093/bioinformatics/btae244}.
+
+\bibitem{lotfollahi2019scgen}
+Lotfollahi, M., Wolf, F. A. and Theis, F. J.
+\newblock scGen predicts single-cell perturbation responses.
+\newblock \emph{Nature Methods}, 16:715--721, 2019.
+\newblock doi: \href{https://doi.org/10.1038/s41592-019-0494-8}{10.1038/s41592-019-0494-8}.
+
+\bibitem{lotfollahi2020trvae}
+Lotfollahi, M., Naghipourfar, M., Luecken, M. D. et al.
+\newblock Conditional out-of-distribution generation for unpaired data using transfer VAE.
+\newblock \emph{Bioinformatics}, 36(Supplement\_2):i610--i617, 2020.
+\newblock doi: \href{https://doi.org/10.1093/bioinformatics/btaa800}{10.1093/bioinformatics/btaa800}.
+
+\bibitem{kana2023scvidr}
+Kana, O., Nault, R., Filipovic, D. et al.
+\newblock Generative modeling of single-cell gene expression for dose-dependent chemical perturbations.
+\newblock \emph{Patterns}, 4:100817, 2023.
+\newblock doi: \href{https://doi.org/10.1016/j.patter.2023.100817}{10.1016/j.patter.2023.100817}.
+
+\bibitem{jiang2024scpram}
+Jiang, Q., Yang, S., Zhang, Z. et al.
+\newblock scPRAM accurately predicts single-cell gene expression perturbation response based on attention mechanism.
+\newblock \emph{Bioinformatics}, 40:btae265, 2024.
+\newblock doi: \href{https://doi.org/10.1093/bioinformatics/btae265}{10.1093/bioinformatics/btae265}.
+
+\bibitem{bunne2023cellot}
+Bunne, C., Stark, S. G., Gut, G. et al.
+\newblock Learning single-cell perturbation responses using neural optimal transport.
+\newblock \emph{Nature Methods}, 20:1759--1768, 2023.
+\newblock doi: \href{https://doi.org/10.1038/s41592-023-01969-x}{10.1038/s41592-023-01969-x}.
+
+\bibitem{bunne2024otprimer}
+Bunne, C., Schiebinger, G., Krause, A., Regev, A. and Cuturi, M.
+\newblock Optimal transport for single-cell and spatial omics.
+\newblock \emph{Nature Reviews Methods Primers}, 4:58, 2024.
+\newblock doi: \href{https://doi.org/10.1038/s43586-024-00334-2}{10.1038/s43586-024-00334-2}.
+
+\bibitem{adamson2016perturbseq}
+Adamson, B., Norman, T. M., Jost, M. et al.
+\newblock A multiplexed single-cell CRISPR screening platform enables systematic dissection of the unfolded protein response.
+\newblock \emph{Cell}, 167:1867--1882.e21, 2016.
+\newblock doi: \href{https://doi.org/10.1016/j.cell.2016.11.048}{10.1016/j.cell.2016.11.048}.
+
+\bibitem{norman2019genetic}
+Norman, T. M., Horlbeck, M. A., Replogle, J. M. et al.
+\newblock Exploring genetic interaction manifolds constructed from rich single-cell phenotypes.
+\newblock \emph{Science}, 365:786--793, 2019.
+\newblock doi: \href{https://doi.org/10.1126/science.aax4438}{10.1126/science.aax4438}.
+
+\bibitem{replogle2022genomescale}
+Replogle, J. M., Saunders, R. A., Pogson, A. N. et al.
+\newblock Mapping information-rich genotype-phenotype landscapes with genome-scale Perturb-seq.
+\newblock \emph{Cell}, 185:2559--2575.e28, 2022.
+\newblock doi: \href{https://doi.org/10.1016/j.cell.2022.05.013}{10.1016/j.cell.2022.05.013}.
+
+\bibitem{peidli2024scperturb}
+Peidli, S., Green, T. D., Shen, C. et al.
+\newblock scPerturb: harmonized single-cell perturbation data.
+\newblock \emph{Nature Methods}, 21:531--540, 2024.
+\newblock doi: \href{https://doi.org/10.1038/s41592-023-02144-y}{10.1038/s41592-023-02144-y}.
+
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,18 @@
+{
+  "test/mse": 0.008803149812766128,
+  "test/de_mse": 0.22130847420720828,
+  "test/avg_pvalue": 0.9999895322836545,
+  "test/pseudo_bulked_pcc": 0.9859040209225246,
+  "test/pseudo_bulked_pcc_de": 0.9405151690755572,
+  "test/pseudo_bulked_delta_pcc": 0.35911699783589157,
+  "test/pseudo_bulked_delta_pcc_de": 0.42755420896269025,
+  "test/signflip_percentage": 0.39709525732767015,
+  "test/singflip_percentage_de": 0.30623082248937517,
+  "test/wass2_dist": 18.56580296361978,
+  "test/emd_dist": 18.363787359634337,
+  "test/sinkhorn_dist": 3850.0961812019177,
+  "test/sliced_wasserstein_dist": 0.33838512216295513,
+  "test/mmd": 0.0985371239838146,
+  "ot_gene_pert/train_loss_final": 171.2759534273073,
+  "ot_gene_pert/val_loss_final": 182.8833928662677
+}

@@ -1,0 +1,21 @@
+{
+  "source": "/home/saigum/Desktop/DistributedscNOT",
+  "destination": "/home/saigum/Desktop/OTPerturbSeq",
+  "authorship_policy": "User project extensions are described as project implementations; upstream code/resources retain separate attribution. Mixed source files are exact historical snapshots, not claims of original authorship for every line.",
+  "include": [
+    "earlier src/neural_ot transport/potential experiments",
+    "later non-retrieval OT extensions and dependency closure",
+    "all identifiable OT results, logs, predictions, checkpoints, plots and historical comparison context",
+    "available relevant inputs as independent local copies"
+  ],
+  "exclude": [
+    "TAR",
+    "C0-TA",
+    "Entmax retrieval",
+    "standalone retrieval research",
+    "unrelated image experiments",
+    "unrelated research archives"
+  ],
+  "preservation": "Independent regular copies only; no hard links or links into source. SHA-256 verification uses before-state inventory. Access time is excluded because read-only auditing may update it.",
+  "validation": "Synthetic CPU model checks, configuration/CLI checks, artifact hash and metadata/source Git-status verification; no full training or dataset-level reproduction."
+}

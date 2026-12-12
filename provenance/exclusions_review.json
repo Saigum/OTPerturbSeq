@@ -1,0 +1,1633 @@
+{
+  "source_candidate_count": 663,
+  "selected_source_path_count": 820,
+  "reviewed_unselected_count": 271,
+  "entries": [
+    {
+      "source_path": "pseudobulk_potential.sh",
+      "size_bytes": 716,
+      "sha256": "7ce202eb1938b02688d7d0213a6cb5df82b767661d789ba817642fe4d5e21119",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "ot-gene-pert-run.ipynb",
+      "size_bytes": 149183,
+      "sha256": "6411a51a7674be5b8b81db0aa72d88f65f7c36ae177cab84084209f6275f8e8b",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/make_plots.py",
+      "size_bytes": 7920,
+      "sha256": "d496f48790337e5ce72a68766206fb7187c96036fb3444a7c22fa9e3f1b4f1dd",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/summary_metrics.json",
+      "size_bytes": 46786,
+      "sha256": "af2fce9ca6714dde1a670f9d6db17926f38513dd55f25f41a6cad5324019cb82",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/collection_failures.json",
+      "size_bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/txpert_metrics_merge_audit.json",
+      "size_bytes": 375,
+      "sha256": "6864c2bc426c29940d93a3f45ab3a09c6cd6688812cd7d34bad526ebb8a37d4d",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/fold_metrics.json",
+      "size_bytes": 166315,
+      "sha256": "c2bc4bdea5cb5a56194642ab08bc0c814a98564511837ba15915c98595e65e0c",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/merge_txpert_metrics.py",
+      "size_bytes": 4429,
+      "sha256": "fa5ca5dfa0414dbb3d1959dcf9f53852a6e40471e5a88745c07a46e1756b233b",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/summary_metrics.csv",
+      "size_bytes": 20179,
+      "sha256": "7ede787ba49b0bbc75e8c704dabed95db51e36002b1f4023c0c1ffec3427ded6",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/fold_metrics.csv",
+      "size_bytes": 67397,
+      "sha256": "af5428da04d3621318496775fa317fa73828bac4d50115d104a76750448d752d",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/__pycache__/make_plots.cpython-310.pyc",
+      "size_bytes": 9122,
+      "sha256": "0630c62c4399bcccbb314ca4bd2bfdbfd8691dc3290de6bc2d77eb401af2d265",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_rpe1_essential_metric_comparison.png",
+      "size_bytes": 302728,
+      "sha256": "514ce1c132bd6772ded8d11f3fb619d580bd6566b45dffaf9cab4256c11ea93d",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/model_rankings_across_datasets.pdf",
+      "size_bytes": 43471,
+      "sha256": "619aecee6f6caa0fd1460c3063d2375a74687854d5540577938c7b63594bca1e",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_rpe1_essential_metric_comparison.pdf",
+      "size_bytes": 42845,
+      "sha256": "50cf82e8042becac521e6bc99066d3761985ff33f817f97e2fab6ac5532ed76d",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_k562_essential_metric_barplots.png",
+      "size_bytes": 424337,
+      "sha256": "f599b8dc591f616c3962ca690d8cc532104835ca5bce670aad7797567b9fdea6",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_k562_essential_metric_barplots.pdf",
+      "size_bytes": 42726,
+      "sha256": "7cc701b1cc98f647a8307dc7d348c61ebf9404b71d6cb79d110cf5d3df0b8905",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/model_rankings_across_datasets.png",
+      "size_bytes": 354902,
+      "sha256": "73582d7c543c167f550b4799e53cdad6568f61bbd4671ce30a487d483ea7f4c7",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_k562_essential_metric_comparison.pdf",
+      "size_bytes": 43892,
+      "sha256": "570aa2a509c6ff235aac907deaebb61ab46ffb6d8b074104c37e82b0f2e4ea80",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_k562_essential_metric_comparison.png",
+      "size_bytes": 307258,
+      "sha256": "93b10bd6211f215bd550bc17758b412fe9c8e2b28ee87504f974b24485cb7abb",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "new_mercs/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/make_plots.py",
+      "size_bytes": 7920,
+      "sha256": "d496f48790337e5ce72a68766206fb7187c96036fb3444a7c22fa9e3f1b4f1dd",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "new_mercs/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/summary_metrics.json",
+      "size_bytes": 46786,
+      "sha256": "af2fce9ca6714dde1a670f9d6db17926f38513dd55f25f41a6cad5324019cb82",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "new_mercs/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/collection_failures.json",
+      "size_bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "new_mercs/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/txpert_metrics_merge_audit.json",
+      "size_bytes": 375,
+      "sha256": "6864c2bc426c29940d93a3f45ab3a09c6cd6688812cd7d34bad526ebb8a37d4d",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "new_mercs/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/fold_metrics.json",
+      "size_bytes": 166315,
+      "sha256": "c2bc4bdea5cb5a56194642ab08bc0c814a98564511837ba15915c98595e65e0c",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "new_mercs/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/merge_txpert_metrics.py",
+      "size_bytes": 4429,
+      "sha256": "fa5ca5dfa0414dbb3d1959dcf9f53852a6e40471e5a88745c07a46e1756b233b",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "new_mercs/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/summary_metrics.csv",
+      "size_bytes": 20179,
+      "sha256": "7ede787ba49b0bbc75e8c704dabed95db51e36002b1f4023c0c1ffec3427ded6",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "new_mercs/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/fold_metrics.csv",
+      "size_bytes": 67397,
+      "sha256": "af5428da04d3621318496775fa317fa73828bac4d50115d104a76750448d752d",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "new_mercs/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/__pycache__/make_plots.cpython-310.pyc",
+      "size_bytes": 9122,
+      "sha256": "0630c62c4399bcccbb314ca4bd2bfdbfd8691dc3290de6bc2d77eb401af2d265",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "new_mercs/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_rpe1_essential_metric_comparison.png",
+      "size_bytes": 302728,
+      "sha256": "514ce1c132bd6772ded8d11f3fb619d580bd6566b45dffaf9cab4256c11ea93d",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "new_mercs/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/model_rankings_across_datasets.pdf",
+      "size_bytes": 43471,
+      "sha256": "619aecee6f6caa0fd1460c3063d2375a74687854d5540577938c7b63594bca1e",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "new_mercs/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_rpe1_essential_metric_comparison.pdf",
+      "size_bytes": 42845,
+      "sha256": "50cf82e8042becac521e6bc99066d3761985ff33f817f97e2fab6ac5532ed76d",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "new_mercs/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_k562_essential_metric_barplots.png",
+      "size_bytes": 424337,
+      "sha256": "f599b8dc591f616c3962ca690d8cc532104835ca5bce670aad7797567b9fdea6",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "new_mercs/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_k562_essential_metric_barplots.pdf",
+      "size_bytes": 42726,
+      "sha256": "7cc701b1cc98f647a8307dc7d348c61ebf9404b71d6cb79d110cf5d3df0b8905",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "new_mercs/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/model_rankings_across_datasets.png",
+      "size_bytes": 354902,
+      "sha256": "73582d7c543c167f550b4799e53cdad6568f61bbd4671ce30a487d483ea7f4c7",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "new_mercs/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_k562_essential_metric_comparison.pdf",
+      "size_bytes": 43892,
+      "sha256": "570aa2a509c6ff235aac907deaebb61ab46ffb6d8b074104c37e82b0f2e4ea80",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "new_mercs/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_k562_essential_metric_comparison.png",
+      "size_bytes": 307258,
+      "sha256": "93b10bd6211f215bd550bc17758b412fe9c8e2b28ee87504f974b24485cb7abb",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "norman_multigene_retrieval_seen_context/runs/norman/retrieval_only_metric_pretrain_finetune/zero_seen/ot_gene_pert_metrics.json",
+      "size_bytes": 727,
+      "sha256": "4d93b9bdb74814fdb3e13a0db38eced8892ab832d81386fdbe92b716100e6edb",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "norman_multigene_retrieval_seen_context/runs/norman/retrieval_only_metric_pretrain_finetune/zero_seen/ot_gene_pert_model.pth",
+      "size_bytes": 28142157,
+      "sha256": "6b8c51bc32ea2f3a6c6222aed23d847543796c0f17d3727566b8f1ef61eb8c06",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "norman_multigene_retrieval_seen_context/runs/norman/retrieval_only_metric_pretrain_finetune/two_seen/ot_gene_pert_metrics.json",
+      "size_bytes": 728,
+      "sha256": "fe9b8516b827659530e337f51c48c5be319d180783525f9a9baac37f26a75e92",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "norman_multigene_retrieval_seen_context/runs/norman/retrieval_only_metric_pretrain_finetune/two_seen/ot_gene_pert_model.pth",
+      "size_bytes": 28142157,
+      "sha256": "7a1b7008fdc389021cd22df32203c15618c1e3ae72f3abb6108883928c6ca09f",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "norman_multigene_retrieval_seen_context/runs/norman/retrieval_only_metric_pretrain_finetune/one_seen/ot_gene_pert_metrics.json",
+      "size_bytes": 728,
+      "sha256": "bea9e22dadb86a3a7ef62e154ff3d37960e21663de25f1534b8c53881c1160ae",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "norman_multigene_retrieval_seen_context/runs/norman/retrieval_only_metric_pretrain_finetune/one_seen/ot_gene_pert_model.pth",
+      "size_bytes": 28142157,
+      "sha256": "fefdaf216981d22d2a2a354ed115d0ee4ed8496c198d6d437c9221df5ae53b6e",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "norman_multigene_retrieval_seen_context/runs/norman/retrieval_composed_delta/zero_seen/ot_gene_pert_metrics.json",
+      "size_bytes": 724,
+      "sha256": "4d18cf6513c604eddbd0c759e7f7161c698f068068748ad86d0c6142a22023a2",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "norman_multigene_retrieval_seen_context/runs/norman/retrieval_composed_delta/zero_seen/ot_gene_pert_model.pth",
+      "size_bytes": 31444127,
+      "sha256": "f6d50252087a4ac0227b7c01ce03f278a89409017cc6372d694177476343140e",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "norman_multigene_retrieval_seen_context/runs/norman/retrieval_composed_delta/two_seen/ot_gene_pert_metrics.json",
+      "size_bytes": 727,
+      "sha256": "f37f6e3d23e2a373b67e5a9340997f74f3e38cddd00138cc66c49c56ea773197",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "norman_multigene_retrieval_seen_context/runs/norman/retrieval_composed_delta/two_seen/ot_gene_pert_model.pth",
+      "size_bytes": 31444127,
+      "sha256": "9a2a6959bdabc88058cb84acf82913d727fdf5d78284052115b831c84c883a39",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "norman_multigene_retrieval_seen_context/runs/norman/retrieval_composed_delta/one_seen/ot_gene_pert_metrics.json",
+      "size_bytes": 728,
+      "sha256": "1405aa9763c5f053d404adc99f709c1da9ef532cbf71627f84463598132230fa",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "norman_multigene_retrieval_seen_context/runs/norman/retrieval_composed_delta/one_seen/ot_gene_pert_model.pth",
+      "size_bytes": 31444127,
+      "sha256": "7b14cab0ef3b4740277d60ffafd8e1aef358894e48af36b11bead39f94586ade",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "scripts/collect_txpert_into_retrieval_gears_otgenepert.py",
+      "size_bytes": 11243,
+      "sha256": "d49b3c34100a3dabec49c948179394357d5b329e90a8c894885fa4178d7698ce",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "__pycache__/patch_ot_gene_pert_notebook.cpython-310.pyc",
+      "size_bytes": 15322,
+      "sha256": "44c863f626e08a473e617bc49e1a0664a3419983fae6a8268766321343347d74",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "scratch/saigum/DistributedscNOT/retrieval_gears_otgenepert/replogle_grouped_results/make_plots.py",
+      "size_bytes": 10017,
+      "sha256": "1a02582c33ba1106e30be3ff0c67db8ea4094f7e27728135096c06303bd39b3b",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "scratch/saigum/DistributedscNOT/retrieval_gears_otgenepert/replogle_grouped_results/summary_metrics.json",
+      "size_bytes": 53841,
+      "sha256": "b07b4eb3dcd3ebc2070f59a8715aa219248d915e1c734d12138f1db8e15e5415",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "scratch/saigum/DistributedscNOT/retrieval_gears_otgenepert/replogle_grouped_results/collection_failures.json",
+      "size_bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "scratch/saigum/DistributedscNOT/retrieval_gears_otgenepert/replogle_grouped_results/txpert_metrics_merge_audit.json",
+      "size_bytes": 508,
+      "sha256": "c5757aad306a904f731f2bad82e1717c21ee469a864c4683325698abbda23033",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "scratch/saigum/DistributedscNOT/retrieval_gears_otgenepert/replogle_grouped_results/fold_metrics.json",
+      "size_bytes": 199765,
+      "sha256": "1911efae93eced5bcee76f304f839b942798b6e2359a1bcb4cef5f4c4cff5d1d",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "scratch/saigum/DistributedscNOT/retrieval_gears_otgenepert/replogle_grouped_results/merge_txpert_metrics.py",
+      "size_bytes": 5384,
+      "sha256": "c65b405a83a8805766209d4ca56e0d823cc181cfb66824e1a1e1c51c4d2c04bc",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "scratch/saigum/DistributedscNOT/retrieval_gears_otgenepert/replogle_grouped_results/summary_metrics.csv",
+      "size_bytes": 26700,
+      "sha256": "6041816d8a005c3b079433f04eac9f21a9c8bebdbb734b41328592397128c1e3",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "scratch/saigum/DistributedscNOT/retrieval_gears_otgenepert/replogle_grouped_results/fold_metrics.csv",
+      "size_bytes": 81882,
+      "sha256": "0b5b5edd8526f46a2a22a0fc1f379782f48e1d1253b3880cfc9d2ce07af44a66",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "scratch/saigum/DistributedscNOT/retrieval_gears_otgenepert/replogle_grouped_results/__pycache__/make_plots.cpython-310.pyc",
+      "size_bytes": 9122,
+      "sha256": "0630c62c4399bcccbb314ca4bd2bfdbfd8691dc3290de6bc2d77eb401af2d265",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "scratch/saigum/DistributedscNOT/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_rpe1_essential_metric_comparison.png",
+      "size_bytes": 302728,
+      "sha256": "514ce1c132bd6772ded8d11f3fb619d580bd6566b45dffaf9cab4256c11ea93d",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "scratch/saigum/DistributedscNOT/retrieval_gears_otgenepert/replogle_grouped_results/plots/model_rankings_across_datasets.pdf",
+      "size_bytes": 43471,
+      "sha256": "450bbfdc761560f7afca0317043abba4e1e8d4453bc50d5877387a642a68acc1",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "scratch/saigum/DistributedscNOT/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_sclambda_training_metrics.png",
+      "size_bytes": 81701,
+      "sha256": "f87358ed9fe0983f1e74f82505520f8e64046e61dcddfdb8914b5ffe9eeb57c4",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "scratch/saigum/DistributedscNOT/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_rpe1_essential_metric_comparison.pdf",
+      "size_bytes": 42845,
+      "sha256": "6bc858765d05e33a66ca9fbea26007c014289bb6dbf1ef7f819e1ad1c1442be5",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "scratch/saigum/DistributedscNOT/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_sclambda_training_metrics.pdf",
+      "size_bytes": 23681,
+      "sha256": "014a6e4cc7d83b00c3dfc75a729f1034492ff9b72c935c11ee6bbc6735f094ba",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "scratch/saigum/DistributedscNOT/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_k562_essential_metric_barplots.png",
+      "size_bytes": 424337,
+      "sha256": "f599b8dc591f616c3962ca690d8cc532104835ca5bce670aad7797567b9fdea6",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "scratch/saigum/DistributedscNOT/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_k562_essential_metric_barplots.pdf",
+      "size_bytes": 42726,
+      "sha256": "8e5689e7a423279c570692e6f5a299636dd3cbb7e31b9a065f4d4a9401e4cc73",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "scratch/saigum/DistributedscNOT/retrieval_gears_otgenepert/replogle_grouped_results/plots/model_rankings_across_datasets.png",
+      "size_bytes": 354902,
+      "sha256": "73582d7c543c167f550b4799e53cdad6568f61bbd4671ce30a487d483ea7f4c7",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "scratch/saigum/DistributedscNOT/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_k562_essential_metric_comparison.pdf",
+      "size_bytes": 43892,
+      "sha256": "455a7311aac336dba126aa20d7a108e87e4a72c23c12ff77f7c13b9e48c5ea8f",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "scratch/saigum/DistributedscNOT/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_k562_essential_metric_comparison.png",
+      "size_bytes": 307258,
+      "sha256": "93b10bd6211f215bd550bc17758b412fe9c8e2b28ee87504f974b24485cb7abb",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "mixture_of_experts/ot-gene-pert-run.ipynb",
+      "size_bytes": 149183,
+      "sha256": "6411a51a7674be5b8b81db0aa72d88f65f7c36ae177cab84084209f6275f8e8b",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "multigeneknockout/run_otgenepert_multigene.py",
+      "size_bytes": 11947,
+      "sha256": "2be2fa4ecd8e7f3605937fb2d36f45be05c5bb3580c7d5ac0cf918f8fa6336e1",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "replogle_k562_essential/baseline/fold_0/ot_gene_pert_metrics.json",
+      "size_bytes": 751,
+      "sha256": "5e2a18c20f3bfa748842b1b9c8a125578d00bf0807369ea07d0b85963e741951",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "benchmark_runs/otgenepert_benchmark_common.py",
+      "size_bytes": 5296,
+      "sha256": "2e4ce9a01233c91e6b04a778859ca07ea94b2b46d061962348f15d7559e19199",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "benchmark_runs/run_otgenepert_vs_retrieval_selected_datasets.py",
+      "size_bytes": 13030,
+      "sha256": "44b942a804284dffa2f2ae47529efd0692a3c8122ae76507ee8993e138d44c74",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/generate_otgenepert_benchmark_splits.py",
+      "size_bytes": 4264,
+      "sha256": "3bb4ea4b7c16a017020d9e5d013e3f79d8ea770734b55422802df6a05c6d4d3b",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "benchmark_runs/collect_and_plot_fivefold_otgenepert_vs_retrieval.py",
+      "size_bytes": 8213,
+      "sha256": "8f8aa09ca9180e70fd147254be7984cf8c39f6962fe545159035245b1b888e1b",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/run_fivefold_otgenepert_vs_retrieval_adamson_norman_dixit.py",
+      "size_bytes": 6905,
+      "sha256": "0f5e379191e12ac0e11ab743d02c3cf1859ae7fb851a55a6a9a30b5316e1d8b8",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/run_otgenepert_vs_retrieval_5fold_cv.py",
+      "size_bytes": 16074,
+      "sha256": "8179356f3cf3892b6fcb603eb1c9ca29a60cec45c933d5dd91b37b389fd29e56",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/schedule_otgenepert_benchmark_tasks.py",
+      "size_bytes": 8491,
+      "sha256": "e3a8497320762a1383b2d1596a34b6a5ef537f882ba94af3e4791fed2bacae63",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "benchmark_runs/run_ot_gene_pert_objective_ablations.py",
+      "size_bytes": 5901,
+      "sha256": "2447a9848194c946146d505d4aea644fde0aeb7730e92fe3470dcdcd3130d778",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "benchmark_runs/collect_and_plot_retrieval_gears_otgenepert.py",
+      "size_bytes": 11681,
+      "sha256": "59f3775fcb2be6785ccda98582c43dadfa97f8534c4ee284ce893598227a4580",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/collect_otgenepert_benchmark_metrics.py",
+      "size_bytes": 4699,
+      "sha256": "7837d5c6a5b82a1b871c202a99254199bc2ee6ff6d20b47f14979f8e8856b2ac",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "benchmark_runs/run_otgenepert_vs_retrieval_benchmark.py",
+      "size_bytes": 17174,
+      "sha256": "eda5f2825924dba36185214184600457d6c1b85b2040c980ecf7b988a8516484",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/otgenepert_vs_retrieval_adamson_only/adamson/runs/retrieval_prior/ot_gene_pert_model.pth",
+      "size_bytes": 52065816,
+      "sha256": "27de034b74764473b6b4fd61080adc171f03f771ba73df7aa7846f944ffcd818",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/norman_multigene_retrieval_seen_context/generated_configs/norman/otgenepert/zero_seen.yaml",
+      "size_bytes": 2097,
+      "sha256": "e9a3a4239f75b104b8b4a7bb4b42b8510a6bc1a5899009e69c9d18dd2bdba911",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/norman_multigene_retrieval_seen_context/generated_configs/norman/otgenepert/one_seen.yaml",
+      "size_bytes": 2094,
+      "sha256": "f588547d6daf702f6af6e46a3ec2787a64196679a7e7f8688095465eb81334d5",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/norman_multigene_retrieval_seen_context/generated_configs/norman/otgenepert/two_seen.yaml",
+      "size_bytes": 2094,
+      "sha256": "e3bdfc1eda0dae6ce50e6bbe8ceac74587a3dc7c470f3b27ba0fbcc36348d103",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/otgenepert_vs_retrieval_dixit_norman_4gpu/dixit/runs/retrieval_prior/ot_gene_pert_model.pth",
+      "size_bytes": 51631320,
+      "sha256": "695c02c7ff686ab339b5fdd40e6e953a9dc23501dd5abf75e2edc9f305bdfa7a",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/otgenepert_vs_retrieval_dixit_norman_4gpu/norman/runs/retrieval_prior/ot_gene_pert_model.pth",
+      "size_bytes": 47268440,
+      "sha256": "35409cf2fc06446c7f8d0c544b03f3f462cf1e7b7ec89802aab4664d2f2a886b",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/dixit/baseline/fold_4.yaml",
+      "size_bytes": 2069,
+      "sha256": "2e5e7831d956a1a28ea61e58c36c63783ae0396a2618c3142d150c86c179c49e",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/dixit/baseline/fold_0.yaml",
+      "size_bytes": 2069,
+      "sha256": "add7829d5942245dab701ba9e53112707587adc2f5701d2230d94e84ef1d4d60",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/dixit/baseline/fold_3.yaml",
+      "size_bytes": 2069,
+      "sha256": "db12f239be9aabd0b42ac4904e31fd4a0b74087d881286c34c387e053f08be7e",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/dixit/baseline/fold_1.yaml",
+      "size_bytes": 2069,
+      "sha256": "2bb400dc8d638ffea9e4e643934addbc5f1afa149aac9866bf40d250c351f924",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/dixit/baseline/fold_2.yaml",
+      "size_bytes": 2069,
+      "sha256": "4b1b4ed613735a2144790a7acc212428ac2d07cd537f6a07c9cbe5e15b96c1d1",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/dixit/retrieval/fold_4.yaml",
+      "size_bytes": 2747,
+      "sha256": "58c8d0fff03b0a0d4baf313f6c39b36fdc23cbbb5622ce021605fd165bf5530b",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/dixit/retrieval/fold_0.yaml",
+      "size_bytes": 2747,
+      "sha256": "cdf5ce3a295cfb87904e27ceaa155aab856f0f470919391151f61e1596e0e67a",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/dixit/retrieval/fold_3.yaml",
+      "size_bytes": 2747,
+      "sha256": "9d7018ff80a9dbde2ce301db0c47ce9b094087e0b232da13c1ff95929f995031",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/dixit/retrieval/fold_1.yaml",
+      "size_bytes": 2747,
+      "sha256": "7b64ab54d28d253bf7539806fe418b558014c237561866e9c9c31b51c0961f7f",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/dixit/retrieval/fold_2.yaml",
+      "size_bytes": 2747,
+      "sha256": "33632be2632b90590deb06fb13bb2035f15c30bb6ab2a078fb52e804eb805051",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/adamson/baseline/fold_4.yaml",
+      "size_bytes": 2082,
+      "sha256": "4afdd018d20bf2663901b48b34d210eff147f9bfad17fc62f9b4ea80c5edef64",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/adamson/baseline/fold_0.yaml",
+      "size_bytes": 2082,
+      "sha256": "2b4299627039ff295deb13dad4a4b962f7695f5a52ffbe0886def36f2306e085",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/adamson/baseline/fold_3.yaml",
+      "size_bytes": 2082,
+      "sha256": "ef26118b9fff3950033e5c90797099e58add1da04d4b2af4dac2fa2221e0ccab",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/adamson/baseline/fold_1.yaml",
+      "size_bytes": 2082,
+      "sha256": "03486e64ea433548a55a631887603446f089e65c17205e61fc90893d0f8b8441",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/adamson/baseline/fold_2.yaml",
+      "size_bytes": 2082,
+      "sha256": "11b9af651100470f8af930d647ecfb2994ccdd22958d034fdeb7745d4837595a",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/adamson/retrieval/fold_4.yaml",
+      "size_bytes": 2760,
+      "sha256": "d6c37e9d5d17f85b69e942121c9955e85c41697cbe5ddcde7f86d572699210fa",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/adamson/retrieval/fold_0.yaml",
+      "size_bytes": 2760,
+      "sha256": "fd0ce1c631cfec1edf32b6960d4065652aebe8695e392c4fd941a819ca4f59a1",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/adamson/retrieval/fold_3.yaml",
+      "size_bytes": 2760,
+      "sha256": "b05167248b1f5ac2c374b902a67295b3cc6bad004331b7708118e0ea1deaea8b",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/adamson/retrieval/fold_1.yaml",
+      "size_bytes": 2760,
+      "sha256": "91a55be48b70619e1c1b06d9bbe899f25405cf8604e1547382a602047fe1bc63",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/adamson/retrieval/fold_2.yaml",
+      "size_bytes": 2760,
+      "sha256": "669469d7603491c319dfe02e0dad32435d7d5389eade8b22e2010118398355ab",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/replogle_rpe1_essential/baseline/fold_4.yaml",
+      "size_bytes": 2185,
+      "sha256": "e97a377fe158453adfb7cc36cd65cdb6537bbbc0a5878e61a9fb586af9472679",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/replogle_rpe1_essential/baseline/fold_0.yaml",
+      "size_bytes": 2185,
+      "sha256": "8e6a30b5fe06419bfe55bb0b839a97c745fe8a75bd703bda455251e51d9012e4",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/replogle_rpe1_essential/baseline/fold_3.yaml",
+      "size_bytes": 2185,
+      "sha256": "f397bf463ed3c80bcf99de20375b1e1f27618103d25d6668d8253af37920961e",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/replogle_rpe1_essential/baseline/fold_1.yaml",
+      "size_bytes": 2185,
+      "sha256": "6571f6de72d7c3d3703eadb5161a3d69f6f9f19c74a9bd272463c8b2e5546a39",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/replogle_rpe1_essential/baseline/fold_2.yaml",
+      "size_bytes": 2185,
+      "sha256": "b6992672b7974fb72477ab6f78d1e8d3166d2315b7a2355492dc9985afeda255",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/replogle_rpe1_essential/retrieval/fold_4.yaml",
+      "size_bytes": 2863,
+      "sha256": "4000ffa4f62ebe3271ad968173b997b544f7faa998120fd2e1eecc9d82df7ddb",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/replogle_rpe1_essential/retrieval/fold_0.yaml",
+      "size_bytes": 2863,
+      "sha256": "9fa49999ec7d2da94c527ca47e4bc2684751458fd3a162f7e7eb13be69656361",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/replogle_rpe1_essential/retrieval/fold_3.yaml",
+      "size_bytes": 2863,
+      "sha256": "344ea61377db3a1b7855a9e399539fdbc723fde493e52c7ef4b093c4a745c525",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/replogle_rpe1_essential/retrieval/fold_1.yaml",
+      "size_bytes": 2863,
+      "sha256": "289e6cad2f56e1df469b5d8bdd3df40ce7d1f64f2056f120f630da68c4f46166",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/replogle_rpe1_essential/retrieval/fold_2.yaml",
+      "size_bytes": 2863,
+      "sha256": "2c4ed45c4fef7ad397f3aa47cbfa94aebe49a39a05be8ab45257d2a85e927144",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/replogle_k562_essential/baseline/fold_4.yaml",
+      "size_bytes": 2185,
+      "sha256": "7c2e9d95b7c9dd3d23ef80409ae0d8662f1ffa8711bcd0cd35a788033ad2878b",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/replogle_k562_essential/baseline/fold_0.yaml",
+      "size_bytes": 2185,
+      "sha256": "94f7a53980c3a3be4199bb02c9abc86a7eb7e8c33e550290758abb3265fe496b",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/replogle_k562_essential/baseline/fold_3.yaml",
+      "size_bytes": 2185,
+      "sha256": "f75a145f2852ff2a84a1aea14537ddd553d0382f5b35978efa1f16f53b63fbae",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/replogle_k562_essential/baseline/fold_1.yaml",
+      "size_bytes": 2185,
+      "sha256": "d88987ccb6f44531be6ca46c05a55c8dca43d7697e810799dbb8f928fb8de1a9",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/replogle_k562_essential/baseline/fold_2.yaml",
+      "size_bytes": 2185,
+      "sha256": "d4eea784ac60794a1e47200945bb1bfa48fbf5b3bd9559238d489d9a328bd956",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/replogle_k562_essential/retrieval/fold_4.yaml",
+      "size_bytes": 2863,
+      "sha256": "2bb553f7675b98146b7347b8d49e39e0d4f020ca5d7033d90d4b08184b5900ca",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/replogle_k562_essential/retrieval/fold_0.yaml",
+      "size_bytes": 2863,
+      "sha256": "245ea2d6bc79ce3c25812ece18bf0daff2286597612099ba4ddac50379379b40",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/replogle_k562_essential/retrieval/fold_3.yaml",
+      "size_bytes": 2863,
+      "sha256": "67e8767ea72dd525250e08ea353c860854f0f38b9b8af090a5f851d38c49e96a",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/replogle_k562_essential/retrieval/fold_1.yaml",
+      "size_bytes": 2863,
+      "sha256": "4d6f5330223ba3bb06c167d5afbd762c33fc131177343d366484132847f64369",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/replogle_k562_essential/retrieval/fold_2.yaml",
+      "size_bytes": 2863,
+      "sha256": "1adf2927c0b08f41ee95e559378937a74c19ccdf62d334b4fb8f124942b422a6",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/norman/baseline/fold_4.yaml",
+      "size_bytes": 2075,
+      "sha256": "b0e8a896d4243d340710de71bab0288e528eea281e6e4474cb307352a6dfcce8",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/norman/baseline/fold_0.yaml",
+      "size_bytes": 2075,
+      "sha256": "48b7bec584a85f8d2ce83de8f273a4c8d5d1a2bcb16ec7c3ee8f30c4a2873300",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/norman/baseline/fold_3.yaml",
+      "size_bytes": 2075,
+      "sha256": "682e2d62f8fa055072be53c6d3cdec51b0695ce8ad47d430b38fb7c3703d44f9",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/norman/baseline/fold_1.yaml",
+      "size_bytes": 2075,
+      "sha256": "67078a7e28338e529c119eff7ca24f90cf37eae5772c6101864c4f30b92f5c9c",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/norman/baseline/fold_2.yaml",
+      "size_bytes": 2075,
+      "sha256": "b28226220740d82d7cb3abc3514d4756763d55fbbe924030b3e88ace9b5ac2b0",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/norman/retrieval/fold_4.yaml",
+      "size_bytes": 2753,
+      "sha256": "9c8d713222f4381e93b6ceede6f1a447d2f26a10ab4864d2a80fc4b54eb7450f",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/norman/retrieval/fold_0.yaml",
+      "size_bytes": 2753,
+      "sha256": "0a58b388d959f7e87a2f065e18da9607923f75040883db8b30c76b790a4f1a43",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/norman/retrieval/fold_3.yaml",
+      "size_bytes": 2753,
+      "sha256": "76a806f46643c4b8d9a5dfd2a2acf9f57e41fb2ffbe1a29e443d1ea0f2610fa4",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/norman/retrieval/fold_1.yaml",
+      "size_bytes": 2753,
+      "sha256": "227b28b6f226c8fe6ed0645c8d2a463b56e3273f7f28195252c1f66e688dd91f",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/retrieval_otgenepert_task_benchmark/generated_configs/norman/retrieval/fold_2.yaml",
+      "size_bytes": 2753,
+      "sha256": "0c4607e7df2a16b49f99b7a6bf8fb981c53d4e8f86d2e3bc0bb4cf9b9596555a",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/otgenepert_vs_retrieval_v3/dixit/runs/retrieval_prior/ot_gene_pert_model.pth",
+      "size_bytes": 24367064,
+      "sha256": "244473b32f696dfadd3f8cadd9935f735af2aab03d075fef139b3f88df87acbc",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/otgenepert_vs_retrieval_v3/adamson/runs/retrieval_prior/ot_gene_pert_model.pth",
+      "size_bytes": 52065816,
+      "sha256": "0cbbf808e1cfc52a2d163b03464119242d27bfad1f09000150f140e650efbac5",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/otgenepert_vs_retrieval_v3/replogle_rpe1_essential/runs/retrieval_prior/ot_gene_pert_model.pth",
+      "size_bytes": 24367064,
+      "sha256": "7ccda5ee442484971b9b44071a7593ecaa0168783a9020e1517899c3427e0042",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/otgenepert_vs_retrieval_v3/replogle_k562_essential/runs/retrieval_prior/ot_gene_pert_model.pth",
+      "size_bytes": 24367064,
+      "sha256": "f9fe446811625f08da82d7f56e7f0e84c079e0a36b06c529e7bc5f441cb6d4a0",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/otgenepert_vs_retrieval_v3/norman/runs/retrieval_prior/ot_gene_pert_model.pth",
+      "size_bytes": 24367064,
+      "sha256": "9e1817297426321b7f1ff00cb444a6c9010bc6361fdcd5c8020191c8e91807eb",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "benchmark_runs/Adamson_OTGenePert_ablations/generated_configs/ot_gene_pert_adamson_no_de.yaml",
+      "size_bytes": 1995,
+      "sha256": "939295454ed26559a8b866f0a98b771f4020c6fde565fc2b0250322609478cd4",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "benchmark_runs/Adamson_OTGenePert_ablations/generated_configs/ot_gene_pert_adamson_no_aux.yaml",
+      "size_bytes": 1996,
+      "sha256": "ed924439bee6e24d59e84db696e2d850c0ba6f8b440e8ba98b551b8d0537888f",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "benchmark_runs/Adamson_OTGenePert_ablations/generated_configs/ot_gene_pert_adamson_full.yaml",
+      "size_bytes": 1993,
+      "sha256": "fe8cc4950186968da4eb070a976f98d029980fd497a413fd7fd763ae8091d686",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "benchmark_runs/Adamson_OTGenePert_ablations/generated_configs/ot_gene_pert_adamson_no_recon.yaml",
+      "size_bytes": 2000,
+      "sha256": "622d9f4e707d4d8ea844810ae4165b85d77affba47b30979f256cb26b05ad424",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "benchmark_runs/Adamson_OTGenePert_ablations/generated_configs/ot_gene_pert_adamson_no_mean.yaml",
+      "size_bytes": 1999,
+      "sha256": "934b83c53e4950c04057bc88c5e963950923e0b1fe4c01d07fd6a168a8646f79",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/dixit/Dixit_OTGenePert_RetrievalPrior.yaml",
+      "size_bytes": 2612,
+      "sha256": "382bf55c669dbe61d06fd8bcc66c76482461053ff4967c2b6fd1e01c85916652",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/dixit/Dixit_OTGenePert.yaml",
+      "size_bytes": 1854,
+      "sha256": "361db721c99d3b0875423520ac1e884a30d4e022278c7d8287ecd7dcd33f281a",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/dixit/hvg_subset/Dixit_OTGenePert.yaml",
+      "size_bytes": 1854,
+      "sha256": "361db721c99d3b0875423520ac1e884a30d4e022278c7d8287ecd7dcd33f281a",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/dixit/full_set/Dixit_OTGenePert_RetrievalPrior.yaml",
+      "size_bytes": 2613,
+      "sha256": "34a4c723da0e126cbc971311e6510f245fab1140eca3668241815fde3a069bfe",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/dixit/full_set/Dixit_OTGenePert_RetrievalUniformFusion.yaml",
+      "size_bytes": 2631,
+      "sha256": "b1ad445c9f67e078b4129ca17476b49cab3f236b16da161739fac15c9151ef48",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/dixit/full_set/Dixit_OTGenePert_RetrievalNoPrior.yaml",
+      "size_bytes": 2612,
+      "sha256": "4ce57c1feea452d74d695978f60b10d4cb24918c59579cac7660d92ae22e256c",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/dixit/full_set/Dixit_OTGenePert_RetrievalOnly_MetricPretrainFinetune.yaml",
+      "size_bytes": 2769,
+      "sha256": "1c0189df80dc6205ffd81388e20c5398799df5fcf415d20bce5a15caf64e3a68",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/dixit/full_set/Dixit_OTGenePert_RetrievalOnly_MetricPretrainFreeze.yaml",
+      "size_bytes": 2764,
+      "sha256": "504b8c62f54298154a9f357498f55753449b831b1eb15c5726dd4e2caca03378",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/dixit/full_set/Dixit_OTGenePert_RetrievalOnly.yaml",
+      "size_bytes": 2588,
+      "sha256": "1ecfafa58dea2395e7871dbdaaba3dfc813c545d34cd5bc6425f9ffba07b1305",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/dixit/full_set/Dixit_OTGenePert_RetrievalComposedDelta.yaml",
+      "size_bytes": 2619,
+      "sha256": "e080cff224952d8de8e5bd469310b2139a7905478b4b22b99f5d4fb920b296e9",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/dixit/full_set/Dixit_OTGenePert_RetrievalOnly_MetricPretrainFinetuneLong.yaml",
+      "size_bytes": 2778,
+      "sha256": "30e84eb2efe1b83e063d82542efab751e46e3efb4900258504d687547f37deac",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/dixit/full_set/Dixit_OTGenePert_RetrievalGraphMixedPrior.yaml",
+      "size_bytes": 2758,
+      "sha256": "b69c9f25d743bf711a9071741a16aff6d1f1965aff7cbc8734a03d64995be12a",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/dixit/full_set/Dixit_OTGenePert_RetrievalOnly_MetricPretrainFreezeLong.yaml",
+      "size_bytes": 2773,
+      "sha256": "98560eb87c2f497add65073e01172613c4fce8a39361dea01ba8799ec77af033",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/dixit/full_set/Dixit_OTGenePert.yaml",
+      "size_bytes": 1855,
+      "sha256": "35787d907ab9bf909f3a1dba17f375cee3d8f1556015392da901050ed0dd1a2e",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/adamson/Adamson_OTGenePert_NoRecon.yaml",
+      "size_bytes": 1880,
+      "sha256": "3ec04ec709739b5aa7048945683eab7b5f7167e076f0c701610c1b54ece45f4e",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/adamson/Adamson_OTGenePert_NoSinkhorn.yaml",
+      "size_bytes": 1888,
+      "sha256": "a070a8fc1bfc9a31b58aca8b7ce3191f5ba2fe6a54c080078baa0f158dcfda9d",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/adamson/Adamson_OTGenePert.yaml",
+      "size_bytes": 1865,
+      "sha256": "d84d3e60c3896a373845dc6dfd82b3acd0cb4b434a6e08b3963c769b6724452a",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/adamson/Adamson_OTGenePert_NoMean.yaml",
+      "size_bytes": 1879,
+      "sha256": "b1b54030eb0f937c7a515b0013fa8e2d75da67f11310d8dd760de094f2a2f4bf",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/adamson/Adamson_OTGenePert_RetrievalPrior.yaml",
+      "size_bytes": 2624,
+      "sha256": "22275889e094c693fd2b6ceac5b8db0e9c844312bb2781e592e494269d985cf3",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/adamson/Adamson_OTGenePert_RetrievalGraphMixedPrior.yaml",
+      "size_bytes": 2769,
+      "sha256": "6b58c50199dac162e7915caa407049c4e012d86c8e7b751f8bdc083b0931acd8",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/adamson/Adamson_OTGenePert_NoDE.yaml",
+      "size_bytes": 1875,
+      "sha256": "f6a91f090341998d8fda46f378380a15831fe53fdeb22312f9ebec57a50a3aab",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/adamson/hvg_subset/Adamson_OTGenePert_NoRecon.yaml",
+      "size_bytes": 1880,
+      "sha256": "3ec04ec709739b5aa7048945683eab7b5f7167e076f0c701610c1b54ece45f4e",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/adamson/hvg_subset/Adamson_OTGenePert_NoSinkhorn.yaml",
+      "size_bytes": 1888,
+      "sha256": "a070a8fc1bfc9a31b58aca8b7ce3191f5ba2fe6a54c080078baa0f158dcfda9d",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/adamson/hvg_subset/Adamson_OTGenePert.yaml",
+      "size_bytes": 1865,
+      "sha256": "d84d3e60c3896a373845dc6dfd82b3acd0cb4b434a6e08b3963c769b6724452a",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/adamson/hvg_subset/Adamson_OTGenePert_MultiSourceLoRA.yaml",
+      "size_bytes": 2678,
+      "sha256": "e45a4912ce870cb2408575e0677aefc010a0997a1da2de25e830586c1b904f39",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/adamson/hvg_subset/Adamson_OTGenePert_NoMean.yaml",
+      "size_bytes": 1879,
+      "sha256": "b1b54030eb0f937c7a515b0013fa8e2d75da67f11310d8dd760de094f2a2f4bf",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/adamson/hvg_subset/Adamson_OTGenePert_FlexMetric.yaml",
+      "size_bytes": 2167,
+      "sha256": "3a7f25e2025393345edf05f37d9768b4fbc0e54c0fe598f0098d226d803fe6ba",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/adamson/hvg_subset/Adamson_OTGenePert_FlexMetricMultiSource.yaml",
+      "size_bytes": 2509,
+      "sha256": "7b299ffb89bbb36eaf3e3614bb1289fcc71da1294f2680d9568ba702509bd0c3",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/adamson/hvg_subset/Adamson_OTGenePert_NoDE.yaml",
+      "size_bytes": 1875,
+      "sha256": "f6a91f090341998d8fda46f378380a15831fe53fdeb22312f9ebec57a50a3aab",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_RetrievalOnly_MetricPretrainFreezeLong.yaml",
+      "size_bytes": 2738,
+      "sha256": "81d1cd45598a0ed94b636d66b9fbbf69f5fdb2a369fb4b2b68decdded3543f9a",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_SourceAttentionHyperLoRA_NoPCNet.yaml",
+      "size_bytes": 2549,
+      "sha256": "c0dedb0219e5336939e85a78f80db968a1e8e546985051f66f0ac58e3e51a105",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_SourceAttentionHyperLoRA.yaml",
+      "size_bytes": 2693,
+      "sha256": "5d3262b87c4d2617268a34647978db711e06a1e99a4fbdf46c20849d23dd5721",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_SourceAttentionHyperLoRA_Strong.yaml",
+      "size_bytes": 2708,
+      "sha256": "4b592332e726af4c798ce073235ddbcbb56881594006080e1984573040cde03e",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_NoRecon.yaml",
+      "size_bytes": 1881,
+      "sha256": "27b2e6c0d1d8d0c57e145f7f5327669434b5e98089233969d89af61219dfc348",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_RetrievalPriorSourcewise.yaml",
+      "size_bytes": 2724,
+      "sha256": "e89bc12271d518328d57c83be2cacc8812047206854b92427019cfa011cb424b",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_FullMetricStrong.yaml",
+      "size_bytes": 2189,
+      "sha256": "f622a5ab7474108ae01ea8ffc3d129ac3a6ac6b2a61cd660b363d225fa2346b1",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_NoSinkhorn.yaml",
+      "size_bytes": 1889,
+      "sha256": "9990239017169af5e91d138f34e53c9613c62db6a21a85b61a0540b00dbec163",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert.yaml",
+      "size_bytes": 1866,
+      "sha256": "fdc8d9397e5e56499776723d5b7a45a7856f0b23496caaff1ef94e392f52e3d8",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_MultiSourceLoRA.yaml",
+      "size_bytes": 2687,
+      "sha256": "6f74f92448cbd023cee6039ac327382e896750fa42d0684a3bd83f9677a3fefb",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_SourcewiseLowRankResidual_Strong.yaml",
+      "size_bytes": 2567,
+      "sha256": "32f3514bd265083ee4fc74106eb69359dc4c83742069bf599bb185b5d5a4d55d",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_RetrievalOnly_MetricPretrainFinetuneLong.yaml",
+      "size_bytes": 2743,
+      "sha256": "01038b58b93b76b014ff2e903d0dfd8a257a3adc1994cb4816910f04865ee6f2",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_NoMean.yaml",
+      "size_bytes": 1880,
+      "sha256": "e17d150a6770b3a4666969ca23a2801cf406cbf61ba2d23acaafd7c715d0ad37",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_RetrievalComposedDelta.yaml",
+      "size_bytes": 2584,
+      "sha256": "a1e372e7d44d80a8bc0cd7b0e22776583d7e7b04f4cb877e626c394eb39295dd",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_MetricResidualMultiSource.yaml",
+      "size_bytes": 2705,
+      "sha256": "7c24aa4286a2b08a100ad2a0a645c68b5871805c82821f601120f05f18c4dcf3",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_SourcewiseLowRankResidual.yaml",
+      "size_bytes": 2554,
+      "sha256": "5c6ce0a0ea1622ddba6a218e24373c40e11a2dc2ac576c23bd51b1065a91ad7b",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_FlexMetric.yaml",
+      "size_bytes": 2176,
+      "sha256": "93a4e231755d6f44ca514b3c739f7edfc0e463f7aafb7114447edcd1cd635f4c",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_RetrievalNoPrior.yaml",
+      "size_bytes": 2577,
+      "sha256": "16af508625b253282e20046c5bd8f13ec78b1aa527f894e16109f58b269a6490",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_FlexMetricMultiSource.yaml",
+      "size_bytes": 2518,
+      "sha256": "55ce6d169983910cfeb9b74991a53d3f776b69cf20f27642a2e8a7aaf6ec468f",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_RetrievalOnly.yaml",
+      "size_bytes": 2553,
+      "sha256": "a5292f754a0e5da0dacf47018030663b17534bbfe01d210263839cd0dec070a5",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_RetrievalOnly_MetricPretrainFreeze.yaml",
+      "size_bytes": 2729,
+      "sha256": "622d0fc373336bab6044bc15171154c18afc3af456429165936b3e9ac74fbbda",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_NoDE.yaml",
+      "size_bytes": 1876,
+      "sha256": "5f5d114d8b79edcbb2a3c5bf88a7d793d1c634a3705f177ec81c76fea7f8266f",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_RetrievalUniformFusion.yaml",
+      "size_bytes": 2596,
+      "sha256": "a905d548e0b5c5aff00ae97f49089ea22693a29cd2ea6ccb2e8f2a5dc36076ac",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/adamson/full_set/Adamson_OTGenePert_RetrievalOnly_MetricPretrainFinetune.yaml",
+      "size_bytes": 2734,
+      "sha256": "3a081ddadcb3768f564c89e0e5cabe05d1f25fe573f71487a51d19438c1023a1",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/replogle_rpe1_essential/Replogle_RPE1_Essential_OTGenePert.yaml",
+      "size_bytes": 1950,
+      "sha256": "70845aa432d88d54da0be3c415d7f2c4462297515bf229e93a4e56969f06f4fb",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/replogle_rpe1_essential/Replogle_RPE1_Essential_OTGenePert_RetrievalPrior.yaml",
+      "size_bytes": 2708,
+      "sha256": "996c118efc09533a29dd3ab7194729d64126edc77e9a41b68679d44f61973d55",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/replogle_rpe1_essential/hvg_subset/Replogle_RPE1_Essential_OTGenePert.yaml",
+      "size_bytes": 1950,
+      "sha256": "70845aa432d88d54da0be3c415d7f2c4462297515bf229e93a4e56969f06f4fb",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/replogle_rpe1_essential/full_set/Replogle_RPE1_Essential_OTGenePert_RetrievalNoPrior.yaml",
+      "size_bytes": 2716,
+      "sha256": "b832ea4613606b1337cf6241792c23c71a3b3f74401eab4ab0a13fc6fae553f0",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/replogle_rpe1_essential/full_set/Replogle_RPE1_Essential_OTGenePert.yaml",
+      "size_bytes": 1951,
+      "sha256": "bb8ea38d6fb81a3290a891c12ac93f3f32fbdc94cb760e54cf205aa80456510a",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/replogle_rpe1_essential/full_set/Replogle_RPE1_Essential_OTGenePert_RetrievalOnly_MetricPretrainFreeze.yaml",
+      "size_bytes": 2868,
+      "sha256": "0fd72d24ecf791621528793926da39eb07bf5f9c5757918db83ebcc8cf4d57a9",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/replogle_rpe1_essential/full_set/Replogle_RPE1_Essential_OTGenePert_RetrievalOnly_MetricPretrainFinetune.yaml",
+      "size_bytes": 2873,
+      "sha256": "2d8d4fca1fd81c555efcbdf1a25524a7e5566ca4ad79f3e44d03435e734705fa",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/replogle_rpe1_essential/full_set/Replogle_RPE1_Essential_OTGenePert_RetrievalPrior.yaml",
+      "size_bytes": 2709,
+      "sha256": "0f8ed17e2b1c5c482f359a924f71fca1d85ce0aa9428ea3d51b9c71000f63805",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/replogle_rpe1_essential/full_set/Replogle_RPE1_Essential_OTGenePert_RetrievalUniformFusion.yaml",
+      "size_bytes": 2735,
+      "sha256": "8dfdcdea8874fd76346fbfaf8077945c311bda86437bba60094d5e5ff943d465",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/replogle_rpe1_essential/full_set/Replogle_RPE1_Essential_OTGenePert_RetrievalOnly.yaml",
+      "size_bytes": 2692,
+      "sha256": "f3b2734bed382dd535f5261b73b63ccec7510c0a757fb70a31ad5b0f1c3a254e",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/replogle_rpe1_essential/full_set/Replogle_RPE1_Essential_OTGenePert_RetrievalOnly_MetricPretrainFreezeLong.yaml",
+      "size_bytes": 2877,
+      "sha256": "525684e217cae258790be019a31112899c821a05d82d8c3d466e6d087462adb1",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/replogle_rpe1_essential/full_set/Replogle_RPE1_Essential_OTGenePert_RetrievalOnly_MetricPretrainFinetuneLong.yaml",
+      "size_bytes": 2882,
+      "sha256": "05747cc20635486d0d1c4d6f19d02d490ea770976ef365a368e5f237cb2a25fa",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/replogle_rpe1_essential/full_set/Replogle_RPE1_Essential_OTGenePert_RetrievalComposedDelta.yaml",
+      "size_bytes": 2715,
+      "sha256": "b42e5cf94746e298fe2ba8ee002c668afa327aacf650f396c9d30c47b2f50921",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/replogle_rpe1_essential/full_set/Replogle_RPE1_Essential_OTGenePert_RetrievalGraphMixedPrior.yaml",
+      "size_bytes": 2854,
+      "sha256": "b5f857aa8d207a3909ce4e73b4ab09107379176296b4287f2549942f8f97da20",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/replogle_k562_essential/Replogle_K562_Essential_OTGenePert_RetrievalPrior.yaml",
+      "size_bytes": 2708,
+      "sha256": "772b7eb08572112620ea0143d8c4883dca19af530fed49cfb75d5e79a07ac751",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/replogle_k562_essential/Replogle_K562_Essential_OTGenePert.yaml",
+      "size_bytes": 1950,
+      "sha256": "30c4565aac32db982fa5deacbdc23facf258750539ca20b8e861a08d242211ba",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/replogle_k562_essential/hvg_subset/Replogle_K562_Essential_OTGenePert.yaml",
+      "size_bytes": 1950,
+      "sha256": "30c4565aac32db982fa5deacbdc23facf258750539ca20b8e861a08d242211ba",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/replogle_k562_essential/full_set/Replogle_K562_Essential_OTGenePert_RetrievalOnly_MetricPretrainFreeze.yaml",
+      "size_bytes": 2868,
+      "sha256": "cf2e4ceeaa78570cb5eea0784f06c765a74ebc047fe9401df5ea52b673a0097a",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/replogle_k562_essential/full_set/Replogle_K562_Essential_OTGenePert_RetrievalGraphMixedPrior.yaml",
+      "size_bytes": 2854,
+      "sha256": "4743dce386ba3c7a606ffcf547454233aa0954ad072fd851c83e86a1c3e55ad5",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/replogle_k562_essential/full_set/Replogle_K562_Essential_OTGenePert_RetrievalNoPrior.yaml",
+      "size_bytes": 2716,
+      "sha256": "dd6b7bf8d48e2d1c78e98b92a508059a010bac59e1d6ac1bd1dee5a68c8c5917",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/replogle_k562_essential/full_set/Replogle_K562_Essential_OTGenePert_RetrievalOnly_MetricPretrainFinetuneLong.yaml",
+      "size_bytes": 2882,
+      "sha256": "d0430e63f5f6f10db0c722333ee71360a2792df7fc479469d11d1f748c32bcad",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/replogle_k562_essential/full_set/Replogle_K562_Essential_OTGenePert_RetrievalOnly_MetricPretrainFreezeLong.yaml",
+      "size_bytes": 2877,
+      "sha256": "4dfd57866fe7b1e47c94173cf2e6657efdc15f489b27a724d621986c03ba5f59",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/replogle_k562_essential/full_set/Replogle_K562_Essential_OTGenePert_RetrievalPrior.yaml",
+      "size_bytes": 2709,
+      "sha256": "219bd0b50eaaaba92b929abe603c1833a2fbf180b3d4c83dce7c4d4ebeff5e4c",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/replogle_k562_essential/full_set/Replogle_K562_Essential_OTGenePert_RetrievalUniformFusion.yaml",
+      "size_bytes": 2735,
+      "sha256": "e687a64aac804075b208d07c052bf4e4b5ad1c013f7b6bb5a44bac1c5114040f",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/replogle_k562_essential/full_set/Replogle_K562_Essential_OTGenePert_RetrievalOnly_MetricPretrainFinetune.yaml",
+      "size_bytes": 2873,
+      "sha256": "292d13bbebb5bf53e1b0191e18e64b89e6debecbf90afbea6065c86468f03be4",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/replogle_k562_essential/full_set/Replogle_K562_Essential_OTGenePert.yaml",
+      "size_bytes": 1951,
+      "sha256": "a877918e6cf86e88290d4b5246f01e1600346ba617c8131e87cb80ed804db38a",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/replogle_k562_essential/full_set/Replogle_K562_Essential_OTGenePert_RetrievalComposedDelta.yaml",
+      "size_bytes": 2715,
+      "sha256": "2b5ca030086d0f6b7112e42b2c4590bad51b931921f43ec426bde3361f07da79",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/replogle_k562_essential/full_set/Replogle_K562_Essential_OTGenePert_RetrievalOnly.yaml",
+      "size_bytes": 2692,
+      "sha256": "176ca8e4ce09ba52cfabf5e78f485f3b63f9d40e583ab1e5cb35e5cdab3ca373",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/norman/Norman_OTGenePert.yaml",
+      "size_bytes": 1860,
+      "sha256": "9dc7ab0c50bcdb2d8a28a4aed64c50d85348d005556181885a84923b9d67ad33",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/norman/Norman_OTGenePert_RetrievalPrior.yaml",
+      "size_bytes": 2617,
+      "sha256": "7247f43666bbeb792220cc898016c2070c14d2a8437253bce2e6e54ad7d1ea0d",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/norman/full_set/Norman_OTGenePert.yaml",
+      "size_bytes": 1861,
+      "sha256": "587b43128812874eb295ad692cecfcc7e9ff81a6eb4af3775e238c3a564b007e",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "configs/datasets/norman/full_set/Norman_OTGenePert_RetrievalNoPrior.yaml",
+      "size_bytes": 2617,
+      "sha256": "85870e24cd883d0e4085604e0e0a90a77af89b04cae0d2d81e086cdd857e9518",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/norman/full_set/Norman_OTGenePert_RetrievalUniformFusion.yaml",
+      "size_bytes": 2636,
+      "sha256": "c58323ed85b218672827faa1400a2b814e8bff692b6835b5b101292e97038c7c",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/norman/full_set/Norman_OTGenePert_RetrievalOnly_MetricPretrainFinetuneLong.yaml",
+      "size_bytes": 2783,
+      "sha256": "acf7396d656535a96b992bbb7b82114216a2a31c407cd4c8d8dd9c86246190df",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/norman/full_set/Norman_OTGenePert_RetrievalOnly_MetricPretrainFreezeLong.yaml",
+      "size_bytes": 2778,
+      "sha256": "a8ed525b99d6724b5ad232d1853e4de580852ba3cd13592e247d08077b081243",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/norman/full_set/Norman_OTGenePert_RetrievalOnly_MetricPretrainFreeze.yaml",
+      "size_bytes": 2769,
+      "sha256": "2c796bc3a149b1d0a68929d14aa5fcf4c8a4500f279fe67ea30ec769f234c3ea",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/norman/full_set/Norman_OTGenePert_RetrievalOnly_MetricPretrainFinetune.yaml",
+      "size_bytes": 2774,
+      "sha256": "390d1cd869ffd8536a55fafd17701a22166b44aa349b03b66b16c8f3a15f4f2a",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/norman/full_set/Norman_OTGenePert_RetrievalPrior.yaml",
+      "size_bytes": 2618,
+      "sha256": "9a3158cf55e18c50d4cfedf14e8eec89b65e46afb36121fabf6709d3e89509de",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/norman/full_set/Norman_OTGenePert_RetrievalGraphMixedPrior.yaml",
+      "size_bytes": 2763,
+      "sha256": "b06bca76daba94a02a14330e1420dfd08d4f18163f7c8b7dfcee0eebe1a73d8a",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/norman/full_set/Norman_OTGenePert_RetrievalOnly.yaml",
+      "size_bytes": 2593,
+      "sha256": "efdb52185178d6989c8029746c64bb0030b73099dc3011f13ac5170f5dae1f21",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "configs/datasets/norman/full_set/Norman_OTGenePert_RetrievalComposedDelta.yaml",
+      "size_bytes": 2624,
+      "sha256": "a19ffe7e0a5230b0f3e0c70e9e3078acceb8ef0b38821da3fbaa8420c9984343",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "beat_model_sandbox/ot-gene-pert-run.ipynb",
+      "size_bytes": 136790,
+      "sha256": "353cb20dcc7b80b00490c0f23b770185a1754932b0f8c7841e15edbb141781bd",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "beat_model_sandbox/ot-gene-pert-run.py",
+      "size_bytes": 99385,
+      "sha256": "ef433abc94107d504dd3b04b923480bafe61816c13e63986f015d8ba89bc296b",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "beat_model_sandbox/__pycache__/ot-gene-pert-run.cpython-310.pyc",
+      "size_bytes": 59963,
+      "sha256": "f749b71511ca9dce094c80d0d2e7c5f4c4b69180752ed1c16e337c069b925d26",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "beat_model_sandbox/.ipynb_checkpoints/ot-gene-pert-run-checkpoint.py",
+      "size_bytes": 99385,
+      "sha256": "ef433abc94107d504dd3b04b923480bafe61816c13e63986f015d8ba89bc296b",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "godfinal/final_resultset/comparison_tar_entmax_pretrain_txpert_sclambda_state_ptrag_otgenepert.tex",
+      "size_bytes": 10109,
+      "sha256": "a2610b9b26f8b0a8e4407dc6982f839aeb31266e4183e11649352cabe6d1c714",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "godfinal/final_resultset/comparison_tar_entmax_pretrain_txpert_sclambda_state_ptrag_otgenepert.pdf",
+      "size_bytes": 88162,
+      "sha256": "5aef99f0bd569c23ff34e92d544f3cdc608f137825a6b90a5d8eb1fb2e586922",
+      "reason": "Reviewed and excluded from results scope as unrelated source/code/analysis or standalone retrieval research."
+    },
+    {
+      "source_path": "godfinal/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/make_plots.py",
+      "size_bytes": 7920,
+      "sha256": "d496f48790337e5ce72a68766206fb7187c96036fb3444a7c22fa9e3f1b4f1dd",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "godfinal/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/summary_metrics.json",
+      "size_bytes": 46786,
+      "sha256": "af2fce9ca6714dde1a670f9d6db17926f38513dd55f25f41a6cad5324019cb82",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "godfinal/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/collection_failures.json",
+      "size_bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "godfinal/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/txpert_metrics_merge_audit.json",
+      "size_bytes": 375,
+      "sha256": "6864c2bc426c29940d93a3f45ab3a09c6cd6688812cd7d34bad526ebb8a37d4d",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "godfinal/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/fold_metrics.json",
+      "size_bytes": 166315,
+      "sha256": "c2bc4bdea5cb5a56194642ab08bc0c814a98564511837ba15915c98595e65e0c",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "godfinal/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/merge_txpert_metrics.py",
+      "size_bytes": 4429,
+      "sha256": "fa5ca5dfa0414dbb3d1959dcf9f53852a6e40471e5a88745c07a46e1756b233b",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "godfinal/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/summary_metrics.csv",
+      "size_bytes": 20179,
+      "sha256": "7ede787ba49b0bbc75e8c704dabed95db51e36002b1f4023c0c1ffec3427ded6",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "godfinal/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/fold_metrics.csv",
+      "size_bytes": 67397,
+      "sha256": "af5428da04d3621318496775fa317fa73828bac4d50115d104a76750448d752d",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "godfinal/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/__pycache__/make_plots.cpython-310.pyc",
+      "size_bytes": 9122,
+      "sha256": "0630c62c4399bcccbb314ca4bd2bfdbfd8691dc3290de6bc2d77eb401af2d265",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "godfinal/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_rpe1_essential_metric_comparison.png",
+      "size_bytes": 302728,
+      "sha256": "514ce1c132bd6772ded8d11f3fb619d580bd6566b45dffaf9cab4256c11ea93d",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "godfinal/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/model_rankings_across_datasets.pdf",
+      "size_bytes": 43471,
+      "sha256": "619aecee6f6caa0fd1460c3063d2375a74687854d5540577938c7b63594bca1e",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "godfinal/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_rpe1_essential_metric_comparison.pdf",
+      "size_bytes": 42845,
+      "sha256": "50cf82e8042becac521e6bc99066d3761985ff33f817f97e2fab6ac5532ed76d",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "godfinal/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_k562_essential_metric_barplots.png",
+      "size_bytes": 424337,
+      "sha256": "f599b8dc591f616c3962ca690d8cc532104835ca5bce670aad7797567b9fdea6",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "godfinal/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_k562_essential_metric_barplots.pdf",
+      "size_bytes": 42726,
+      "sha256": "7cc701b1cc98f647a8307dc7d348c61ebf9404b71d6cb79d110cf5d3df0b8905",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "godfinal/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/model_rankings_across_datasets.png",
+      "size_bytes": 354902,
+      "sha256": "73582d7c543c167f550b4799e53cdad6568f61bbd4671ce30a487d483ea7f4c7",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "godfinal/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_k562_essential_metric_comparison.pdf",
+      "size_bytes": 43892,
+      "sha256": "570aa2a509c6ff235aac907deaebb61ab46ffb6d8b074104c37e82b0f2e4ea80",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "godfinal/final_resultset/retrieval_gears_otgenepert/replogle_grouped_results/plots/replogle_k562_essential_metric_comparison.png",
+      "size_bytes": 307258,
+      "sha256": "93b10bd6211f215bd550bc17758b412fe9c8e2b28ee87504f974b24485cb7abb",
+      "reason": "Standalone retrieval-family or retrieval-prior artifact excluded; only mixed OT comparison context is retained."
+    },
+    {
+      "source_path": "godfinal/ablation_study/code/original_source_bundle/tar_code/repo_deps/ot-gene-pert/model.py",
+      "size_bytes": 3095,
+      "sha256": "81adf559aa0264d041d6981d6203a19849a684ea696d36a4d10070cbffd13f2e",
+      "reason": "TAR ablation study explicitly excluded from OT results slice."
+    },
+    {
+      "source_path": "godfinal/ablation_study/code/original_source_bundle/tar_code/repo_deps/ot-gene-pert/utils.py",
+      "size_bytes": 1802,
+      "sha256": "206804c31a9712f1c3db7a47938d3971e7f6f489d05001b1df9e340d9e7e35aa",
+      "reason": "TAR ablation study explicitly excluded from OT results slice."
+    },
+    {
+      "source_path": "godfinal/ablation_study/code/original_source_bundle/tar_code/repo_deps/ot-gene-pert/data.py",
+      "size_bytes": 5111,
+      "sha256": "09c991520cd02150280bcf62f69ad3d0cfe1b7d3473739fcd175c529a7ff2c07",
+      "reason": "TAR ablation study explicitly excluded from OT results slice."
+    },
+    {
+      "source_path": "godfinal/ablation_study/code/original_source_bundle/tar_code/repo_deps/ot-gene-pert/main.py",
+      "size_bytes": 12668,
+      "sha256": "b18de06cdc832cc49187a88790c1095b3e23592683ef19d5f27258a57f6c9cc5",
+      "reason": "TAR ablation study explicitly excluded from OT results slice."
+    },
+    {
+      "source_path": "godfinal/ablation_study/code/original_source_bundle/tar_code/repo_deps/ot-gene-pert/train.py",
+      "size_bytes": 8751,
+      "sha256": "4a8e74b25b43560ce7f0e9927763082f95fbd02061f691728ca294f9c12b03b1",
+      "reason": "TAR ablation study explicitly excluded from OT results slice."
+    }
+  ]
+}

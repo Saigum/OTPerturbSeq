@@ -1,0 +1,44 @@
+{
+  "os": "Linux-6.12.10-76061203-generic-x86_64-with-glibc2.35",
+  "python": "CPython 3.10.12",
+  "startedAt": "2026-04-18T09:28:44.783640Z",
+  "args": [
+    "--config_path",
+    "configs/adamson.yaml"
+  ],
+  "program": "/home/saigum/Desktop/DistributedscNOT/main.py",
+  "codePath": "main.py",
+  "codePathLocal": "main.py",
+  "git": {
+    "remote": "https://github.com/Saigum/DistributedscNOT.git",
+    "commit": "f6ef414cdec29df1eb3ecc70f8d505d31f3bdc5b"
+  },
+  "email": "sairam.narendrababu@gmail.com",
+  "root": "/home/saigum/Desktop/DistributedscNOT",
+  "host": "pop-os",
+  "executable": "/home/saigum/envs/meshgen/bin/python",
+  "cpu_count": 8,
+  "cpu_count_logical": 16,
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "gpu_count": 1,
+  "disk": {
+    "/": {
+      "total": "254779641856",
+      "used": "233100238848"
+    }
+  },
+  "memory": {
+    "total": "14494773248"
+  },
+  "gpu_nvidia": [
+    {
+      "name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+      "memoryTotal": "4294967296",
+      "cudaCores": 2048,
+      "architecture": "Ampere",
+      "uuid": "GPU-d869e99f-6fd9-2f6a-370c-53bfa3567470"
+    }
+  ],
+  "cudaVersion": "12.9",
+  "writerId": "zawb1sb2nshcic6etpbcaj7oflyfx6hq"
+}

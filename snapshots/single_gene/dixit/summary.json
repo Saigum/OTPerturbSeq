@@ -1,0 +1,27 @@
+{
+  "cuda_visible_devices": "2",
+  "dataset": "dixit",
+  "deeper_metrics_mean": {},
+  "device": "cuda",
+  "distribution_metrics_mean": {
+    "emd": 0.03122557772316211,
+    "emd_de": null,
+    "n_pred_cells": 2210.0,
+    "n_truth_cells": 2210.0,
+    "w2": 0.05685615822861361,
+    "w2_de": null
+  },
+  "elapsed_seconds": 5993.436,
+  "finished_at": "2026-05-28T20:26:26+00:00",
+  "non_dropout_metrics_mean": {},
+  "overall_metrics": {
+    "mse": 0.0011137289693579078,
+    "mse_de": NaN,
+    "pearson": 0.9926831126213074,
+    "pearson_de": NaN
+  },
+  "seed": 1,
+  "split": "single",
+  "started_at": "2026-05-28T18:46:32+00:00",
+  "test_fraction": 0.1
+}

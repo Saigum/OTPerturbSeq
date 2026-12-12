@@ -1,0 +1,110 @@
+/home2/rijulsaigal/torchenv/lib/python3.13/site-packages/numba/np/ufunc/parallel.py:373: NumbaWarning: The TBB threading layer requires TBB version 2021 update 6 or later i.e., TBB_INTERFACE_VERSION >= 12060. Found TBB_INTERFACE_VERSION = 12050. The TBB threading layer is disabled.
+  warnings.warn(problem)
+[2026-05-29T15:09:58+00:00] dataset_worker_started dataset=replogle_rpe1_essential device=cuda cuda_visible_devices=1
+[2026-05-29T15:09:59+00:00] load_data_started dataset=replogle_rpe1_essential
+Found local copy...
+Found local copy...
+Found local copy...
+These perturbations are not in the GO graph and their perturbation can thus not be predicted
+['C14orf178+ctrl' 'C7orf26+ctrl' 'GNB1L+ctrl' 'ALG1L+ctrl' 'FAU+ctrl'
+ 'RPS10-NUDT3+ctrl' 'FAM102B+ctrl' 'SEM1+ctrl' 'AC118549.1+ctrl']
+Local copy of pyg dataset is detected. Loading...
+Done!
+[2026-05-29T15:18:09+00:00] load_data_finished dataset=replogle_rpe1_essential
+[2026-05-29T15:18:09+00:00] split_started dataset=replogle_rpe1_essential
+here1
+Local copy of split is detected. Loading...
+Done!
+[2026-05-29T15:18:09+00:00] split_finished dataset=replogle_rpe1_essential split_counts={'test': 144, 'train': 1260, 'val': 131}
+[2026-05-29T15:18:09+00:00] dataloader_started dataset=replogle_rpe1_essential
+Creating dataloaders....
+Done!
+[2026-05-29T15:18:09+00:00] dataloader_finished dataset=replogle_rpe1_essential
+[2026-05-29T15:18:09+00:00] model_initialize_started dataset=replogle_rpe1_essential
+Found local copy...
+[2026-05-29T15:19:17+00:00] model_initialize_finished dataset=replogle_rpe1_essential
+[2026-05-29T15:19:17+00:00] training_started dataset=replogle_rpe1_essential epochs=20
+Start Training...
+Epoch 1 Step 1 Train Loss: 0.6934
+Epoch 1 Step 51 Train Loss: 0.6892
+Epoch 1 Step 101 Train Loss: 0.7006
+Epoch 1 Step 151 Train Loss: 0.5616
+Epoch 1 Step 201 Train Loss: 0.5835
+Epoch 1 Step 251 Train Loss: 0.6293
+Epoch 1 Step 301 Train Loss: 0.6282
+Epoch 1 Step 351 Train Loss: 0.6134
+Epoch 1 Step 401 Train Loss: 0.6020
+Epoch 1 Step 451 Train Loss: 0.6791
+Epoch 1 Step 501 Train Loss: 0.6539
+Epoch 1 Step 551 Train Loss: 0.5691
+Epoch 1 Step 601 Train Loss: 0.6106
+Epoch 1 Step 651 Train Loss: 0.6320
+Epoch 1 Step 701 Train Loss: 0.5719
+Epoch 1 Step 751 Train Loss: 0.5968
+Epoch 1 Step 801 Train Loss: 0.5899
+Epoch 1 Step 851 Train Loss: 0.6303
+Epoch 1 Step 901 Train Loss: 0.6019
+Epoch 1 Step 951 Train Loss: 0.6353
+Epoch 1 Step 1001 Train Loss: 0.6215
+Epoch 1 Step 1051 Train Loss: 0.5978
+Epoch 1 Step 1101 Train Loss: 0.6830
+Epoch 1 Step 1151 Train Loss: 0.6839
+Epoch 1 Step 1201 Train Loss: 0.5981
+Epoch 1 Step 1251 Train Loss: 0.6251
+Epoch 1 Step 1301 Train Loss: 0.6142
+Epoch 1 Step 1351 Train Loss: 0.5673
+Epoch 1 Step 1401 Train Loss: 0.6018
+Epoch 1 Step 1451 Train Loss: 0.6187
+Epoch 1 Step 1501 Train Loss: 0.7086
+Epoch 1 Step 1551 Train Loss: 0.6150
+Epoch 1 Step 1601 Train Loss: 0.6352
+Epoch 1 Step 1651 Train Loss: 0.6136
+Epoch 1 Step 1701 Train Loss: 0.6804
+Epoch 1 Step 1751 Train Loss: 0.5776
+Epoch 1 Step 1801 Train Loss: 0.5732
+Epoch 1 Step 1851 Train Loss: 0.6017
+Epoch 1 Step 1901 Train Loss: 0.5768
+Epoch 1 Step 1951 Train Loss: 0.6726
+Epoch 1 Step 2001 Train Loss: 0.6510
+Epoch 1 Step 2051 Train Loss: 0.5795
+Epoch 1 Step 2101 Train Loss: 0.8052
+Epoch 1 Step 2151 Train Loss: 0.5975
+Epoch 1 Step 2201 Train Loss: 0.6309
+Epoch 1 Step 2251 Train Loss: 0.6016
+Epoch 1 Step 2301 Train Loss: 0.5836
+Epoch 1 Step 2351 Train Loss: 0.5806
+Epoch 1 Step 2401 Train Loss: 0.6723
+Epoch 1 Step 2451 Train Loss: 0.5637
+Epoch 1 Step 2501 Train Loss: 0.6293
+Epoch 1 Step 2551 Train Loss: 0.6061
+Epoch 1 Step 2601 Train Loss: 0.6181
+Epoch 1 Step 2651 Train Loss: 0.6497
+Epoch 1 Step 2701 Train Loss: 0.6416
+Epoch 1 Step 2751 Train Loss: 0.6132
+Epoch 1 Step 2801 Train Loss: 0.6004
+Epoch 1 Step 2851 Train Loss: 0.6084
+Epoch 1 Step 2901 Train Loss: 0.6134
+Epoch 1 Step 2951 Train Loss: 0.5486
+Epoch 1 Step 3001 Train Loss: 0.6057
+Epoch 1 Step 3051 Train Loss: 0.6207
+Epoch 1 Step 3101 Train Loss: 0.5552
+Epoch 1 Step 3151 Train Loss: 0.6234
+Epoch 1 Step 3201 Train Loss: 0.5853
+Epoch 1 Step 3251 Train Loss: 0.5903
+Epoch 1 Step 3301 Train Loss: 0.5942
+Epoch 1 Step 3351 Train Loss: 0.6496
+Epoch 1 Step 3401 Train Loss: 0.6300
+Epoch 1 Step 3451 Train Loss: 0.6167
+Epoch 1 Step 3501 Train Loss: 0.5538
+Epoch 1 Step 3551 Train Loss: 0.5529
+Epoch 1 Step 3601 Train Loss: 0.6004
+Epoch 1 Step 3651 Train Loss: 0.7000
+Epoch 1 Step 3701 Train Loss: 0.6380
+Epoch 1 Step 3751 Train Loss: 0.5641
+Epoch 1 Step 3801 Train Loss: 0.6106
+Epoch 1 Step 3851 Train Loss: 0.5607
+Epoch 1 Step 3901 Train Loss: 0.6299
+Epoch 1 Step 3951 Train Loss: 0.5855
+Epoch 1 Step 4001 Train Loss: 0.6434
+Epoch 1 Step 4051 Train Loss: 0.5752
+Epoch 1 Step 4101 Train Loss: 0.6446

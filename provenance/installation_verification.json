@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "method": "Offline wheel build and pip --target installation with no dependency download; every portable source/config byte matches the installed copy tested by verify_runtime.py.",
+  "files": [
+    {
+      "path": "runnable/otperturbseq/cli.py",
+      "sha256": "9c8ea4b1cedd9cbea39d3f1e6d9588dcc3af563e0c2a7c93db9b4a5a89d74bb7"
+    },
+    {
+      "path": "runnable/otperturbseq/__init__.py",
+      "sha256": "8dc61e8f073fc07dc1d311c76e5012baccb7bf7b281aba3fb323b1653b6b5e4c"
+    },
+    {
+      "path": "runnable/otperturbseq/evaluate.py",
+      "sha256": "3a06ccc2da0d607a318bdfbbcce04862e39d333ecef47285a9c172d4794205a7"
+    },
+    {
+      "path": "runnable/otperturbseq/models.py",
+      "sha256": "0467c4391314f84df005c5e8c660d1bed5d9b3475c943a76a760a2f765ffaee9"
+    },
+    {
+      "path": "runnable/otperturbseq/train.py",
+      "sha256": "1b04539c8c95f6655c6c94cd3d1fe88e6a706c9fd9f0b3021b260969df5c178b"
+    },
+    {
+      "path": "runnable/otperturbseq/configs/film.yaml",
+      "sha256": "efcfee4b2c36e7679e4881ca6f57996b9dc5bfcf30f2084fc40855c5d1e26537"
+    },
+    {
+      "path": "runnable/otperturbseq/configs/aido.yaml",
+      "sha256": "f50d008ddc56450a856c73f855f60b58f7ac3fdfc5257de48feebaa8127b1d48"
+    },
+    {
+      "path": "runnable/otperturbseq/configs/no_potential.yaml",
+      "sha256": "ebf4749dbf8e9634e88ad98519413b08130087d453cbad23ee00e138a5ab0708"
+    },
+    {
+      "path": "runnable/otperturbseq/configs/hypernetwork.yaml",
+      "sha256": "7778b521b46816aa08b6493f62ac911d3e41c98e86688ac85b815506de05f84b"
+    },
+    {
+      "path": "runnable/otperturbseq/configs/transport_potential.yaml",
+      "sha256": "aa10244edab5d14e57b2d5844e22c00047c817dee422e723a78cccbd03c14d1f"
+    }
+  ]
+}

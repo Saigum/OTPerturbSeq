@@ -1,0 +1,42 @@
+[
+  {
+    "dataset": "adamson",
+    "gpu_id": "0",
+    "split_json_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_v3/adamson/split.json",
+    "baseline_config": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_v3/adamson/generated_configs/adamson_baseline.yaml",
+    "retrieval_config": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_v3/adamson/generated_configs/adamson_retrieval.yaml",
+    "filter_single_gene_only": false
+  },
+  {
+    "dataset": "dixit",
+    "gpu_id": "1",
+    "split_json_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_v3/dixit/split.json",
+    "baseline_config": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_v3/dixit/generated_configs/dixit_baseline.yaml",
+    "retrieval_config": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_v3/dixit/generated_configs/dixit_retrieval.yaml",
+    "filter_single_gene_only": false
+  },
+  {
+    "dataset": "norman",
+    "gpu_id": "2",
+    "split_json_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_v3/norman/split.json",
+    "baseline_config": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_v3/norman/generated_configs/norman_baseline.yaml",
+    "retrieval_config": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_v3/norman/generated_configs/norman_retrieval.yaml",
+    "filter_single_gene_only": true
+  },
+  {
+    "dataset": "replogle_k562_essential",
+    "gpu_id": "3",
+    "split_json_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_v3/replogle_k562_essential/split.json",
+    "baseline_config": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_v3/replogle_k562_essential/generated_configs/replogle_k562_essential_baseline.yaml",
+    "retrieval_config": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_v3/replogle_k562_essential/generated_configs/replogle_k562_essential_retrieval.yaml",
+    "filter_single_gene_only": false
+  },
+  {
+    "dataset": "replogle_rpe1_essential",
+    "gpu_id": "0",
+    "split_json_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_v3/replogle_rpe1_essential/split.json",
+    "baseline_config": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_v3/replogle_rpe1_essential/generated_configs/replogle_rpe1_essential_baseline.yaml",
+    "retrieval_config": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_v3/replogle_rpe1_essential/generated_configs/replogle_rpe1_essential_retrieval.yaml",
+    "filter_single_gene_only": false
+  }
+]

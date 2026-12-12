@@ -1,0 +1,124 @@
+_wandb:
+    value:
+        cli_version: 0.21.3
+        e:
+            n2t0irqkfw4cup9rdvonle04f6t06ico:
+                args:
+                    - --config_path
+                    - configs/adamson.yaml
+                codePath: main.py
+                codePathLocal: main.py
+                cpu_count: 8
+                cpu_count_logical: 16
+                cudaVersion: "12.9"
+                disk:
+                    /:
+                        total: "254779641856"
+                        used: "233100353536"
+                executable: /home/saigum/envs/meshgen/bin/python
+                git:
+                    commit: f6ef414cdec29df1eb3ecc70f8d505d31f3bdc5b
+                    remote: https://github.com/Saigum/DistributedscNOT.git
+                gpu: NVIDIA GeForce RTX 3050 Laptop GPU
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ampere
+                      cudaCores: 2048
+                      memoryTotal: "4294967296"
+                      name: NVIDIA GeForce RTX 3050 Laptop GPU
+                      uuid: GPU-d869e99f-6fd9-2f6a-370c-53bfa3567470
+                host: pop-os
+                memory:
+                    total: "14494773248"
+                os: Linux-6.12.10-76061203-generic-x86_64-with-glibc2.35
+                program: /home/saigum/Desktop/DistributedscNOT/main.py
+                python: CPython 3.10.12
+                root: /home/saigum/Desktop/DistributedscNOT
+                startedAt: "2026-04-18T09:31:56.827247Z"
+                writerId: n2t0irqkfw4cup9rdvonle04f6t06ico
+        m: []
+        python_version: 3.10.12
+        t:
+            "1":
+                - 1
+                - 5
+                - 10
+                - 11
+                - 49
+                - 51
+                - 53
+                - 71
+                - 77
+            "2":
+                - 1
+                - 5
+                - 10
+                - 11
+                - 49
+                - 51
+                - 53
+                - 71
+                - 77
+            "3":
+                - 16
+            "4": 3.10.12
+            "5": 0.21.3
+            "6": 4.56.0
+            "12": 0.21.3
+            "13": linux-x86_64
+data:
+    value:
+        ae_weights_path: /kaggle/input/adamsonautoencoderrepresentations/autoencoder.pt
+        go_root_path: godata/adamson
+        grn_tsv_path: /kaggle/input/adamsongrns/arbreto_networks/adamson_ctrl_network.tsv
+        h5ad_path: /home/saigum/Desktop/DistributedscNOT/datasets/adamson.h5ad
+        splits:
+            test: 0.2
+            train: 0.8
+            val: 0.1
+model:
+    value:
+        conditional_potential: false
+        freeze_pert_embeddings: true
+        hidden_dim: 256
+        latent_dim: 50
+        nhead: 4
+        pert_embeddings_file: /home/saigum/Desktop/DistributedscNOT/hig2vec_human_1000dim.pth
+        use_cheaper_potential: false
+        use_gears: false
+        use_gene_ontology: false
+        use_graph: false
+        use_hypernetwork: false
+        use_latent: false
+        use_pcnet: true
+        use_sinkhorn: false
+        z_size: 4
+seed:
+    value: 0
+training:
+    value:
+        ablate_potential_network: false
+        batch_size: 4
+        contrastive_pretraining: false
+        enforce_cycle_consistency: false
+        foundation_emb_key: X_aido_cell
+        foundation_pretrain_batch_size: 256
+        foundation_pretrain_epochs: 3
+        foundation_pretrain_lr: 0.0005
+        gamma: 0.1
+        lambda_directionality: 0.2
+        lr_potential: 0.0001
+        lr_transport: 0.0001
+        num_epochs: 20
+        num_steps: 50
+        output_dir: /home/saigum/ot_runs/adamson_aido_potential_stable
+        run_test: true
+        t_iter: 5
+        test_steps: 0
+        use_aido_potential: false
+        use_pseudobulk_mse: true
+        use_sinkhorn: false
+        use_sinkhorn_pseudobulk: false
+        validation_steps: 50
+        warmup_epochs: 0
+        weight_decay: 0

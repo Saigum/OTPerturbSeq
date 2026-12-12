@@ -1,0 +1,255 @@
+/home2/rijulsaigal/torchenv/lib/python3.13/site-packages/numba/np/ufunc/parallel.py:373: NumbaWarning: The TBB threading layer requires TBB version 2021 update 6 or later i.e., TBB_INTERFACE_VERSION >= 12060. Found TBB_INTERFACE_VERSION = 12050. The TBB threading layer is disabled.
+  warnings.warn(problem)
+[2026-05-28T18:03:35+00:00] dataset_worker_started dataset=dixit device=cuda cuda_visible_devices=2
+[2026-05-28T18:03:35+00:00] load_data_started dataset=dixit
+Found local copy...
+Found local copy...
+Found local copy...
+These perturbations are not in the GO graph and their perturbation can thus not be predicted
+['AURKC+ctrl']
+Local copy of pyg dataset is detected. Loading...
+Done!
+[2026-05-28T18:06:22+00:00] load_data_finished dataset=dixit
+[2026-05-28T18:06:23+00:00] split_started dataset=dixit
+here1
+Local copy of split is detected. Loading...
+Done!
+[2026-05-28T18:06:23+00:00] split_finished dataset=dixit split_counts={'test': 1, 'train': 17, 'val': 1}
+[2026-05-28T18:06:23+00:00] dataloader_started dataset=dixit
+Creating dataloaders....
+Done!
+[2026-05-28T18:06:23+00:00] dataloader_finished dataset=dixit
+[2026-05-28T18:06:23+00:00] model_initialize_started dataset=dixit
+Found local copy...
+[2026-05-28T18:07:03+00:00] model_initialize_finished dataset=dixit
+[2026-05-28T18:07:03+00:00] training_started dataset=dixit epochs=20
+Start Training...
+Epoch 1 Step 1 Train Loss: 0.2292
+Epoch 1 Step 51 Train Loss: 0.2273
+Epoch 1 Step 101 Train Loss: 0.2432
+Epoch 1 Step 151 Train Loss: 0.2289
+Epoch 1 Step 201 Train Loss: 0.2260
+Epoch 1 Step 251 Train Loss: 0.2090
+Epoch 1 Step 301 Train Loss: 0.2158
+Epoch 1 Step 351 Train Loss: 0.2201
+Epoch 1 Step 401 Train Loss: 0.2206
+Epoch 1 Step 451 Train Loss: 0.2333
+Epoch 1 Step 501 Train Loss: 0.2272
+Epoch 1 Step 551 Train Loss: 0.2434
+Epoch 1 Step 601 Train Loss: 0.2401
+Epoch 1 Step 651 Train Loss: 0.2116
+Epoch 1 Step 701 Train Loss: 0.2304
+Epoch 1 Step 751 Train Loss: 0.1953
+Epoch 1 Step 801 Train Loss: 0.1984
+Epoch 1 Step 851 Train Loss: 0.2018
+Epoch 1 Step 901 Train Loss: 0.2045
+Epoch 1 Step 951 Train Loss: 0.1761
+Epoch 1 Step 1001 Train Loss: 0.2323
+Epoch 1 Step 1051 Train Loss: 0.2070
+Epoch 1 Step 1101 Train Loss: 0.2033
+Epoch 1 Step 1151 Train Loss: 0.1773
+Epoch 1 Step 1201 Train Loss: 0.1995
+Epoch 1: Train Overall MSE: 0.0018 Validation Overall MSE: 0.0007. 
+Train Top 20 DE MSE: nan Validation Top 20 DE MSE: nan. 
+Epoch 2 Step 1 Train Loss: 0.1930
+Epoch 2 Step 51 Train Loss: 0.1731
+Epoch 2 Step 101 Train Loss: 0.2048
+Epoch 2 Step 151 Train Loss: 0.1682
+Epoch 2 Step 201 Train Loss: 0.1849
+Epoch 2 Step 251 Train Loss: 0.1671
+Epoch 2 Step 301 Train Loss: 0.1835
+Epoch 2 Step 351 Train Loss: 0.1783
+Epoch 2 Step 401 Train Loss: 0.1739
+Epoch 2 Step 451 Train Loss: 0.1875
+Epoch 2 Step 501 Train Loss: 0.1639
+Epoch 2 Step 551 Train Loss: 0.1828
+Epoch 2 Step 601 Train Loss: 0.1804
+Epoch 2 Step 651 Train Loss: 0.1713
+Epoch 2 Step 701 Train Loss: 0.1790
+Epoch 2 Step 751 Train Loss: 0.1720
+Epoch 2 Step 801 Train Loss: 0.1714
+Epoch 2 Step 851 Train Loss: 0.1801
+Epoch 2 Step 901 Train Loss: 0.1793
+Epoch 2 Step 951 Train Loss: 0.1854
+Epoch 2 Step 1001 Train Loss: 0.1831
+Epoch 2 Step 1051 Train Loss: 0.2263
+Epoch 2 Step 1101 Train Loss: 0.1664
+Epoch 2 Step 1151 Train Loss: 0.1799
+Epoch 2 Step 1201 Train Loss: 0.1812
+Epoch 2: Train Overall MSE: 0.0007 Validation Overall MSE: 0.0009. 
+Train Top 20 DE MSE: nan Validation Top 20 DE MSE: nan. 
+Epoch 3 Step 1 Train Loss: 0.1887
+Epoch 3 Step 51 Train Loss: 0.1850
+Epoch 3 Step 101 Train Loss: 0.1650
+Epoch 3 Step 151 Train Loss: 0.1950
+Epoch 3 Step 201 Train Loss: 0.2010
+Epoch 3 Step 251 Train Loss: 0.1964
+Epoch 3 Step 301 Train Loss: 0.1881
+Epoch 3 Step 351 Train Loss: 0.1767
+Epoch 3 Step 401 Train Loss: 0.1674
+Epoch 3 Step 451 Train Loss: 0.1572
+Epoch 3 Step 501 Train Loss: 0.1626
+Epoch 3 Step 551 Train Loss: 0.1635
+Epoch 3 Step 601 Train Loss: 0.1790
+Epoch 3 Step 651 Train Loss: 0.1677
+Epoch 3 Step 701 Train Loss: 0.2169
+Epoch 3 Step 751 Train Loss: 0.1739
+Epoch 3 Step 801 Train Loss: 0.2035
+Epoch 3 Step 851 Train Loss: 0.1688
+Epoch 3 Step 901 Train Loss: 0.1785
+Epoch 3 Step 951 Train Loss: 0.2035
+Epoch 3 Step 1001 Train Loss: 0.1644
+Epoch 3 Step 1051 Train Loss: 0.1895
+Epoch 3 Step 1101 Train Loss: 0.1914
+Epoch 3 Step 1151 Train Loss: 0.1743
+Epoch 3 Step 1201 Train Loss: 0.1620
+Epoch 3: Train Overall MSE: 0.0007 Validation Overall MSE: 0.0007. 
+Train Top 20 DE MSE: nan Validation Top 20 DE MSE: nan. 
+Epoch 4 Step 1 Train Loss: 0.1561
+Epoch 4 Step 51 Train Loss: 0.1710
+Epoch 4 Step 101 Train Loss: 0.2111
+Epoch 4 Step 151 Train Loss: 0.1808
+Epoch 4 Step 201 Train Loss: 0.2078
+Epoch 4 Step 251 Train Loss: 0.1691
+Epoch 4 Step 301 Train Loss: 0.1479
+Epoch 4 Step 351 Train Loss: 0.1755
+Epoch 4 Step 401 Train Loss: 0.1932
+Epoch 4 Step 451 Train Loss: 0.1537
+Epoch 4 Step 501 Train Loss: 0.1635
+Epoch 4 Step 551 Train Loss: 0.1959
+Epoch 4 Step 601 Train Loss: 0.1731
+Epoch 4 Step 651 Train Loss: 0.1875
+Epoch 4 Step 701 Train Loss: 0.1480
+Epoch 4 Step 751 Train Loss: 0.1600
+Epoch 4 Step 801 Train Loss: 0.1675
+Epoch 4 Step 851 Train Loss: 0.1750
+Epoch 4 Step 901 Train Loss: 0.1690
+Epoch 4 Step 951 Train Loss: 0.1791
+Epoch 4 Step 1001 Train Loss: 0.1614
+Epoch 4 Step 1051 Train Loss: 0.1700
+Epoch 4 Step 1101 Train Loss: 0.1798
+Epoch 4 Step 1151 Train Loss: 0.1565
+Epoch 4 Step 1201 Train Loss: 0.1794
+Epoch 4: Train Overall MSE: 0.0008 Validation Overall MSE: 0.0015. 
+Train Top 20 DE MSE: nan Validation Top 20 DE MSE: nan. 
+Epoch 5 Step 1 Train Loss: 0.1482
+Epoch 5 Step 51 Train Loss: 0.1822
+Epoch 5 Step 101 Train Loss: 0.1527
+Epoch 5 Step 151 Train Loss: 0.1745
+Epoch 5 Step 201 Train Loss: 0.1726
+Epoch 5 Step 251 Train Loss: 0.1645
+Epoch 5 Step 301 Train Loss: 0.1795
+Epoch 5 Step 351 Train Loss: 0.1607
+Epoch 5 Step 401 Train Loss: 0.1470
+Epoch 5 Step 451 Train Loss: 0.1835
+Epoch 5 Step 501 Train Loss: 0.1928
+Epoch 5 Step 551 Train Loss: 0.1715
+Epoch 5 Step 601 Train Loss: 0.1821
+Epoch 5 Step 651 Train Loss: 0.1554
+Epoch 5 Step 701 Train Loss: 0.1543
+Epoch 5 Step 751 Train Loss: 0.1613
+Epoch 5 Step 801 Train Loss: 0.1590
+Epoch 5 Step 851 Train Loss: 0.1749
+Epoch 5 Step 901 Train Loss: 0.1640
+Epoch 5 Step 951 Train Loss: 0.1694
+Epoch 5 Step 1001 Train Loss: 0.1807
+Epoch 5 Step 1051 Train Loss: 0.1604
+Epoch 5 Step 1101 Train Loss: 0.1866
+Epoch 5 Step 1151 Train Loss: 0.1674
+Epoch 5 Step 1201 Train Loss: 0.1874
+Epoch 5: Train Overall MSE: 0.0006 Validation Overall MSE: 0.0004. 
+Train Top 20 DE MSE: nan Validation Top 20 DE MSE: nan. 
+Epoch 6 Step 1 Train Loss: 0.1785
+Epoch 6 Step 51 Train Loss: 0.1690
+Epoch 6 Step 101 Train Loss: 0.1666
+Epoch 6 Step 151 Train Loss: 0.1599
+Epoch 6 Step 201 Train Loss: 0.1634
+Epoch 6 Step 251 Train Loss: 0.1592
+Epoch 6 Step 301 Train Loss: 0.1587
+Epoch 6 Step 351 Train Loss: 0.1520
+Epoch 6 Step 401 Train Loss: 0.1764
+Epoch 6 Step 451 Train Loss: 0.1751
+Epoch 6 Step 501 Train Loss: 0.1646
+Epoch 6 Step 551 Train Loss: 0.1573
+Epoch 6 Step 601 Train Loss: 0.1614
+Epoch 6 Step 651 Train Loss: 0.1776
+Epoch 6 Step 701 Train Loss: 0.1499
+Epoch 6 Step 751 Train Loss: 0.1533
+Epoch 6 Step 801 Train Loss: 0.1707
+Epoch 6 Step 851 Train Loss: 0.1843
+Epoch 6 Step 901 Train Loss: 0.1756
+Epoch 6 Step 951 Train Loss: 0.1629
+Epoch 6 Step 1001 Train Loss: 0.1607
+Epoch 6 Step 1051 Train Loss: 0.1689
+Epoch 6 Step 1101 Train Loss: 0.1546
+Epoch 6 Step 1151 Train Loss: 0.1536
+Epoch 6 Step 1201 Train Loss: 0.1656
+Epoch 6: Train Overall MSE: 0.0006 Validation Overall MSE: 0.0006. 
+Train Top 20 DE MSE: nan Validation Top 20 DE MSE: nan. 
+Epoch 7 Step 1 Train Loss: 0.1559
+Epoch 7 Step 51 Train Loss: 0.1536
+Epoch 7 Step 101 Train Loss: 0.2003
+Epoch 7 Step 151 Train Loss: 0.1454
+Epoch 7 Step 201 Train Loss: 0.1613
+Epoch 7 Step 251 Train Loss: 0.1732
+Epoch 7 Step 301 Train Loss: 0.1655
+Epoch 7 Step 351 Train Loss: 0.1796
+Epoch 7 Step 401 Train Loss: 0.1632
+Epoch 7 Step 451 Train Loss: 0.1491
+Epoch 7 Step 501 Train Loss: 0.1836
+Epoch 7 Step 551 Train Loss: 0.1508
+Epoch 7 Step 601 Train Loss: 0.1503
+Epoch 7 Step 651 Train Loss: 0.1768
+Epoch 7 Step 701 Train Loss: 0.1636
+Epoch 7 Step 751 Train Loss: 0.1730
+Epoch 7 Step 801 Train Loss: 0.1692
+Epoch 7 Step 851 Train Loss: 0.1342
+Epoch 7 Step 901 Train Loss: 0.1722
+Epoch 7 Step 951 Train Loss: 0.1700
+Epoch 7 Step 1001 Train Loss: 0.1626
+Epoch 7 Step 1051 Train Loss: 0.1430
+Epoch 7 Step 1101 Train Loss: 0.1576
+Epoch 7 Step 1151 Train Loss: 0.1415
+Epoch 7 Step 1201 Train Loss: 0.1614
+Epoch 7: Train Overall MSE: 0.0005 Validation Overall MSE: 0.0007. 
+Train Top 20 DE MSE: nan Validation Top 20 DE MSE: nan. 
+Epoch 8 Step 1 Train Loss: 0.1501
+Epoch 8 Step 51 Train Loss: 0.1862
+Epoch 8 Step 101 Train Loss: 0.1658
+Epoch 8 Step 151 Train Loss: 0.1686
+Epoch 8 Step 201 Train Loss: 0.1527
+Epoch 8 Step 251 Train Loss: 0.1683
+Epoch 8 Step 301 Train Loss: 0.1420
+Epoch 8 Step 351 Train Loss: 0.1353
+Epoch 8 Step 401 Train Loss: 0.1445
+Epoch 8 Step 451 Train Loss: 0.1649
+Epoch 8 Step 501 Train Loss: 0.1646
+Epoch 8 Step 551 Train Loss: 0.1606
+Epoch 8 Step 601 Train Loss: 0.1790
+Epoch 8 Step 651 Train Loss: 0.1485
+Traceback (most recent call last):
+  File "/scratch/rijulsaigal/GEARS/scripts/run_single_gene_benchmarks.py", line 583, in <module>
+    main()
+    ~~~~^^
+  File "/scratch/rijulsaigal/GEARS/scripts/run_single_gene_benchmarks.py", line 564, in main
+    summary = run_dataset(args, args.worker_dataset, repo_root)
+  File "/scratch/rijulsaigal/GEARS/scripts/run_single_gene_benchmarks.py", line 245, in run_dataset
+    model.train(
+    ~~~~~~~~~~~^
+        epochs=args.epochs,
+        ^^^^^^^^^^^^^^^^^^^
+        lr=args.lr,
+        ^^^^^^^^^^^
+        weight_decay=args.weight_decay,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/scratch/rijulsaigal/GEARS/gears/gears.py", line 527, in train
+    loss = loss_fct(pred, y, batch.pert,
+                  ctrl = self.ctrl_expression,
+                  dict_filter = self.dict_filter,
+                  direction_lambda = self.config['direction_lambda'])
+  File "/scratch/rijulsaigal/GEARS/gears/utils.py", line 423, in loss_fct
+    (torch.sign(y_p - ctrl[retain_idx]) -
+     ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

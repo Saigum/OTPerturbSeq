@@ -1,0 +1,11 @@
+{"time":"2026-04-18T16:31:30.28111923+05:30","level":"INFO","msg":"stream: starting","core version":"0.21.3"}
+{"time":"2026-04-18T16:31:31.698420077+05:30","level":"INFO","msg":"stream: created new stream","id":"pge3sjad"}
+{"time":"2026-04-18T16:31:31.698453811+05:30","level":"INFO","msg":"stream: started","id":"pge3sjad"}
+{"time":"2026-04-18T16:31:31.698488016+05:30","level":"INFO","msg":"handler: started","stream_id":"pge3sjad"}
+{"time":"2026-04-18T16:31:31.698476043+05:30","level":"INFO","msg":"writer: started","stream_id":"pge3sjad"}
+{"time":"2026-04-18T16:31:31.698504147+05:30","level":"INFO","msg":"sender: started","stream_id":"pge3sjad"}
+{"time":"2026-04-18T16:34:00.605359837+05:30","level":"INFO","msg":"stream: closing","id":"pge3sjad"}
+{"time":"2026-04-18T16:34:02.685187032+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-04-18T16:34:03.700222098+05:30","level":"INFO","msg":"handler: closed","stream_id":"pge3sjad"}
+{"time":"2026-04-18T16:34:03.700536626+05:30","level":"INFO","msg":"sender: closed","stream_id":"pge3sjad"}
+{"time":"2026-04-18T16:34:03.700554169+05:30","level":"INFO","msg":"stream: closed","id":"pge3sjad"}

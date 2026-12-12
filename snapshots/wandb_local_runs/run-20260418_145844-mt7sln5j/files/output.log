@@ -1,0 +1,17 @@
+Device: cuda
+Original shape: (65899, 5060)
+Shape after filtering: (65895, 5059)
+Traceback (most recent call last):
+  File "/home/saigum/Desktop/DistributedscNOT/main.py", line 1358, in <module>
+  File "/home/saigum/Desktop/DistributedscNOT/main.py", line 372, in main
+    test_dataset.update_gene2embedding(gene2embedding)
+  File "/home/saigum/Desktop/DistributedscNOT/datasets.py", line 101, in __init__
+    self.ensembl2num = {key: idx for idx, key in enumerate(self.ensembl_list)}
+AttributeError: 'PerturbationDataset' object has no attribute 'ensembl_list'
+Traceback (most recent call last):
+  File "/home/saigum/Desktop/DistributedscNOT/main.py", line 1358, in <module>
+  File "/home/saigum/Desktop/DistributedscNOT/main.py", line 372, in main
+    test_dataset.update_gene2embedding(gene2embedding)
+  File "/home/saigum/Desktop/DistributedscNOT/datasets.py", line 101, in __init__
+    self.ensembl2num = {key: idx for idx, key in enumerate(self.ensembl_list)}
+AttributeError: 'PerturbationDataset' object has no attribute 'ensembl_list'

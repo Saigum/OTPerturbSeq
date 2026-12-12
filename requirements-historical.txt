@@ -1,0 +1,18 @@
+# Optional dependencies used by archived source/neural_ot/main.py and mixed extensions.
+# This file is informative and is not a validated lockfile.
+scanpy
+pandas
+scikit-learn
+scipy
+numba
+tqdm
+pydantic
+wandb
+pytorch-ignite
+torch-geometric
+transformers
+networkx
+ndex2
+POT
+matplotlib
+GEARS

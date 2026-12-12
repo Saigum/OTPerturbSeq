@@ -1,0 +1,254 @@
+{
+  "source_root": "/home/saigum/Desktop/DistributedscNOT",
+  "inventory": "provenance/source_inventory_before.json",
+  "entries": [
+    {
+      "source_relative_path": "src/neural_ot/main.py",
+      "destination": "snapshots/code/src/neural_ot/main.py",
+      "sha256": "f95fa5144b6425941e367bb773229c4d0f24063cb1d8f868b80ab78a2da0aa6b",
+      "classification": "project implementation",
+      "experiment_identity": "neural_ot",
+      "reason": "Preserve source implementation byte-for-byte; primary weak-OT implementation, models, dataset and helper closure."
+    },
+    {
+      "source_relative_path": "src/neural_ot/models.py",
+      "destination": "snapshots/code/src/neural_ot/models.py",
+      "sha256": "ed1e8f0b597f1abb5825ca9f3287d9c30efe0945779cf2d404b9161b2737a33b",
+      "classification": "project implementation",
+      "experiment_identity": "neural_ot",
+      "reason": "Preserve source implementation byte-for-byte; primary weak-OT implementation, models, dataset and helper closure."
+    },
+    {
+      "source_relative_path": "src/neural_ot/datasets.py",
+      "destination": "snapshots/code/src/neural_ot/datasets.py",
+      "sha256": "8df1aa3edcd61777f5a81a2312e8df10a5a51ef4e0edb411c9b1c45368709af9",
+      "classification": "project implementation",
+      "experiment_identity": "neural_ot",
+      "reason": "Preserve source implementation byte-for-byte; primary weak-OT implementation, models, dataset and helper closure."
+    },
+    {
+      "source_relative_path": "src/neural_ot/utils.py",
+      "destination": "snapshots/code/src/neural_ot/utils.py",
+      "sha256": "a681693f52b563fe19bad7511c1243c6a20010df98909b8e31f3f4aeb0e85130",
+      "classification": "project implementation",
+      "experiment_identity": "neural_ot",
+      "reason": "Preserve source implementation byte-for-byte; primary weak-OT implementation, models, dataset and helper closure."
+    },
+    {
+      "source_relative_path": "models.py",
+      "destination": "snapshots/code/root/models.py",
+      "sha256": "e216583cccfdc2f5be77a22ceef1ac6fd84aa82b53d47ca7798b9b4cd53ed773",
+      "classification": "mixed historical project implementation",
+      "experiment_identity": "mixed root experiments",
+      "reason": "Root-level files mix OT experiments with retrieval and other approaches; preserve for provenance, not importable runnable package."
+    },
+    {
+      "source_relative_path": "datasets.py",
+      "destination": "snapshots/code/root/datasets.py",
+      "sha256": "8df1aa3edcd61777f5a81a2312e8df10a5a51ef4e0edb411c9b1c45368709af9",
+      "classification": "mixed historical project implementation",
+      "experiment_identity": "mixed root experiments",
+      "reason": "Root-level files mix OT experiments with retrieval and other approaches; preserve for provenance, not importable runnable package."
+    },
+    {
+      "source_relative_path": "main.py",
+      "destination": "snapshots/code/root/main.py",
+      "sha256": "9e63b55502d0c9e7887206d861f5fa5ae68604341082b99842d2b684f7b47ac6",
+      "classification": "mixed historical project implementation",
+      "experiment_identity": "mixed root experiments",
+      "reason": "Root-level files mix OT experiments with retrieval and other approaches; preserve for provenance, not importable runnable package."
+    },
+    {
+      "source_relative_path": "utils.py",
+      "destination": "snapshots/code/root/utils.py",
+      "sha256": "9016f655ce7a2a7dd2a4d3c7024f16f7c028c9f4b9cc7d85e6768c3785e6257b",
+      "classification": "mixed historical project implementation",
+      "experiment_identity": "mixed root experiments",
+      "reason": "Root-level files mix OT experiments with retrieval and other approaches; preserve for provenance, not importable runnable package."
+    },
+    {
+      "source_relative_path": "main3.py",
+      "destination": "snapshots/code/root/main3.py",
+      "sha256": "e7c38cb84f01de9140517efbd270e11de481272a49c6171c4d8229e6e19e02fd",
+      "classification": "mixed historical project implementation",
+      "experiment_identity": "mixed root experiments",
+      "reason": "Root-level files mix OT experiments with retrieval and other approaches; preserve for provenance, not importable runnable package."
+    },
+    {
+      "source_relative_path": "new_main.py",
+      "destination": "snapshots/code/root/new_main.py",
+      "sha256": "dd92122e36179a1fdfb3aec83de0dd4bd324407952214b98f62ba53216f0abef",
+      "classification": "mixed historical project implementation",
+      "experiment_identity": "mixed root experiments",
+      "reason": "Root-level files mix OT experiments with retrieval and other approaches; preserve for provenance, not importable runnable package."
+    },
+    {
+      "source_relative_path": "refactored_main.py",
+      "destination": "snapshots/code/root/refactored_main.py",
+      "sha256": "c639a3c276ed374cc310cafa0c3d62f619c279de6bf8362b4ce3011b5490038d",
+      "classification": "mixed historical project implementation",
+      "experiment_identity": "mixed root experiments",
+      "reason": "Root-level files mix OT experiments with retrieval and other approaches; preserve for provenance, not importable runnable package."
+    },
+    {
+      "source_relative_path": "neural_ode_main.py",
+      "destination": "snapshots/code/root/neural_ode_main.py",
+      "sha256": "a102e074e3046e60403ffcbb13941172e899b064cae85e5ef73da63777d0f4b6",
+      "classification": "mixed historical project implementation",
+      "experiment_identity": "mixed root experiments",
+      "reason": "Root-level files mix OT experiments with retrieval and other approaches; preserve for provenance, not importable runnable package."
+    },
+    {
+      "source_relative_path": "neural_ode_models.py",
+      "destination": "snapshots/code/root/neural_ode_models.py",
+      "sha256": "f7762cc474b3245f56306a25f36cbb66408022c1d6fb301016183c891b597b1b",
+      "classification": "mixed historical project implementation",
+      "experiment_identity": "mixed root experiments",
+      "reason": "Root-level files mix OT experiments with retrieval and other approaches; preserve for provenance, not importable runnable package."
+    },
+    {
+      "source_relative_path": "trainers.py",
+      "destination": "snapshots/code/root/trainers.py",
+      "sha256": "123ed8933cf09246c9ad789080ba3edd3b31083884023e1ae67ffa2cadaef252",
+      "classification": "mixed historical project implementation",
+      "experiment_identity": "mixed root experiments",
+      "reason": "Root-level files mix OT experiments with retrieval and other approaches; preserve for provenance, not importable runnable package."
+    },
+    {
+      "source_relative_path": "non_sets_models.py",
+      "destination": "snapshots/code/root/non_sets_models.py",
+      "sha256": "4708290d84f701551f197729fe73da0b10f4dd8fdd08b555db85b4dc5c5ab564",
+      "classification": "mixed historical project implementation",
+      "experiment_identity": "mixed root experiments",
+      "reason": "Root-level files mix OT experiments with retrieval and other approaches; preserve for provenance, not importable runnable package."
+    },
+    {
+      "source_relative_path": "ot-gene-pert/main.py",
+      "destination": "snapshots/upstream/ot-gene-pert/main.py",
+      "sha256": "b18de06cdc832cc49187a88790c1095b3e23592683ef19d5f27258a57f6c9cc5",
+      "classification": "upstream dependency",
+      "experiment_identity": "OT-Gene-Pert",
+      "reason": "Independent upstream transport-map experiment implementation; source snapshot retained."
+    },
+    {
+      "source_relative_path": "ot-gene-pert/model.py",
+      "destination": "snapshots/upstream/ot-gene-pert/model.py",
+      "sha256": "81adf559aa0264d041d6981d6203a19849a684ea696d36a4d10070cbffd13f2e",
+      "classification": "upstream dependency",
+      "experiment_identity": "OT-Gene-Pert",
+      "reason": "Independent upstream transport-map experiment implementation; source snapshot retained."
+    },
+    {
+      "source_relative_path": "ot-gene-pert/data.py",
+      "destination": "snapshots/upstream/ot-gene-pert/data.py",
+      "sha256": "a723aee6c5fba210d1c9e1ac8abdba16c5d2dbfd7b234ff10316038bbb5544f8",
+      "classification": "upstream dependency",
+      "experiment_identity": "OT-Gene-Pert",
+      "reason": "Independent upstream transport-map experiment implementation; source snapshot retained."
+    },
+    {
+      "source_relative_path": "ot-gene-pert/train.py",
+      "destination": "snapshots/upstream/ot-gene-pert/train.py",
+      "sha256": "4a8e74b25b43560ce7f0e9927763082f95fbd02061f691728ca294f9c12b03b1",
+      "classification": "upstream dependency",
+      "experiment_identity": "OT-Gene-Pert",
+      "reason": "Independent upstream transport-map experiment implementation; source snapshot retained."
+    },
+    {
+      "source_relative_path": "ot-gene-pert/utils.py",
+      "destination": "snapshots/upstream/ot-gene-pert/utils.py",
+      "sha256": "206804c31a9712f1c3db7a47938d3971e7f6f489d05001b1df9e340d9e7e35aa",
+      "classification": "upstream dependency",
+      "experiment_identity": "OT-Gene-Pert",
+      "reason": "Independent upstream transport-map experiment implementation; source snapshot retained."
+    },
+    {
+      "source_relative_path": "00.LICENSE",
+      "destination": "snapshots/code/00.LICENSE",
+      "sha256": "8b1ba204bb69a0ade2bfcf65ef294a920f6bb361b317dba43c7ef29d96332b9b",
+      "classification": "project license",
+      "experiment_identity": "DistributedscNOT",
+      "reason": "Project license attribution accompanying copied upstream code."
+    },
+    {
+      "source_relative_path": "configs/config.yaml",
+      "destination": "snapshots/configs/neural_ot_original.yaml",
+      "sha256": "9406a6c822dac7f51f36a502450094c2711b9db20c7aebf96528a9d028e13586",
+      "classification": "historical config",
+      "experiment_identity": "neural_ot",
+      "reason": "Original configuration preserved byte-for-byte."
+    },
+    {
+      "source_relative_path": "configs/config.yaml",
+      "destination": "snapshots/configs/neural_ot_original.yaml",
+      "sha256": "9406a6c822dac7f51f36a502450094c2711b9db20c7aebf96528a9d028e13586",
+      "classification": "historical config",
+      "experiment_identity": "neural_ot",
+      "reason": "Original supplied configuration for reference."
+    },
+    {
+      "source_relative_path": "beat_model_sandbox/ot-gene-pert-run.ipynb",
+      "destination": "snapshots/code/beat_model_sandbox/ot-gene-pert-run.ipynb",
+      "sha256": "353cb20dcc7b80b00490c0f23b770185a1754932b0f8c7841e15edbb141781bd",
+      "classification": "historical experiment notebook",
+      "experiment_identity": "OT-Gene-Pert",
+      "reason": "Original transport-map experimental notebook."
+    },
+    {
+      "source_relative_path": "contrastive_pretraining.sh",
+      "destination": "snapshots/code/scripts/contrastive_pretraining.sh",
+      "sha256": "5ebb8517041dc704dc6b7ecfa754fb786bfdbbd62f5b885a321f49d35491938c",
+      "classification": "historical launcher",
+      "experiment_identity": "neural_ot",
+      "reason": "Embedding/pretraining launcher archived; machine-specific workflow."
+    },
+    {
+      "source_relative_path": "genept_embeddings.sh",
+      "destination": "snapshots/code/scripts/genept_embeddings.sh",
+      "sha256": "4cf5f8648dbbf1c0f8be9f79dd851483525cc48e0a73722411b67876ec4ee980",
+      "classification": "historical launcher",
+      "experiment_identity": "neural_ot",
+      "reason": "Embedding extraction launcher archived."
+    },
+    {
+      "source_relative_path": "hig2vec_embeddings.sh",
+      "destination": "snapshots/code/scripts/hig2vec_embeddings.sh",
+      "sha256": "7ae2522659e29e798a67203d2dbef3bada4ce42e4fdb6319e272aa93ddbcf68a",
+      "classification": "historical launcher",
+      "experiment_identity": "neural_ot",
+      "reason": "Embedding extraction launcher archived."
+    },
+    {
+      "source_relative_path": "pseudobulk_potential.sh",
+      "destination": "snapshots/code/scripts/pseudobulk_potential.sh",
+      "sha256": "7ce202eb1938b02688d7d0213a6cb5df82b767661d789ba817642fe4d5e21119",
+      "classification": "historical launcher",
+      "experiment_identity": "neural_ot",
+      "reason": "Potential experiment launcher archived."
+    },
+    {
+      "source_relative_path": "mixture_of_experts/pcnet_flexible_model.py",
+      "destination": "snapshots/code/mixture_of_experts/pcnet_flexible_model.py",
+      "sha256": "4b2cd1a8ef842241c4c2dfa79b013f06e66597b70550919346c2cdc179edcbc0",
+      "classification": "mixed historical OT extension",
+      "experiment_identity": "PCNet/MoE",
+      "reason": "Archive source-level MoE experiment; no portable trainer closure."
+    },
+    {
+      "source_relative_path": "mixture_of_experts/bucketed_moe_model.py",
+      "destination": "snapshots/code/mixture_of_experts/bucketed_moe_model.py",
+      "sha256": "c7a083fa9ce8144e84a774696f8b5078c5fe49b286c1404ba55985981eed9ed2",
+      "classification": "mixed historical OT extension",
+      "experiment_identity": "bucketed MoE",
+      "reason": "Archive source-level MoE experiment; requires domain data/helpers."
+    },
+    {
+      "source_relative_path": "mixture_of_experts/README.md",
+      "destination": "snapshots/code/mixture_of_experts/README.md",
+      "sha256": "2f2c303e86d704eb31bbd6aacfa5ae945f6c67fe5af5d1c651bc1c247754dd75",
+      "classification": "experiment notes",
+      "experiment_identity": "MoE",
+      "reason": "Historical usage and configuration context."
+    }
+  ]
+}

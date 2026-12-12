@@ -1,0 +1,66 @@
+{
+  "passed": true,
+  "python": "3.10.12",
+  "torch": "2.7.1+cu126",
+  "device": "cpu",
+  "package_dir": "/tmp/otperturbseq-install-final",
+  "checks": [
+    {
+      "check": "standalone original model definitions and import isolation",
+      "classes": [
+        "TransformerEncoderLayer",
+        "PotentialNetwork",
+        "PotentialNetworkv2",
+        "TransportMap",
+        "TransportMapAttn",
+        "AIDOCellPotentialNetwork",
+        "FiLMPotentialNetwork",
+        "TransportMapHyperNet"
+      ]
+    },
+    {
+      "check": "installed CLI help, packaged default and all config loading from separate cwd",
+      "passed": true
+    },
+    {
+      "check": "synthetic alternating fit/backward, transport+potential state round trip and deterministic fresh-process inference",
+      "family": "aido",
+      "training_log": "epoch 1/1 L_T=5.31645 L_f=-0.426518",
+      "passed": true
+    },
+    {
+      "check": "synthetic alternating fit/backward, transport+potential state round trip and deterministic fresh-process inference",
+      "family": "film",
+      "training_log": "epoch 1/1 L_T=5.26164 L_f=-0.257149",
+      "passed": true
+    },
+    {
+      "check": "synthetic alternating fit/backward, transport+potential state round trip and deterministic fresh-process inference",
+      "family": "hypernetwork",
+      "training_log": "epoch 1/1 L_T=0.203386 L_f=0.0441194",
+      "passed": true
+    },
+    {
+      "check": "synthetic alternating fit/backward, transport+potential state round trip and deterministic fresh-process inference",
+      "family": "no_potential",
+      "training_log": "epoch 1/1 L_T=2.14616 L_f=0",
+      "passed": true
+    },
+    {
+      "check": "synthetic alternating fit/backward, transport+potential state round trip and deterministic fresh-process inference",
+      "family": "transport_potential",
+      "training_log": "epoch 1/1 L_T=8.04382 L_f=-0.127106",
+      "passed": true
+    },
+    {
+      "check": "H5AD train partition selection, condition mapping and unsplit-input rejection",
+      "passed": true
+    },
+    {
+      "check": "unsupported conditional potential rejected",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "scope": "Synthetic data only; no full training, historical metric recomputation or dataset-level reproduction."
+}

@@ -1,0 +1,219 @@
+/home2/rijulsaigal/torchenv/lib/python3.13/site-packages/numba/np/ufunc/parallel.py:373: NumbaWarning: The TBB threading layer requires TBB version 2021 update 6 or later i.e., TBB_INTERFACE_VERSION >= 12060. Found TBB_INTERFACE_VERSION = 12050. The TBB threading layer is disabled.
+  warnings.warn(problem)
+[2026-05-28T18:03:35+00:00] dataset_worker_started dataset=adamson device=cuda cuda_visible_devices=1
+[2026-05-28T18:03:35+00:00] load_data_started dataset=adamson
+Found local copy...
+Found local copy...
+Found local copy...
+These perturbations are not in the GO graph and their perturbation can thus not be predicted
+['SRPR+ctrl' 'SLMO2+ctrl' 'TIMM23+ctrl' 'AMIGO3+ctrl' 'KCTD16+ctrl']
+Local copy of pyg dataset is detected. Loading...
+Cached pyg dataset has empty DE indices. Rebuilding...
+Creating pyg object for each cell in the data...
+Creating dataset file...
+  0%|          | 0/82 [00:00<?, ?it/s]  1%|          | 1/82 [00:01<01:30,  1.12s/it]  2%|▏         | 2/82 [00:03<02:30,  1.88s/it]  4%|▎         | 3/82 [00:04<02:05,  1.58s/it]  5%|▍         | 4/82 [00:05<01:50,  1.42s/it]  6%|▌         | 5/82 [00:06<01:38,  1.28s/it]  7%|▋         | 6/82 [00:08<01:37,  1.28s/it]  9%|▊         | 7/82 [00:10<02:03,  1.64s/it] 10%|▉         | 8/82 [00:11<01:54,  1.55s/it] 11%|█         | 9/82 [00:15<02:27,  2.02s/it] 12%|█▏        | 10/82 [00:17<02:44,  2.28s/it] 13%|█▎        | 11/82 [00:18<02:06,  1.78s/it] 15%|█▍        | 12/82 [00:20<01:58,  1.70s/it] 16%|█▌        | 13/82 [00:21<01:49,  1.59s/it] 17%|█▋        | 14/82 [00:22<01:42,  1.50s/it] 18%|█▊        | 15/82 [00:24<01:55,  1.72s/it] 20%|█▉        | 16/82 [00:25<01:37,  1.48s/it] 21%|██        | 17/82 [00:27<01:30,  1.39s/it] 22%|██▏       | 18/82 [00:28<01:27,  1.36s/it] 23%|██▎       | 19/82 [00:29<01:15,  1.20s/it] 24%|██▍       | 20/82 [00:30<01:09,  1.13s/it] 26%|██▌       | 21/82 [00:31<01:17,  1.27s/it] 27%|██▋       | 22/82 [00:32<01:14,  1.25s/it] 28%|██▊       | 23/82 [00:33<01:07,  1.14s/it] 29%|██▉       | 24/82 [00:35<01:07,  1.17s/it] 30%|███       | 25/82 [00:36<01:09,  1.21s/it] 32%|███▏      | 26/82 [00:37<01:10,  1.25s/it] 33%|███▎      | 27/82 [00:38<01:04,  1.18s/it] 34%|███▍      | 28/82 [00:39<01:05,  1.21s/it] 35%|███▌      | 29/82 [00:40<00:54,  1.02s/it] 37%|███▋      | 30/82 [00:41<00:52,  1.00s/it] 38%|███▊      | 31/82 [00:42<00:52,  1.02s/it] 39%|███▉      | 32/82 [00:43<00:55,  1.11s/it] 40%|████      | 33/82 [00:45<00:56,  1.16s/it] 41%|████▏     | 34/82 [00:46<00:58,  1.22s/it] 43%|████▎     | 35/82 [00:47<00:53,  1.14s/it] 44%|████▍     | 36/82 [00:48<00:55,  1.22s/it] 45%|████▌     | 37/82 [00:50<01:02,  1.38s/it] 46%|████▋     | 38/82 [00:52<01:01,  1.40s/it] 48%|████▊     | 39/82 [00:54<01:07,  1.56s/it] 49%|████▉     | 40/82 [00:55<01:02,  1.48s/it] 50%|█████     | 41/82 [00:56<00:59,  1.45s/it] 51%|█████     | 42/82 [00:57<00:54,  1.36s/it] 52%|█████▏    | 43/82 [00:58<00:49,  1.27s/it] 54%|█████▎    | 44/82 [00:59<00:43,  1.13s/it] 55%|█████▍    | 45/82 [01:00<00:41,  1.11s/it] 56%|█████▌    | 46/82 [01:02<00:45,  1.27s/it] 57%|█████▋    | 47/82 [01:03<00:45,  1.29s/it] 59%|█████▊    | 48/82 [01:05<00:43,  1.29s/it] 60%|█████▉    | 49/82 [01:06<00:39,  1.20s/it] 61%|██████    | 50/82 [01:07<00:36,  1.15s/it] 62%|██████▏   | 51/82 [01:08<00:35,  1.14s/it] 63%|██████▎   | 52/82 [01:10<00:46,  1.54s/it] 65%|██████▍   | 53/82 [01:11<00:41,  1.44s/it] 66%|██████▌   | 54/82 [01:12<00:37,  1.34s/it] 67%|██████▋   | 55/82 [01:15<00:46,  1.71s/it] 68%|██████▊   | 56/82 [01:16<00:42,  1.63s/it] 70%|██████▉   | 57/82 [01:18<00:36,  1.45s/it] 71%|███████   | 58/82 [01:19<00:33,  1.39s/it] 72%|███████▏  | 59/82 [01:20<00:30,  1.31s/it] 73%|███████▎  | 60/82 [01:25<00:52,  2.38s/it] 74%|███████▍  | 61/82 [01:26<00:39,  1.90s/it] 76%|███████▌  | 62/82 [01:27<00:34,  1.72s/it] 77%|███████▋  | 63/82 [01:28<00:30,  1.61s/it] 78%|███████▊  | 64/82 [01:29<00:24,  1.37s/it] 79%|███████▉  | 65/82 [01:31<00:24,  1.46s/it] 80%|████████  | 66/82 [01:31<00:19,  1.22s/it] 82%|████████▏ | 67/82 [01:33<00:19,  1.31s/it] 83%|████████▎ | 68/82 [01:34<00:18,  1.30s/it] 84%|████████▍ | 69/82 [01:37<00:21,  1.62s/it] 85%|████████▌ | 70/82 [01:38<00:19,  1.63s/it] 87%|████████▋ | 71/82 [01:39<00:14,  1.32s/it] 88%|████████▊ | 72/82 [01:40<00:12,  1.30s/it] 89%|████████▉ | 73/82 [01:41<00:09,  1.10s/it] 90%|█████████ | 74/82 [01:42<00:08,  1.07s/it] 91%|█████████▏| 75/82 [01:43<00:08,  1.18s/it] 93%|█████████▎| 76/82 [01:44<00:07,  1.20s/it] 94%|█████████▍| 77/82 [01:46<00:06,  1.36s/it] 95%|█████████▌| 78/82 [01:47<00:05,  1.34s/it] 96%|█████████▋| 79/82 [01:49<00:03,  1.33s/it] 98%|█████████▊| 80/82 [01:50<00:02,  1.32s/it] 99%|█████████▉| 81/82 [01:51<00:01,  1.35s/it]100%|██████████| 82/82 [01:53<00:00,  1.35s/it]100%|██████████| 82/82 [01:53<00:00,  1.38s/it]
+Done!
+Saving new dataset pyg object at benchmark_runs/cache/data/adamson/data_pyg/cell_graphs.pkl
+Done!
+[2026-05-28T18:10:06+00:00] load_data_finished dataset=adamson
+[2026-05-28T18:10:06+00:00] split_started dataset=adamson
+here1
+Local copy of split is detected. Loading...
+Done!
+[2026-05-28T18:10:06+00:00] split_finished dataset=adamson split_counts={'test': 8, 'train': 67, 'val': 7}
+[2026-05-28T18:10:06+00:00] dataloader_started dataset=adamson
+Creating dataloaders....
+Done!
+[2026-05-28T18:10:06+00:00] dataloader_finished dataset=adamson
+[2026-05-28T18:10:06+00:00] model_initialize_started dataset=adamson
+Found local copy...
+[2026-05-28T18:10:29+00:00] model_initialize_finished dataset=adamson
+[2026-05-28T18:10:29+00:00] training_started dataset=adamson epochs=20
+Start Training...
+Epoch 1 Step 1 Train Loss: 0.5666
+Epoch 1 Step 51 Train Loss: 0.6017
+Epoch 1 Step 101 Train Loss: 0.5490
+Epoch 1 Step 151 Train Loss: 0.6272
+Epoch 1 Step 201 Train Loss: 0.6035
+Epoch 1 Step 251 Train Loss: 0.6104
+Epoch 1 Step 301 Train Loss: 0.5569
+Epoch 1 Step 351 Train Loss: 0.5252
+Epoch 1 Step 401 Train Loss: 0.5950
+Epoch 1 Step 451 Train Loss: 0.5108
+Epoch 1 Step 501 Train Loss: 0.5761
+Epoch 1 Step 551 Train Loss: 0.5851
+Epoch 1 Step 601 Train Loss: 0.5071
+Epoch 1 Step 651 Train Loss: 0.4849
+Epoch 1 Step 701 Train Loss: 0.5372
+Epoch 1 Step 751 Train Loss: 0.5765
+Epoch 1 Step 801 Train Loss: 0.5232
+Epoch 1 Step 851 Train Loss: 0.5355
+Epoch 1 Step 901 Train Loss: 0.4842
+Epoch 1 Step 951 Train Loss: 0.5337
+Epoch 1 Step 1001 Train Loss: 0.5163
+Epoch 1 Step 1051 Train Loss: 0.6019
+Epoch 1 Step 1101 Train Loss: 0.5869
+Epoch 1 Step 1151 Train Loss: 0.4879
+Epoch 1 Step 1201 Train Loss: 0.4728
+Epoch 1 Step 1251 Train Loss: 0.5067
+Epoch 1 Step 1301 Train Loss: 0.5643
+Epoch 1 Step 1351 Train Loss: 0.4975
+Epoch 1 Step 1401 Train Loss: 0.5611
+Epoch 1 Step 1451 Train Loss: 0.5639
+Epoch 1 Step 1501 Train Loss: 0.5541
+Epoch 1 Step 1551 Train Loss: 0.4593
+Epoch 1 Step 1601 Train Loss: 0.4944
+Epoch 1 Step 1651 Train Loss: 0.5869
+Epoch 1 Step 1701 Train Loss: 0.4649
+Epoch 1 Step 1751 Train Loss: 0.5025
+Epoch 1 Step 1801 Train Loss: 0.5582
+Epoch 1: Train Overall MSE: 0.0110 Validation Overall MSE: 0.0115. 
+Train Top 20 DE MSE: 0.1176 Validation Top 20 DE MSE: 0.1274. 
+Epoch 2 Step 1 Train Loss: 0.5529
+Epoch 2 Step 51 Train Loss: 0.5804
+Epoch 2 Step 101 Train Loss: 0.5804
+Epoch 2 Step 151 Train Loss: 0.5667
+Epoch 2 Step 201 Train Loss: 0.4617
+Epoch 2 Step 251 Train Loss: 0.5147
+Epoch 2 Step 301 Train Loss: 0.6327
+Epoch 2 Step 351 Train Loss: 0.5467
+Epoch 2 Step 401 Train Loss: 0.5232
+Epoch 2 Step 451 Train Loss: 0.6632
+Epoch 2 Step 501 Train Loss: 0.6120
+Epoch 2 Step 551 Train Loss: 0.6702
+Epoch 2 Step 601 Train Loss: 0.5586
+Epoch 2 Step 651 Train Loss: 0.5326
+Epoch 2 Step 701 Train Loss: 0.5335
+Epoch 2 Step 751 Train Loss: 0.5237
+Epoch 2 Step 801 Train Loss: 0.5485
+Epoch 2 Step 851 Train Loss: 0.5076
+Epoch 2 Step 901 Train Loss: 0.5804
+Epoch 2 Step 951 Train Loss: 0.5291
+Epoch 2 Step 1001 Train Loss: 0.5271
+Epoch 2 Step 1051 Train Loss: 0.5248
+Epoch 2 Step 1101 Train Loss: 0.6296
+Epoch 2 Step 1151 Train Loss: 0.6251
+Epoch 2 Step 1201 Train Loss: 0.6196
+Epoch 2 Step 1251 Train Loss: 0.5298
+Epoch 2 Step 1301 Train Loss: 0.5741
+Epoch 2 Step 1351 Train Loss: 0.5453
+Epoch 2 Step 1401 Train Loss: 0.6254
+Epoch 2 Step 1451 Train Loss: 0.5333
+Epoch 2 Step 1501 Train Loss: 0.5793
+Epoch 2 Step 1551 Train Loss: 0.5287
+Epoch 2 Step 1601 Train Loss: 0.6552
+Epoch 2 Step 1651 Train Loss: 0.4419
+Epoch 2 Step 1701 Train Loss: 0.5482
+Epoch 2 Step 1751 Train Loss: 0.5632
+Epoch 2 Step 1801 Train Loss: 0.5881
+Epoch 2: Train Overall MSE: 0.0043 Validation Overall MSE: 0.0060. 
+Train Top 20 DE MSE: 0.0925 Validation Top 20 DE MSE: 0.1809. 
+Epoch 3 Step 1 Train Loss: 0.5714
+Epoch 3 Step 51 Train Loss: 0.5286
+Epoch 3 Step 101 Train Loss: 0.5159
+Epoch 3 Step 151 Train Loss: 0.5114
+Epoch 3 Step 201 Train Loss: 0.4731
+Epoch 3 Step 251 Train Loss: 0.7135
+Epoch 3 Step 301 Train Loss: 0.6573
+Epoch 3 Step 351 Train Loss: 0.5536
+Epoch 3 Step 401 Train Loss: 0.6213
+Epoch 3 Step 451 Train Loss: 0.5700
+Epoch 3 Step 501 Train Loss: 0.5959
+Epoch 3 Step 551 Train Loss: 0.5563
+Epoch 3 Step 601 Train Loss: 0.5197
+Epoch 3 Step 651 Train Loss: 0.5712
+Epoch 3 Step 701 Train Loss: 0.5426
+Epoch 3 Step 751 Train Loss: 0.5401
+Epoch 3 Step 801 Train Loss: 0.5247
+Epoch 3 Step 851 Train Loss: 0.5920
+Epoch 3 Step 901 Train Loss: 0.5554
+Epoch 3 Step 951 Train Loss: 0.6041
+Epoch 3 Step 1001 Train Loss: 0.4753
+Epoch 3 Step 1051 Train Loss: 0.5859
+Epoch 3 Step 1101 Train Loss: 0.5316
+Epoch 3 Step 1151 Train Loss: 0.6034
+Epoch 3 Step 1201 Train Loss: 0.5431
+Epoch 3 Step 1251 Train Loss: 0.5528
+Epoch 3 Step 1301 Train Loss: 0.5947
+Epoch 3 Step 1351 Train Loss: 0.6347
+Epoch 3 Step 1401 Train Loss: 0.5444
+Epoch 3 Step 1451 Train Loss: 0.6043
+Epoch 3 Step 1501 Train Loss: 0.5921
+Epoch 3 Step 1551 Train Loss: 0.6059
+Epoch 3 Step 1601 Train Loss: 0.5912
+Epoch 3 Step 1651 Train Loss: 0.5730
+Epoch 3 Step 1701 Train Loss: 0.4777
+Epoch 3 Step 1751 Train Loss: 0.6114
+Epoch 3 Step 1801 Train Loss: 0.5523
+Epoch 3: Train Overall MSE: 0.0033 Validation Overall MSE: 0.0051. 
+Train Top 20 DE MSE: 0.0683 Validation Top 20 DE MSE: 0.1603. 
+Epoch 4 Step 1 Train Loss: 0.5605
+Epoch 4 Step 51 Train Loss: 0.6524
+Epoch 4 Step 101 Train Loss: 0.5879
+Epoch 4 Step 151 Train Loss: 0.5649
+Epoch 4 Step 201 Train Loss: 0.5366
+Epoch 4 Step 251 Train Loss: 0.5613
+Epoch 4 Step 301 Train Loss: 0.5641
+Epoch 4 Step 351 Train Loss: 0.5914
+Epoch 4 Step 401 Train Loss: 0.6041
+Epoch 4 Step 451 Train Loss: 0.5744
+Epoch 4 Step 501 Train Loss: 0.5976
+Epoch 4 Step 551 Train Loss: 0.5170
+Epoch 4 Step 601 Train Loss: 0.4988
+Epoch 4 Step 651 Train Loss: 0.5896
+Epoch 4 Step 701 Train Loss: 0.5399
+Epoch 4 Step 751 Train Loss: 0.4879
+Epoch 4 Step 801 Train Loss: 0.6122
+Epoch 4 Step 851 Train Loss: 0.5395
+Epoch 4 Step 901 Train Loss: 0.5949
+Epoch 4 Step 951 Train Loss: 0.6001
+Epoch 4 Step 1001 Train Loss: 0.6605
+Epoch 4 Step 1051 Train Loss: 0.5377
+Epoch 4 Step 1101 Train Loss: 0.6109
+Epoch 4 Step 1151 Train Loss: 0.5219
+Epoch 4 Step 1201 Train Loss: 0.4882
+Epoch 4 Step 1251 Train Loss: 0.4607
+Epoch 4 Step 1301 Train Loss: 0.6404
+Epoch 4 Step 1351 Train Loss: 0.6290
+Epoch 4 Step 1401 Train Loss: 0.6147
+Epoch 4 Step 1451 Train Loss: 0.5463
+Epoch 4 Step 1501 Train Loss: 0.5961
+Epoch 4 Step 1551 Train Loss: 0.5317
+Epoch 4 Step 1601 Train Loss: 0.5249
+Epoch 4 Step 1651 Train Loss: 0.6573
+Epoch 4 Step 1701 Train Loss: 0.5076
+Epoch 4 Step 1751 Train Loss: 0.5715
+Epoch 4 Step 1801 Train Loss: 0.6791
+Epoch 4: Train Overall MSE: 0.0036 Validation Overall MSE: 0.0055. 
+Train Top 20 DE MSE: 0.0856 Validation Top 20 DE MSE: 0.1816. 
+Epoch 5 Step 1 Train Loss: 0.5237
+Epoch 5 Step 51 Train Loss: 0.6183
+Traceback (most recent call last):
+  File "/scratch/rijulsaigal/GEARS/scripts/run_single_gene_benchmarks.py", line 583, in <module>
+    main()
+    ~~~~^^
+  File "/scratch/rijulsaigal/GEARS/scripts/run_single_gene_benchmarks.py", line 564, in main
+    summary = run_dataset(args, args.worker_dataset, repo_root)
+  File "/scratch/rijulsaigal/GEARS/scripts/run_single_gene_benchmarks.py", line 245, in run_dataset
+    model.train(
+    ~~~~~~~~~~~^
+        epochs=args.epochs,
+        ^^^^^^^^^^^^^^^^^^^
+        lr=args.lr,
+        ^^^^^^^^^^^
+        weight_decay=args.weight_decay,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/scratch/rijulsaigal/GEARS/gears/gears.py", line 527, in train
+    loss = loss_fct(pred, y, batch.pert,
+                  ctrl = self.ctrl_expression,
+                  dict_filter = self.dict_filter,
+                  direction_lambda = self.config['direction_lambda'])
+  File "/scratch/rijulsaigal/GEARS/gears/utils.py", line 418, in loss_fct
+    losses = losses + torch.sum((pred_p - y_p)**(2 + gamma))/pred_p.shape[0]/pred_p.shape[1]
+                                ~~~~~~~~~~~~~~^^~~~~~~~~~~~
+  File "/home2/rijulsaigal/torchenv/lib/python3.13/site-packages/torch/_tensor.py", line 38, in wrapped
+    @functools.wraps(f)
+    
+KeyboardInterrupt

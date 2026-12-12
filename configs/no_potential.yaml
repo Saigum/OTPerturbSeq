@@ -1,0 +1,32 @@
+# Portable defaults for the original weak-OT transport map + potential model.
+seed: 0
+model:
+  family: transport_potential
+  hidden_dim: 128
+  nhead: 4
+  z_size: 4
+  use_latent: false
+  use_graph: false
+  use_cheaper_potential: false
+  ablate_potential_network: true
+  conditional_potential: false
+  use_pcnet: false
+  pert_embeddings_file: null
+data:
+  h5ad_path: ../inputs/datasets/adamson.h5ad
+training:
+  batch_size: 4
+  num_epochs: 6
+  num_steps: 200
+  t_iter: 5
+  f_iter: 3
+  gamma: 0.1
+  lr_transport: 0.0001
+  lr_potential: 0.0001
+  lambda_directionality: 0.2
+  use_sinkhorn: true
+  use_pseudobulk_mse: false
+  use_gene_ontology: false
+  weight_decay: 0.0
+  output_dir: ../outputs/no_potential
+  run_test: false

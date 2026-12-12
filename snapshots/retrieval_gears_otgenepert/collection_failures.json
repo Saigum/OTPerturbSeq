@@ -1,0 +1,30 @@
+[
+  {
+    "dataset": "norman",
+    "model": "gears",
+    "fold": 1,
+    "reason": "missing_gears_summary",
+    "path": "/scratch/saigum/DistributedscNOT/gears_fixed_split_benchmark_v4/runs/norman/gears/fold_1/summary.json"
+  },
+  {
+    "dataset": "norman",
+    "model": "gears",
+    "fold": 2,
+    "reason": "missing_gears_summary",
+    "path": "/scratch/saigum/DistributedscNOT/gears_fixed_split_benchmark_v4/runs/norman/gears/fold_2/summary.json"
+  },
+  {
+    "dataset": "norman",
+    "model": "gears",
+    "fold": 3,
+    "reason": "missing_gears_summary",
+    "path": "/scratch/saigum/DistributedscNOT/gears_fixed_split_benchmark_v4/runs/norman/gears/fold_3/summary.json"
+  },
+  {
+    "dataset": "norman",
+    "model": "gears",
+    "fold": 4,
+    "reason": "missing_gears_summary",
+    "path": "/scratch/saigum/DistributedscNOT/gears_fixed_split_benchmark_v4/runs/norman/gears/fold_4/summary.json"
+  }
+]

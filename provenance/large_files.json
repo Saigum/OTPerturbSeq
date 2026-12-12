@@ -1,0 +1,26 @@
+{
+  "threshold_bytes": 104857600,
+  "files": [
+    {
+      "path": "snapshots/archive/retrieval_vs_otgenepert.zip",
+      "size_bytes": 156250110
+    },
+    {
+      "path": "inputs/gembeddings/hig2vec_human_200dim.pth",
+      "size_bytes": 164720065
+    },
+    {
+      "path": "inputs/gembeddings/hig2vec_human_1000dim.pth",
+      "size_bytes": 818774465
+    },
+    {
+      "path": "inputs/gembeddings/goa_human.gaf",
+      "size_bytes": 182004082
+    },
+    {
+      "path": "inputs/datasets/adamson.h5ad",
+      "size_bytes": 624438144
+    }
+  ],
+  "policy": "Retained locally; exact paths excluded from ordinary Git staging by root .gitignore. No publishing or git initialization performed."
+}

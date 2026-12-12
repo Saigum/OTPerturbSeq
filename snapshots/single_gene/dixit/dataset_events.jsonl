@@ -1,0 +1,34 @@
+{"cuda_visible_devices": "2", "dataset": "dixit", "device": "cuda", "event": "dataset_worker_started", "time": "2026-05-28T14:47:13+00:00"}
+{"dataset": "dixit", "event": "load_data_started", "time": "2026-05-28T14:47:13+00:00"}
+{"dataset": "dixit", "event": "load_data_finished", "time": "2026-05-28T14:49:14+00:00"}
+{"dataset": "dixit", "event": "split_started", "time": "2026-05-28T14:49:14+00:00"}
+{"dataset": "dixit", "event": "split_finished", "split_counts": {"test": 1, "train": 17, "val": 1}, "time": "2026-05-28T14:49:15+00:00"}
+{"dataset": "dixit", "event": "dataloader_started", "time": "2026-05-28T14:49:15+00:00"}
+{"dataset": "dixit", "event": "dataloader_finished", "time": "2026-05-28T14:49:15+00:00"}
+{"dataset": "dixit", "event": "model_initialize_started", "time": "2026-05-28T14:49:15+00:00"}
+{"dataset": "dixit", "event": "model_initialize_finished", "time": "2026-05-28T14:49:39+00:00"}
+{"dataset": "dixit", "epochs": 20, "event": "training_started", "time": "2026-05-28T14:49:39+00:00"}
+{"cuda_visible_devices": "2", "dataset": "dixit", "device": "cuda", "event": "dataset_worker_started", "time": "2026-05-28T18:03:35+00:00"}
+{"dataset": "dixit", "event": "load_data_started", "time": "2026-05-28T18:03:35+00:00"}
+{"dataset": "dixit", "event": "load_data_finished", "time": "2026-05-28T18:06:22+00:00"}
+{"dataset": "dixit", "event": "split_started", "time": "2026-05-28T18:06:23+00:00"}
+{"dataset": "dixit", "event": "split_finished", "split_counts": {"test": 1, "train": 17, "val": 1}, "time": "2026-05-28T18:06:23+00:00"}
+{"dataset": "dixit", "event": "dataloader_started", "time": "2026-05-28T18:06:23+00:00"}
+{"dataset": "dixit", "event": "dataloader_finished", "time": "2026-05-28T18:06:23+00:00"}
+{"dataset": "dixit", "event": "model_initialize_started", "time": "2026-05-28T18:06:23+00:00"}
+{"dataset": "dixit", "event": "model_initialize_finished", "time": "2026-05-28T18:07:03+00:00"}
+{"dataset": "dixit", "epochs": 20, "event": "training_started", "time": "2026-05-28T18:07:03+00:00"}
+{"cuda_visible_devices": "2", "dataset": "dixit", "device": "cuda", "event": "dataset_worker_started", "time": "2026-05-28T18:46:32+00:00"}
+{"dataset": "dixit", "event": "load_data_started", "time": "2026-05-28T18:46:32+00:00"}
+{"dataset": "dixit", "event": "load_data_finished", "time": "2026-05-28T18:50:10+00:00"}
+{"dataset": "dixit", "event": "split_started", "time": "2026-05-28T18:50:10+00:00"}
+{"dataset": "dixit", "event": "split_finished", "split_counts": {"test": 1, "train": 17, "val": 1}, "time": "2026-05-28T18:50:10+00:00"}
+{"dataset": "dixit", "event": "dataloader_started", "time": "2026-05-28T18:50:10+00:00"}
+{"dataset": "dixit", "event": "dataloader_finished", "time": "2026-05-28T18:50:10+00:00"}
+{"dataset": "dixit", "event": "model_initialize_started", "time": "2026-05-28T18:50:10+00:00"}
+{"dataset": "dixit", "event": "model_initialize_finished", "time": "2026-05-28T18:50:50+00:00"}
+{"dataset": "dixit", "epochs": 20, "event": "training_started", "time": "2026-05-28T18:50:50+00:00"}
+{"dataset": "dixit", "event": "training_finished", "time": "2026-05-28T20:25:23+00:00"}
+{"dataset": "dixit", "event": "evaluation_started", "time": "2026-05-28T20:25:23+00:00"}
+{"dataset": "dixit", "event": "evaluation_finished", "time": "2026-05-28T20:26:25+00:00"}
+{"dataset": "dixit", "elapsed_seconds": 5993.436, "event": "dataset_worker_finished", "summary_path": "benchmark_runs/single_gene/dixit/summary.json", "time": "2026-05-28T20:26:26+00:00"}

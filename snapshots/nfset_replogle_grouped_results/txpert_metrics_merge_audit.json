@@ -1,0 +1,10 @@
+{
+  "source": "/home/saigum/Desktop/DistributedscNOT/txpert_metrics/fold_summaries.csv",
+  "updated_txpert_fold_rows": 10,
+  "mapped_metrics": {
+    "pseudobulk_delta_pearson_all_mean": "test/pseudo_bulked_delta_pcc",
+    "pseudobulk_delta_pearson_de_mean": "test/pseudo_bulked_delta_pcc_de",
+    "w2_all_mean": "test/wass2_dist",
+    "w2_de_mean": "txpert/w2_de_mean"
+  }
+}

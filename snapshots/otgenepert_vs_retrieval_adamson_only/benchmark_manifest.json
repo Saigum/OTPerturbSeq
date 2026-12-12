@@ -1,0 +1,20 @@
+[
+  {
+    "dataset": "adamson",
+    "variant": "baseline",
+    "gpu_id": "0",
+    "split_json_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_adamson_only/adamson/split.json",
+    "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_adamson_only/adamson/generated_configs/adamson_baseline.yaml",
+    "log_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_adamson_only/adamson/logs/baseline.log",
+    "output_dir": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_adamson_only/adamson/runs/baseline_otgenepert"
+  },
+  {
+    "dataset": "adamson",
+    "variant": "retrieval",
+    "gpu_id": "1",
+    "split_json_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_adamson_only/adamson/split.json",
+    "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_adamson_only/adamson/generated_configs/adamson_retrieval.yaml",
+    "log_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_adamson_only/adamson/logs/retrieval.log",
+    "output_dir": "/scratch/saigum/DistributedscNOT/benchmark_runs/otgenepert_vs_retrieval_adamson_only/adamson/runs/retrieval_prior"
+  }
+]

@@ -1,0 +1,22 @@
+Device: cuda
+Original shape: (68603, 5060)
+Shape after filtering: (68599, 5060)
+USE_EMBEDDINGS = False
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 24207, Perturbed: 31499
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 24087, Perturbed: 8856
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 23992, Perturbed: 3831
+Traceback (most recent call last):
+  File "/home/saigum/Desktop/DistributedscNOT/main.py", line 1361, in <module>
+    main(
+  File "/home/saigum/Desktop/DistributedscNOT/main.py", line 526, in main
+    with open(pert_embeddings_file, "rb") as fp:
+FileNotFoundError: [Errno 2] No such file or directory: '/home/saigum/Desktop/DistributedscNOT/hig2vec_human_1000dim.pth'
+Traceback (most recent call last):
+  File "/home/saigum/Desktop/DistributedscNOT/main.py", line 1361, in <module>
+    main(
+  File "/home/saigum/Desktop/DistributedscNOT/main.py", line 526, in main
+    with open(pert_embeddings_file, "rb") as fp:
+FileNotFoundError: [Errno 2] No such file or directory: '/home/saigum/Desktop/DistributedscNOT/hig2vec_human_1000dim.pth'

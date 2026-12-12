@@ -1,0 +1,39 @@
+{
+  "datasets": [
+    {
+      "dataset": "norman",
+      "elapsed_seconds": 10920.524,
+      "finished_at": "2026-05-29T18:11:43+00:00",
+      "gpu": "0",
+      "log_path": "benchmark_runs/single_gene/logs/20260529_203943/norman.log",
+      "pid": 2722331,
+      "returncode": 0,
+      "started_at": "2026-05-29T15:09:43+00:00",
+      "status": "completed"
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "elapsed_seconds": 2510.366,
+      "finished_at": "2026-05-29T15:51:33+00:00",
+      "gpu": "1",
+      "log_path": "benchmark_runs/single_gene/logs/20260529_203943/replogle_rpe1_essential.log",
+      "pid": 2722332,
+      "returncode": -9,
+      "started_at": "2026-05-29T15:09:43+00:00",
+      "status": "failed"
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "elapsed_seconds": 500.024,
+      "finished_at": "2026-05-29T15:18:03+00:00",
+      "gpu": "2",
+      "log_path": "benchmark_runs/single_gene/logs/20260529_203943/replogle_k562_essential.log",
+      "pid": 2722333,
+      "returncode": -9,
+      "started_at": "2026-05-29T15:09:43+00:00",
+      "status": "failed"
+    }
+  ],
+  "run_id": "20260529_203943",
+  "updated_at": "2026-05-29T18:11:43+00:00"
+}

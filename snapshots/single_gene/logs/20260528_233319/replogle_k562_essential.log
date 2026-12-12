@@ -1,0 +1,14 @@
+/home2/rijulsaigal/torchenv/lib/python3.13/site-packages/numba/np/ufunc/parallel.py:373: NumbaWarning: The TBB threading layer requires TBB version 2021 update 6 or later i.e., TBB_INTERFACE_VERSION >= 12060. Found TBB_INTERFACE_VERSION = 12050. The TBB threading layer is disabled.
+  warnings.warn(problem)
+[2026-05-28T18:03:35+00:00] dataset_worker_started dataset=replogle_k562_essential device=cuda cuda_visible_devices=3
+[2026-05-28T18:03:35+00:00] load_data_started dataset=replogle_k562_essential
+Found local copy...
+Found local copy...
+Found local copy...
+These perturbations are not in the GO graph and their perturbation can thus not be predicted
+['C7orf26+ctrl' 'C14orf178+ctrl' 'RPS10-NUDT3+ctrl' 'SEM1+ctrl' 'FAU+ctrl']
+Local copy of pyg dataset is detected. Loading...
+Cached pyg dataset has empty DE indices. Rebuilding...
+Creating pyg object for each cell in the data...
+Creating dataset file...
+  0%|          | 0/1088 [00:00<?, ?it/s]  0%|          | 1/1088 [00:01<27:32,  1.52s/it]  0%|          | 2/1088 [00:02<25:44,  1.42s/it]  0%|          | 3/1088 [00:03<19:08,  1.06s/it]  0%|          | 4/1088 [00:04<18:08,  1.00s/it]  0%|          | 5/1088 [00:06<22:51,  1.27s/it]  1%|          | 6/1088 [00:06<20:14,  1.12s/it]  1%|          | 7/1088 [00:08<21:13,  1.18s/it]  1%|          | 8/1088 [00:10<26:47,  1.49s/it]  1%|          | 9/1088 [00:11<22:13,  1.24s/it]  1%|          | 10/1088 [00:14<31:49,  1.77s/it]  1%|          | 11/1088 [00:15<27:36,  1.54s/it]  1%|          | 12/1088 [00:16<26:27,  1.48s/it]  1%|          | 13/1088 [00:17<25:01,  1.40s/it]  1%|▏         | 14/1088 [00:19<25:06,  1.40s/it]  1%|▏         | 15/1088 [00:20<23:56,  1.34s/it]  1%|▏         | 16/1088 [00:20<20:01,  1.12s/it]  2%|▏         | 17/1088 [00:33<1:22:03,  4.60s/it]  2%|▏         | 18/1088 [00:34<1:02:16,  3.49s/it]  2%|▏         | 19/1088 [00:37<1:00:54,  3.42s/it]  2%|▏         | 20/1088 [00:38<49:08,  2.76s/it]    2%|▏         | 21/1088 [00:40<41:49,  2.35s/it]  2%|▏         | 22/1088 [00:41<35:57,  2.02s/it]  2%|▏         | 23/1088 [00:42<31:48,  1.79s/it]  2%|▏         | 24/1088 [00:45<33:50,  1.91s/it]  2%|▏         | 25/1088 [00:47<34:45,  1.96s/it]  2%|▏         | 26/1088 [00:48<31:21,  1.77s/it]  2%|▏         | 27/1088 [00:49<28:54,  1.63s/it]  3%|▎         | 28/1088 [00:51<30:02,  1.70s/it]  3%|▎         | 29/1088 [00:54<35:41,  2.02s/it]  3%|▎         | 30/1088 [00:56<37:45,  2.14s/it]  3%|▎         | 31/1088 [00:59<38:47,  2.20s/it]  3%|▎         | 32/1088 [01:01<40:41,  2.31s/it]

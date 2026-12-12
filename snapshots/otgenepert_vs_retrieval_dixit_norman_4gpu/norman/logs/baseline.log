@@ -1,0 +1,18 @@
+/home2/saigum/envs/gts/lib/python3.10/site-packages/numba/np/ufunc/parallel.py:373: NumbaWarning: The TBB threading layer requires TBB version 2021 update 6 or later i.e., TBB_INTERFACE_VERSION >= 12060. Found TBB_INTERFACE_VERSION = 12050. The TBB threading layer is disabled.
+  warnings.warn(problem)
+Device: cuda
+Original shape: (90519, 4532)
+Shape after filtering: (90519, 4530)
+USE_EMBEDDINGS = False
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 7274, Perturbed: 33581
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 7258, Perturbed: 9028
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 7248, Perturbed: 4363
+Traceback (most recent call last):
+  File "/scratch/saigum/DistributedscNOT/main.py", line 2322, in <module>
+    main(
+  File "/scratch/saigum/DistributedscNOT/main.py", line 942, in main
+    raise ValueError(
+ValueError: use_ot_gene_pert_model=True currently supports only single-gene perturbations with this repository's evaluation code. Found multi-gene conditions such as: ['KLF1+MAP2K6', 'CEBPE+RUNX1T1', 'CBL+PTPN9', 'TGFBR2+ETS2', 'SGK1+TBX3']

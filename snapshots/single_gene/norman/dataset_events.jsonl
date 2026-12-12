@@ -1,0 +1,38 @@
+{"cuda_visible_devices": "0", "dataset": "norman", "device": "cuda", "event": "dataset_worker_started", "time": "2026-05-28T14:47:13+00:00"}
+{"dataset": "norman", "event": "load_data_started", "time": "2026-05-28T14:47:13+00:00"}
+{"dataset": "norman", "event": "load_data_finished", "time": "2026-05-28T14:47:46+00:00"}
+{"dataset": "norman", "event": "split_started", "time": "2026-05-28T14:47:46+00:00"}
+{"dataset": "norman", "event": "split_finished", "split_counts": {"test": 21, "train": 186, "val": 13}, "time": "2026-05-28T14:47:46+00:00"}
+{"dataset": "norman", "event": "dataloader_started", "time": "2026-05-28T14:47:46+00:00"}
+{"dataset": "norman", "event": "dataloader_finished", "time": "2026-05-28T14:47:46+00:00"}
+{"dataset": "norman", "event": "model_initialize_started", "time": "2026-05-28T14:47:46+00:00"}
+{"dataset": "norman", "event": "model_initialize_finished", "time": "2026-05-28T14:48:05+00:00"}
+{"dataset": "norman", "epochs": 20, "event": "training_started", "time": "2026-05-28T14:48:05+00:00"}
+{"cuda_visible_devices": "0", "dataset": "norman", "device": "cuda", "event": "dataset_worker_started", "time": "2026-05-28T18:03:35+00:00"}
+{"dataset": "norman", "event": "load_data_started", "time": "2026-05-28T18:03:35+00:00"}
+{"cuda_visible_devices": "0", "dataset": "norman", "device": "cuda", "event": "dataset_worker_started", "time": "2026-05-28T18:46:32+00:00"}
+{"dataset": "norman", "event": "load_data_started", "time": "2026-05-28T18:46:32+00:00"}
+{"cuda_visible_devices": "0", "dataset": "norman", "device": "cuda", "event": "dataset_worker_started", "time": "2026-05-29T05:48:48+00:00"}
+{"dataset": "norman", "event": "load_data_started", "time": "2026-05-29T05:48:48+00:00"}
+{"dataset": "norman", "event": "load_data_finished", "time": "2026-05-29T05:55:25+00:00"}
+{"dataset": "norman", "event": "split_started", "time": "2026-05-29T05:55:25+00:00"}
+{"dataset": "norman", "event": "split_finished", "split_counts": {"test": 21, "train": 186, "val": 13}, "time": "2026-05-29T05:55:25+00:00"}
+{"dataset": "norman", "event": "dataloader_started", "time": "2026-05-29T05:55:25+00:00"}
+{"dataset": "norman", "event": "dataloader_finished", "time": "2026-05-29T05:55:25+00:00"}
+{"dataset": "norman", "event": "model_initialize_started", "time": "2026-05-29T05:55:25+00:00"}
+{"dataset": "norman", "event": "model_initialize_finished", "time": "2026-05-29T05:55:46+00:00"}
+{"dataset": "norman", "epochs": 20, "event": "training_started", "time": "2026-05-29T05:55:46+00:00"}
+{"cuda_visible_devices": "0", "dataset": "norman", "device": "cuda", "event": "dataset_worker_started", "time": "2026-05-29T15:09:58+00:00"}
+{"dataset": "norman", "event": "load_data_started", "time": "2026-05-29T15:09:58+00:00"}
+{"dataset": "norman", "event": "load_data_finished", "time": "2026-05-29T15:15:06+00:00"}
+{"dataset": "norman", "event": "split_started", "time": "2026-05-29T15:15:06+00:00"}
+{"dataset": "norman", "event": "split_finished", "split_counts": {"test": 21, "train": 186, "val": 13}, "time": "2026-05-29T15:15:06+00:00"}
+{"dataset": "norman", "event": "dataloader_started", "time": "2026-05-29T15:15:06+00:00"}
+{"dataset": "norman", "event": "dataloader_finished", "time": "2026-05-29T15:15:06+00:00"}
+{"dataset": "norman", "event": "model_initialize_started", "time": "2026-05-29T15:15:06+00:00"}
+{"dataset": "norman", "event": "model_initialize_finished", "time": "2026-05-29T15:15:49+00:00"}
+{"dataset": "norman", "epochs": 20, "event": "training_started", "time": "2026-05-29T15:15:49+00:00"}
+{"dataset": "norman", "event": "training_finished", "time": "2026-05-29T18:08:47+00:00"}
+{"dataset": "norman", "event": "evaluation_started", "time": "2026-05-29T18:08:47+00:00"}
+{"dataset": "norman", "event": "evaluation_finished", "time": "2026-05-29T18:11:27+00:00"}
+{"dataset": "norman", "elapsed_seconds": 10889.267, "event": "dataset_worker_finished", "summary_path": "benchmark_runs/single_gene/norman/summary.json", "time": "2026-05-29T18:11:27+00:00"}

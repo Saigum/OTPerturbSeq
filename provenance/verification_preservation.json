@@ -1,0 +1,8 @@
+{
+  "source_files_verified": 5864,
+  "manifest_entries_verified": 1337,
+  "unique_stored_artifacts_verified": 1098,
+  "errors": [],
+  "passed": true,
+  "atime_policy": "Access times excluded; read-only audit can update them."
+}

@@ -1,0 +1,91 @@
+/home2/rijulsaigal/torchenv/lib/python3.13/site-packages/numba/np/ufunc/parallel.py:373: NumbaWarning: The TBB threading layer requires TBB version 2021 update 6 or later i.e., TBB_INTERFACE_VERSION >= 12060. Found TBB_INTERFACE_VERSION = 12050. The TBB threading layer is disabled.
+  warnings.warn(problem)
+[2026-05-28T14:47:13+00:00] dataset_worker_started dataset=norman device=cuda cuda_visible_devices=0
+[2026-05-28T14:47:13+00:00] load_data_started dataset=norman
+Found local copy...
+Found local copy...
+Found local copy...
+These perturbations are not in the GO graph and their perturbation can thus not be predicted
+['RHOXF2BB+ctrl' 'LYL1+IER5L' 'ctrl+IER5L' 'KIAA1804+ctrl' 'IER5L+ctrl'
+ 'RHOXF2BB+ZBTB25' 'RHOXF2BB+SET']
+Local copy of pyg dataset is detected. Loading...
+Done!
+[2026-05-28T14:47:46+00:00] load_data_finished dataset=norman
+[2026-05-28T14:47:46+00:00] split_started dataset=norman
+here1
+Local copy of split is detected. Loading...
+Done!
+[2026-05-28T14:47:46+00:00] split_finished dataset=norman split_counts={'test': 21, 'train': 186, 'val': 13}
+[2026-05-28T14:47:46+00:00] dataloader_started dataset=norman
+Creating dataloaders....
+Done!
+[2026-05-28T14:47:46+00:00] dataloader_finished dataset=norman
+[2026-05-28T14:47:46+00:00] model_initialize_started dataset=norman
+Found local copy...
+[2026-05-28T14:48:05+00:00] model_initialize_finished dataset=norman
+[2026-05-28T14:48:05+00:00] training_started dataset=norman epochs=20
+Start Training...
+Epoch 1 Step 1 Train Loss: 0.4035
+Epoch 1 Step 51 Train Loss: 0.4233
+Epoch 1 Step 101 Train Loss: 0.4252
+Epoch 1 Step 151 Train Loss: 0.3842
+Epoch 1 Step 201 Train Loss: 0.4765
+Epoch 1 Step 251 Train Loss: 0.4989
+Epoch 1 Step 301 Train Loss: 0.4852
+Epoch 1 Step 351 Train Loss: 0.4620
+Epoch 1 Step 401 Train Loss: 0.4381
+Epoch 1 Step 451 Train Loss: 0.5673
+Epoch 1 Step 501 Train Loss: 0.4849
+Epoch 1 Step 551 Train Loss: 0.4510
+Epoch 1 Step 601 Train Loss: 0.5208
+Epoch 1 Step 651 Train Loss: 0.4935
+Epoch 1 Step 701 Train Loss: 0.4601
+Epoch 1 Step 751 Train Loss: 0.5397
+Epoch 1 Step 801 Train Loss: 0.4259
+Epoch 1 Step 851 Train Loss: 0.4236
+Epoch 1 Step 901 Train Loss: 0.4498
+Epoch 1 Step 951 Train Loss: 0.5177
+Epoch 1 Step 1001 Train Loss: 0.4797
+Epoch 1 Step 1051 Train Loss: 0.4664
+Epoch 1 Step 1101 Train Loss: 0.4835
+Epoch 1 Step 1151 Train Loss: 0.4947
+Epoch 1 Step 1201 Train Loss: 0.4834
+Epoch 1 Step 1251 Train Loss: 0.4084
+Epoch 1 Step 1301 Train Loss: 0.4860
+Epoch 1 Step 1351 Train Loss: 0.4870
+Epoch 1 Step 1401 Train Loss: 0.4791
+Epoch 1 Step 1451 Train Loss: 0.4680
+Epoch 1 Step 1501 Train Loss: 0.4593
+Epoch 1 Step 1551 Train Loss: 0.4722
+Epoch 1 Step 1601 Train Loss: 0.5270
+Epoch 1 Step 1651 Train Loss: 0.5121
+Epoch 1 Step 1701 Train Loss: 0.4281
+Epoch 1 Step 1751 Train Loss: 0.4633
+Epoch 1 Step 1801 Train Loss: 0.4412
+Epoch 1 Step 1851 Train Loss: 0.4381
+Epoch 1 Step 1901 Train Loss: 0.5413
+Epoch 1 Step 1951 Train Loss: 0.5030
+Epoch 1 Step 2001 Train Loss: 0.4810
+Traceback (most recent call last):
+  File "/scratch/rijulsaigal/GEARS/scripts/run_single_gene_benchmarks.py", line 581, in <module>
+    main()
+    ~~~~^^
+  File "/scratch/rijulsaigal/GEARS/scripts/run_single_gene_benchmarks.py", line 562, in main
+    summary = run_dataset(args, args.worker_dataset, repo_root)
+  File "/scratch/rijulsaigal/GEARS/scripts/run_single_gene_benchmarks.py", line 243, in run_dataset
+    model.train(
+    ~~~~~~~~~~~^
+        epochs=args.epochs,
+        ^^^^^^^^^^^^^^^^^^^
+        lr=args.lr,
+        ^^^^^^^^^^^
+        weight_decay=args.weight_decay,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/scratch/rijulsaigal/GEARS/gears/gears.py", line 544, in train
+    train_res = evaluate(train_loader, self.model,
+                         self.config['uncertainty'], self.device)
+  File "/scratch/rijulsaigal/GEARS/gears/inference.py", line 52, in evaluate
+    pred_de = torch.stack(pred_de)
+RuntimeError: stack expects each tensor to be equal size, but got [0] at entry 0 and [20] at entry 3
